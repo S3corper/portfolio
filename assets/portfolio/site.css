@@ -236,3 +236,14 @@ html[data-theme="dark"] .case-context-doodle{filter:brightness(0) invert(.88)}
 .lead-project .project-art img{height:clamp(270px,30vw,360px)}
 @media(max-width:1000px){.hero-doodle{left:-18px;bottom:-70px;width:clamp(58px,7vw,72px);height:auto}.editorial-doodle,.experience-heading .editorial-doodle{width:clamp(56px,8vw,76px)}.case-context-doodle{width:clamp(56px,8vw,74px)}.project-art img{height:clamp(210px,32vw,280px)}.lead-project .project-art img{height:clamp(245px,34vw,310px)}}
 @media(max-width:700px){.hero-doodle{left:-4px;bottom:-70px;width:clamp(58px,16vw,76px)}.editorial-doodle,.experience-heading .editorial-doodle{width:clamp(50px,15vw,68px)}.case-context-doodle{width:clamp(52px,16vw,70px)}.project-art img{height:clamp(190px,58vw,260px)}.lead-project .project-art img{height:clamp(230px,64vw,280px)}}
+.hero h1{font-family:'Caveat',cursive;font-size:clamp(58px,7vw,98px);font-weight:600;line-height:.94;letter-spacing:-.025em}
+.portrait figcaption span{font:500 clamp(16px,1.35vw,20px)/1.15 'Caveat',cursive;color:#fff}
+@media(max-width:700px){.hero h1{font-size:clamp(52px,12vw,72px);line-height:.96}.portrait figcaption span{font-size:17px}}
+
+/* Move the hero illustrations into the open space beside and below the portrait. */
+@media(min-width:1001px){.hero-doodle{left:calc(-1 * clamp(180px,14vw,280px));bottom:clamp(-22px,-1.5vw,-10px)}.geo-label{right:clamp(45px,6vw,100px);bottom:clamp(-78px,-4vw,-48px)}}
+@media(min-width:701px) and (max-width:1000px){.geo-label{right:clamp(8px,3vw,30px);bottom:-48px}}
+@media(max-width:700px){.geo-label{right:-6px;bottom:-40px}}
+@media(min-width:1001px){.hero-doodle{width:clamp(104px,8vw,138px)}}
+@media(max-width:1000px){.hero-doodle{width:clamp(82px,10vw,108px)}}
+@media(max-width:700px){.hero-doodle{width:clamp(82px,20vw,100px)}}
