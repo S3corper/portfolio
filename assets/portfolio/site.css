@@ -227,3 +227,12 @@ html[data-theme="dark"] .github-link .social-icon,html[data-theme="dark"] .linke
 .case-context-doodle{display:block;width:88px;height:74px;object-fit:contain}
 html[data-theme="dark"] .case-context-doodle{filter:brightness(0) invert(.88)}
 @media(max-width:700px){.hero{padding-bottom:100px}.hero-doodle{width:78px;height:78px;left:-4px;bottom:-70px}.geo-label{bottom:-34px;right:-6px}.case-context-space{height:60px;margin:-10px 8px 0}.case-context-doodle{width:72px;height:62px}}
+
+/* Let the map character use the wide hero gutter, and scale artwork with its layout. */
+@media(min-width:1001px){.hero{column-gap:clamp(110px,14vw,190px)}.hero-doodle{left:calc(-1 * clamp(110px,10vw,150px));bottom:clamp(90px,8vw,150px);width:clamp(64px,5.5vw,92px);height:auto}}
+.editorial-doodle,.experience-heading .editorial-doodle{width:clamp(62px,6vw,88px);height:auto}
+.case-context-doodle{width:clamp(62px,5.5vw,90px);height:auto}
+.project-art img{height:clamp(220px,26vw,320px);width:100%;object-fit:contain}
+.lead-project .project-art img{height:clamp(270px,30vw,360px)}
+@media(max-width:1000px){.hero-doodle{left:-18px;bottom:-70px;width:clamp(58px,7vw,72px);height:auto}.editorial-doodle,.experience-heading .editorial-doodle{width:clamp(56px,8vw,76px)}.case-context-doodle{width:clamp(56px,8vw,74px)}.project-art img{height:clamp(210px,32vw,280px)}.lead-project .project-art img{height:clamp(245px,34vw,310px)}}
+@media(max-width:700px){.hero-doodle{left:-4px;bottom:-70px;width:clamp(58px,16vw,76px)}.editorial-doodle,.experience-heading .editorial-doodle{width:clamp(50px,15vw,68px)}.case-context-doodle{width:clamp(52px,16vw,70px)}.project-art img{height:clamp(190px,58vw,260px)}.lead-project .project-art img{height:clamp(230px,64vw,280px)}}
