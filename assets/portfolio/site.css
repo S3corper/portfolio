@@ -169,6 +169,14 @@ html[data-theme="dark"] .filter[aria-pressed=true]{background:var(--ink);color:v
 html[data-theme="dark"] .editorial-doodle{filter:brightness(0) invert(.88)}
 @media(max-width:700px){.section-note,.section-aside{gap:12px}.section-note p{font-size:13px}.section-aside .text-link{max-width:230px}.section-note .editorial-doodle,.section-aside .editorial-doodle{width:68px;height:62px}.experience-heading .editorial-doodle{width:74px;height:66px}.case-aside-doodle{width:72px;height:62px}}
 
+/* Image corners echo the hand-drawn frames without trimming map labels. */
+.portrait img{border-radius:47% 3% 4% 4% / 10% 4% 4% 4%}
+.project-art img{border-radius:4px 11px 5px 9px}
+.case-figure>img,.case-content .case-figure img{border-radius:4px 11px 5px 9px}
+.course-body img,.shadow-player img{border-radius:4px 10px 5px 8px}
+.scene-frame{border-radius:4px 11px 5px 9px}
+@media(max-width:700px){.project-art img,.case-figure>img,.case-content .case-figure img,.course-body img,.shadow-player img{border-radius:4px 9px 5px 8px}}
+
 /* Theme control and dark palette */
 .theme-toggle{width:42px;height:42px;flex:0 0 42px;display:grid;place-items:center;border:1px solid var(--line);border-radius:9px;background:var(--white);color:var(--ink);padding:0;transition:background .2s,border-color .2s,color .2s}
 .theme-toggle:hover{border-color:var(--blue);color:var(--blue)}
