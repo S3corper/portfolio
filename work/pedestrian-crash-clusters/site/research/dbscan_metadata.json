@@ -1,0 +1,42 @@
+{
+  "query_timestamp_utc": "2026-11-30T18:48:12+00:00",
+  "api_crash_url": "https://data.cityofnewyork.us/resource/h9gi-nx95.json",
+  "crash_where": "crash_date >= '2022-01-01T00:00:00' AND crash_date < '2026-01-01T00:00:00' AND latitude IS NOT NULL AND longitude IS NOT NULL AND latitude != '0' AND longitude != '0' AND (number_of_pedestrians_injured > 0 OR number_of_pedestrians_killed > 0)",
+  "crash_rows_returned": 33844,
+  "valid_in_city_events": 33844,
+  "train_2022_2024_events": 25167,
+  "holdout_2025_events": 8677,
+  "corridor_api_url": "https://data.cityofnewyork.us/resource/36nr-7fbp.geojson",
+  "corridor_features": 199,
+  "intersection_api_url": "https://data.cityofnewyork.us/resource/tmt9-43em.geojson",
+  "intersection_features": 304,
+  "crs": "EPSG:2263",
+  "geojson_output_crs": "EPSG:4326",
+  "eps_m": [
+    50,
+    75,
+    100
+  ],
+  "min_samples": [
+    3,
+    5
+  ],
+  "metric": "Euclidean; EPSG:2263 US survey feet, meter radii converted to feet",
+  "holdout_rule": "Fit DBSCAN using 2022-2024 only; assign each 2025 event to nearest training core point if within eps, otherwise unassigned.",
+  "overlay_rule": "Cluster centroid distance to current DOT corridor line or priority-intersection point <=25m; current published geometry, not frozen historical. The flag refers to centroid proximity, not the entire cluster boundary.",
+  "limitations": [
+    "Police-reported events may be incomplete/revised; coordinates may be imprecise.",
+    "The NYPD public table does not contain the same serious-injury/KSI classification as DOT's priority-study data.",
+    "No pedestrian/vehicle exposure denominator; clusters are counts, not personal risk or safety grades.",
+    "DBSCAN results depend on distance and min-sample settings; sensitivity is reported.",
+    "Current priority layers may not provide a frozen 2023 snapshot, so overlap is a current-map comparison, not a causal treatment/control comparison.",
+    "Centroid proximity simplifies cluster geometry; review map and source street labels manually.",
+    "Holdout recurrence is descriptive temporal checking, not independent proof of predictive accuracy."
+  ],
+  "artifacts": [
+    "dbscan_sensitivity.csv",
+    "dbscan_cluster_detail.csv",
+    "dbscan_clusters.geojson",
+    "dbscan_report.md"
+  ]
+}

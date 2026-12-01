@@ -1,0 +1,68 @@
+{
+  "sample_size": 13,
+  "candidate_centroid_count": 13,
+  "evaluation_unit": "Image-level class presence/absence. A predicted class is positive when YOLO returns one or more boxes. Manual labels use yes/no/unclear; unclear labels are excluded for that class.",
+  "manual_review": "Single-reviewer visual labels on the unannotated source frames. No object counts or bounding-box IoU were scored.",
+  "model": "Ultralytics YOLO26n pretrained on COCO, official ONNX release v8.4.0",
+  "model_source": "https://github.com/ultralytics/assets/releases/download/v8.4.0/yolo26n.onnx",
+  "model_license": "AGPL-3.0",
+  "confidence_threshold": 0.25,
+  "metrics": [
+    {
+      "class": "person",
+      "tp": 9,
+      "fp": 0,
+      "tn": 3,
+      "fn": 1,
+      "precision": 1.0,
+      "recall": 0.9,
+      "f1": 0.9473684210526316,
+      "reviewed_images": 13
+    },
+    {
+      "class": "bicycle",
+      "tp": 2,
+      "fp": 0,
+      "tn": 10,
+      "fn": 1,
+      "precision": 1.0,
+      "recall": 0.6666666666666666,
+      "f1": 0.8,
+      "reviewed_images": 13
+    },
+    {
+      "class": "car",
+      "tp": 13,
+      "fp": 0,
+      "tn": 0,
+      "fn": 0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "reviewed_images": 13
+    },
+    {
+      "class": "traffic light",
+      "tp": 8,
+      "fp": 0,
+      "tn": 1,
+      "fn": 2,
+      "precision": 1.0,
+      "recall": 0.8,
+      "f1": 0.888888888888889,
+      "reviewed_images": 11
+    }
+  ],
+  "limitations": [
+    "Purposive, convenience-selected gallery of 13 photos at 13 crash-candidate centroids; not a random sample or representative of all NYC streets.",
+    "All 13 selected images contain a visible car, so car presence has no negative examples and its precision/recall cannot measure specificity or false-positive rate.",
+    "The classes and frames are few; these image-level metrics are a descriptive spot-check, not a validated citywide model performance estimate.",
+    "Manual labels were made by one reviewer; exact object counts and box overlap were not evaluated.",
+    "Photos span 2018–2026 and may not reflect conditions when crashes occurred.",
+    "COCO YOLO26n does not have sidewalk, bike-lane, crosswalk, obstruction, or bicyclist-specific classes."
+  ],
+  "source_data": "centroid_gallery_13.json",
+  "detection_data": "centroid_gallery_13_detections.json",
+  "manual_labels": "centroid_gallery_13_manual_review.json",
+  "attribution": "© Grab and KartaView Contributors (CC BY-SA 4.0)"
+}

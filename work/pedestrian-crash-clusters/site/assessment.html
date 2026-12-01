@@ -1,0 +1,181 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="An illustrative instructor-style review of the NYC pedestrian crash cluster project, with a transparent rubric and revision priorities.">
+  <title>Project Review · NYC Street-Safety Field Notes</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=DM+Sans:wght@400;500;600;700&family=Fraunces:opsz,wght@9..144,600;9..144,700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <style>
+    .review-wrap{max-width:1020px;margin:0 auto;padding:54px 28px 86px}
+    .back-link{display:inline-block;color:var(--green);font-weight:700;text-decoration-thickness:1px;text-underline-offset:4px;margin-bottom:30px}
+    .review-hero{border-bottom:1px solid var(--line);padding-bottom:32px;margin-bottom:27px}
+    .review-hero h1{font:700 clamp(42px,6vw,68px)/1.02 var(--serif);letter-spacing:-.035em;margin:0;max-width:760px}
+    .review-hero h1 em{font-style:normal;color:var(--green)}
+    .review-intro{font-size:18px;line-height:1.6;color:#42534a;max-width:750px;margin:21px 0 0}
+    .honesty-note{margin:27px 0 34px;padding:15px 18px;background:#fff5d6;border-left:4px solid var(--orange);box-shadow:2px 3px 0 rgba(31,42,38,.06);font-size:15px}
+    .honesty-note strong{display:block;margin-bottom:3px}
+    .score-grid{display:grid;grid-template-columns:235px 1fr;gap:25px;align-items:start;margin-bottom:44px}
+    .score-card{position:sticky;top:20px;background:var(--green);color:white;padding:23px;border-radius:5px;box-shadow:4px 5px 0 #203e33}
+    .score-card .label{font:11px var(--mono);letter-spacing:.1em;text-transform:uppercase;opacity:.9}
+    .score{font:700 57px/.95 var(--serif);margin:14px 0 5px}
+    .score small{font:500 18px var(--sans);opacity:.85}
+    .score-card p{font-size:14px;line-height:1.55;margin:13px 0 0;color:#f3f7ef}
+    .rubric{border:1px solid var(--line);background:#fffdf8;box-shadow:3px 4px 0 rgba(31,42,38,.07)}
+    .rubric h2{font:700 27px var(--serif);margin:0;padding:20px 22px 12px}
+    .rubric-row{display:grid;grid-template-columns:minmax(0,1fr) 75px;gap:14px;border-top:1px solid var(--line);padding:15px 22px}
+    .rubric-row h3{font-size:15px;margin:0 0 4px}
+    .rubric-row p{font-size:14px;line-height:1.5;color:var(--muted);margin:0}
+    .evidence-status{display:inline-block;margin:0 0 6px;padding:2px 7px;border-radius:12px;font:11px var(--mono);letter-spacing:.02em}
+    .evidence-status.demonstrated{background:#e3efe1;color:#245a3f}
+    .evidence-status.partial{background:#fff0ce;color:#76531b}
+    .evidence-status.missing{background:#f6e4df;color:#8b3c2e}
+    .evidence-link{color:var(--green);font-weight:600}
+    .rubric-note{margin:0;padding:12px 22px 16px;border-top:1px solid var(--line);font-size:14px;line-height:1.5;color:var(--muted)}
+    .rubric-points{text-align:right;font:700 17px var(--mono);color:var(--green);white-space:nowrap}
+    .rubric-points small{display:block;color:var(--muted);font:11px var(--mono)}
+    .section-title{font:700 clamp(30px,4vw,42px)/1.1 var(--serif);margin:0 0 17px}
+    .section-title em{font-style:normal;color:var(--green)}
+    .strengths{display:grid;grid-template-columns:repeat(3,1fr);gap:13px;margin:0 0 47px}
+    .strength{background:#fffdf8;border:1px solid var(--line);padding:17px;border-radius:4px;min-height:154px}
+    .strength span{font:11px var(--mono);letter-spacing:.09em;text-transform:uppercase;color:var(--orange)}
+    .strength h3{font:700 20px/1.2 var(--serif);margin:9px 0 7px}
+    .strength p{font-size:14px;line-height:1.5;color:var(--muted);margin:0}
+    .priority-list{counter-reset:priority;list-style:none;margin:0 0 44px;padding:0;display:grid;gap:12px}
+    .priority-list li{counter-increment:priority;display:grid;grid-template-columns:42px 1fr;gap:14px;background:#fffdf8;border:1px solid var(--line);padding:17px 19px}
+    .priority-list li:before{content:counter(priority,decimal-leading-zero);font:12px var(--mono);color:var(--orange);padding-top:3px}
+    .priority-list h3{font-size:16px;margin:0 0 5px}
+    .priority-list p{font-size:14px;color:var(--muted);line-height:1.55;margin:0}
+    .checklist{display:grid;grid-template-columns:repeat(2,1fr);gap:10px;margin:0;padding:0;list-style:none}
+    .checklist li{padding:13px 15px 13px 42px;position:relative;background:#eef2e9;border-radius:3px;font-size:14px;line-height:1.5}
+    .checklist li:before{content:"□";position:absolute;left:15px;top:10px;color:var(--green);font:22px var(--sans)}
+    .presentation-plan{margin-top:42px;padding:23px;background:#f0eee5;border:1px solid var(--line);border-radius:4px}
+    .presentation-plan>p:not(.eyebrow){max-width:760px;color:var(--muted);font-size:15px;line-height:1.55;margin:0 0 18px}
+    .slide-outline{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;list-style:none;margin:0;padding:0;counter-reset:slide}
+    .slide-outline li{counter-increment:slide;display:grid;grid-template-columns:64px 1fr;gap:12px;align-items:start;background:#fffdf8;border:1px solid var(--line);padding:14px}
+    .slide-time{font:11px var(--mono);color:var(--orange);line-height:1.4}
+    .slide-outline h3{font-size:15px;margin:0 0 4px}
+    .slide-outline p{font-size:14px;line-height:1.5;color:var(--muted);margin:0}
+    .presentation-total{font:11px var(--mono);letter-spacing:.07em;color:var(--green);text-align:right;margin:12px 0 22px!important}
+    .readiness-list{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px 18px;list-style:none;padding:0;margin:0}
+    .readiness-list li{position:relative;padding-left:24px;font-size:14px;line-height:1.5;color:var(--muted)}
+    .readiness-list li:before{content:"□";position:absolute;left:0;top:-2px;color:var(--green);font-size:19px}
+    .defense-practice{margin-top:22px;border-top:1px solid var(--line);padding-top:20px}
+    .defense-practice>p{font-size:15px;line-height:1.55;color:var(--muted);max-width:760px;margin:0 0 14px}
+    .defense-questions{display:grid;gap:9px}
+    .defense-questions details{background:#fffdf8;border:1px solid var(--line);padding:14px 16px}
+    .defense-questions summary{font-weight:700;font-size:16px;cursor:pointer;color:var(--ink)}
+    .defense-questions p{font-size:15px;line-height:1.55;color:var(--muted);margin:10px 0 0}
+    .review-footer{border-top:1px solid var(--line);margin-top:40px;padding-top:19px;display:flex;justify-content:space-between;gap:20px;align-items:center;color:var(--muted);font-size:13px}
+    .review-footer a{color:var(--green);font-weight:700}
+    @media(max-width:700px){.review-wrap{padding:36px 19px 60px}.score-grid{grid-template-columns:1fr}.score-card{position:static}.strengths{grid-template-columns:1fr}.strength{min-height:0}.checklist,.slide-outline,.readiness-list{grid-template-columns:1fr}.presentation-plan{padding:17px}.rubric-row{padding:13px 15px}.rubric h2{padding:17px 15px 11px}.review-footer{display:block}.review-footer>*{display:block;margin:7px 0}}
+    @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+  </style>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to the review</a>
+  <header class="masthead">
+    <a class="wordmark" href="index.html" aria-label="Field Notes, return to project"><span class="wordmark-mark">AI</span><span>FIELD NOTES <small>NYC · STREET SAFETY</small></span></a>
+    <span class="issue">MUSA 6950 <i>·</i> PROJECT REVIEW</span>
+  </header>
+  <main id="main" class="review-wrap">
+    <a class="back-link" href="index.html">Back to the project</a>
+    <section class="review-hero" aria-labelledby="review-title">
+      <p class="eyebrow"><span class="drawn-star" aria-hidden="true">✳</span> Constructive course review</p>
+      <h1 id="review-title">A strong project with a clear <em>next draft.</em></h1>
+      <p class="review-intro">The project applies real data, geospatial programming, machine learning, and a pretrained vision model to an urban sustainability problem. Against the professor’s stated course outcomes, it is a strong applied analysis with one major gap: it does not build and train a deep-learning model of its own.</p>
+    </section>
+
+    <aside class="honesty-note" aria-label="Score context"><strong>Illustrative course-outcome score, not an official grade.</strong>Suggested score: 76 / 100, based on the project files and website against the seven outcomes provided. The point weights are my suggested rubric, not the instructor’s. No final presentation artifact was provided, so presentation delivery is not scored. These ratings describe evidence in this project, not what the student is capable of learning.</aside>
+
+    <section class="score-grid" aria-labelledby="rubric-title">
+      <div class="score-card"><span class="label">Suggested score</span><div class="score">76<small> / 100</small></div><p>Strong real-world analysis and programming. The largest deduction is that the project runs a pretrained detector but does not build and train its own deep-learning model.</p></div>
+      <div class="rubric">
+        <h2 id="rubric-title">Score against the professor’s outcomes</h2>
+        <div class="rubric-row"><div><span class="evidence-status partial">Partly demonstrated</span><h3>Understand fundamental AI concepts</h3><p>The site distinguishes unsupervised clustering from prediction and causality. Add a concise explanation of how AI, machine learning, DBSCAN, and deep learning differ. Evidence: <a class="evidence-link" href="public-guide.html#methods">method guide</a> and <a class="evidence-link" href="research/dbscan_report.md">DBSCAN report</a>.</p></div><div class="rubric-points">8<small>of 10</small></div></div>
+        <div class="rubric-row"><div><span class="evidence-status demonstrated">Clearly demonstrated</span><h3>Program data manipulation, analysis, and visualization</h3><p>Python workflows process real crash records, project spatial data, generate analysis outputs, and present results in an interactive map. Evidence: <a class="evidence-link" href="research/analyze_crash_clusters.py">analysis code</a>, <a class="evidence-link" href="research/dbscan_summary.json">summary data</a>, and <a class="evidence-link" href="index.html#map-section">interactive map</a>.</p></div><div class="rubric-points">14<small>of 15</small></div></div>
+        <div class="rubric-row"><div><span class="evidence-status demonstrated">Clearly demonstrated</span><h3>Use machine-learning tools for data analysis</h3><p>DBSCAN is applied across six parameter settings with a 2025 holdout recurrence check. The next step is matching cluster identities across settings and adding a documented manual validation sample. Evidence: <a class="evidence-link" href="research/dbscan_sensitivity.csv">sensitivity results</a> and <a class="evidence-link" href="research/analyze_crash_clusters.py">analysis code</a>.</p></div><div class="rubric-points">14<small>of 15</small></div></div>
+        <div class="rubric-row"><div><span class="evidence-status partial">Partly demonstrated</span><h3>Know popular AI models</h3><p>The project runs pretrained YOLO26n on real street photos and checks detections by hand. This shows model use and evaluation, but not model comparison or a discussion of architecture tradeoffs. Evidence: <a class="evidence-link" href="research/run_vision_pilot.py">inference script</a> and <a class="evidence-link" href="research/vision_validation.json">validation results</a>.</p></div><div class="rubric-points">8<small>of 10</small></div></div>
+        <div class="rubric-row"><div><span class="evidence-status partial">Partly demonstrated</span><h3>Set up a computing environment for AI</h3><p>The repository includes dependencies and repeatable scripts. To make setup evidence stronger, state Python/package versions and hardware, then record a clean environment setup and successful run. Evidence: <a class="evidence-link" href="research/run_vision_pilot.py">model run instructions</a>.</p></div><div class="rubric-points">7<small>of 10</small></div></div>
+        <div class="rubric-row"><div><span class="evidence-status missing">Not shown in this project</span><h3>Build your own deep-learning models</h3><p>No custom neural network is trained here. Pretrained YOLO26n inference does not show model building. Add a small model trained on a sufficiently labeled, licensed dataset, with train/validation/test splits, a baseline, metrics, and error review.</p></div><div class="rubric-points">3<small>of 15</small></div></div>
+        <div class="rubric-row"><div><span class="evidence-status demonstrated">Clearly demonstrated</span><h3>Apply AI and analytics to urban sustainability</h3><p>The project asks a real NYC pedestrian-safety question and offers a bounded location shortlist for further review. Missing pedestrian exposure prevents individual-risk estimates. Evidence: <a class="evidence-link" href="public-guide.html#question">public question</a> and <a class="evidence-link" href="index.html#cluster-results">main results</a>.</p></div><div class="rubric-points">22<small>of 25</small></div></div>
+        <p class="rubric-note"><strong>Point total:</strong> 8 + 14 + 14 + 8 + 7 + 3 + 22 = 76. “Not shown” means the current project does not provide evidence for that outcome; it is not a claim about the student’s ability or work in another course assignment.</p>
+      </div>
+    </section>
+
+    <section aria-labelledby="strengths-title">
+      <p class="eyebrow">What is working</p>
+      <h2 id="strengths-title" class="section-title">Keep these <em>strengths.</em></h2>
+      <div class="strengths">
+        <article class="strength"><span>Research design</span><h3>A question the data can answer</h3><p>The project now leads with recurring crash locations rather than claiming a street-image comparison the small sample cannot support.</p></article>
+        <article class="strength"><span>Methods</span><h3>Choices are visible</h3><p>Readers can see the 75 m / 5 primary DBSCAN setting, the six-setting sensitivity results, and the 2025 holdout rule.</p></article>
+        <article class="strength"><span>Judgment</span><h3>Limits shape the claims</h3><p>The project says crashes are not exposure-adjusted risk, a holdout recurrence is not a forecast, and a centroid is not the full cluster.</p></article>
+      </div>
+    </section>
+
+    <section aria-labelledby="priorities-title">
+      <p class="eyebrow">Highest-value revisions</p>
+      <h2 id="priorities-title" class="section-title">Turn the screen into a <em>stronger analysis.</em></h2>
+      <ol class="priority-list">
+        <li><div><h3>Demonstrate building a deep-learning model</h3><p>Train a small neural network on a licensed, adequately labeled urban image dataset. Define train, validation, and test splits; compare with a simple baseline; report suitable metrics and errors. The 13-photo pilot is too small to train or validate a meaningful model.</p></div></li>
+        <li><div><h3>Show whether the same locations survive alternative settings</h3><p>Match clusters across the 50 m, 75 m, and 100 m runs, then report a simple stability count or map. This answers whether the 429 candidates depend on one selected parameter pair. Keep the six-setting results as sensitivity evidence, not as six separate “answers.”</p></div></li>
+        <li><div><h3>Make the computing setup easy to reproduce</h3><p>List Python and package versions, hardware used, install and run commands, and expected outputs. Add a clean-environment run record so a reader can reproduce the analysis and ONNX inference.</p></div></li>
+        <li><div><h3>Make each candidate easier to review</h3><p>For a small, documented shortlist, show nearby street labels, training-year event counts, 2025 nearby events, and distances to both official layers. Link each row to the source records or map point. Clearly mark these as review leads, not engineering recommendations.</p></div></li>
+        <li><div><h3>Explain uncertainty around map boundaries</h3><p>A point 26 m from a DOT line is treated differently from one 24 m away, though the distinction may be smaller than location error. Add a near-threshold flag or show 10 m / 25 m / 50 m results beside the map.</p></div></li>
+        <li><div><h3>Keep exposure as the next research question</h3><p>Counts identify where reports accumulated; they do not estimate an individual pedestrian’s risk. If expanding the project, add appropriately matched pedestrian-volume data where available and explain its limited coverage before calculating any exposure-based rate.</p></div></li>
+      </ol>
+    </section>
+
+    <section aria-labelledby="checklist-title">
+      <p class="eyebrow">A manageable revision plan</p>
+      <h2 id="checklist-title" class="section-title">Next draft <em>checklist.</em></h2>
+      <ul class="checklist">
+        <li>Define a reproducible rule for matching clusters across parameter settings.</li>
+        <li>Add a stability field to the downloadable candidate table.</li>
+        <li>Manually inspect a documented sample against crash records and street geometry.</li>
+        <li>Show the 10 m, 25 m, and 50 m screens together so readers can see threshold sensitivity.</li>
+        <li>Keep the imagery pilot in its appendix until there is a matched comparison sample.</li>
+        <li>Connect each course outcome to a method, figure, or result in the written report and final presentation.</li>
+        <li>End with a bounded public action: invite review of candidate locations with neighborhood context.</li>
+      </ul>
+    </section>
+    <section class="presentation-plan" aria-labelledby="presentation-title">
+      <p class="eyebrow">Final presentation · example six-minute structure</p>
+      <h2 id="presentation-title" class="section-title">Tell the story from <em>need to evidence.</em></h2>
+      <p>Adjust the timing to the class limit. Each slide should name the technique, show one piece of evidence, and state what the evidence does not prove.</p>
+      <ol class="slide-outline">
+        <li><span class="slide-time">0:40</span><div><h3>Public problem and question</h3><p>State the NYC pedestrian-safety question and why a bounded screening map could help residents or planners.</p></div></li>
+        <li><span class="slide-time">1:00</span><div><h3>Data and computing setup</h3><p>Show the NYPD and DOT inputs, date window, spatial projection, and how to reproduce the analysis environment.</p></div></li>
+        <li><span class="slide-time">1:10</span><div><h3>Methods and AI concepts</h3><p>Explain DBSCAN, its parameter choices, the 2025 holdout, and how this differs from the pretrained YOLO26n vision model.</p></div></li>
+        <li><span class="slide-time">1:10</span><div><h3>Results and checks</h3><p>Show the map, six-setting sensitivity, and holdout recurrence. Call the 429 locations candidates for review, not a risk ranking.</p></div></li>
+        <li><span class="slide-time">1:10</span><div><h3>Model-building evidence and limits</h3><p>If a separate course-built neural network is relevant, show its data split and evaluation, clearly distinguishing it from this project’s pretrained detector. Otherwise identify custom model training as future work.</p></div></li>
+        <li><span class="slide-time">0:50</span><div><h3>Public use and next step</h3><p>Explain what a reader should verify on the ground, then name exposure data and cluster stability as priorities for the next analysis.</p></div></li>
+      </ol>
+      <p class="presentation-total">TOTAL · 6:00</p>
+      <h3>Before presenting</h3>
+      <ul class="readiness-list">
+        <li>Can you explain why you used DBSCAN and what changes across settings?</li>
+        <li>Can you distinguish a holdout recurrence check from prediction accuracy?</li>
+        <li>Can you state why crash counts without pedestrian exposure are not individual risk?</li>
+        <li>Can you separate pretrained model use from training a model of your own?</li>
+      </ul>
+      <div class="defense-practice" aria-labelledby="defense-title">
+        <p class="eyebrow">Practice questions · not part of the score</p>
+        <h3 id="defense-title">Be ready to explain the choices.</h3>
+        <p>Use these as prompts, not memorized answers. The presentation delivery has not been observed or scored.</p>
+        <div class="defense-questions">
+          <details><summary>Where does AI appear in this project, and how are AI, machine learning, and deep learning different?</summary><p><strong>Prepare with:</strong> describe DBSCAN as unsupervised machine learning that groups nearby crash points; describe YOLO26n as a pretrained deep-learning vision model. Neither method establishes why a crash occurred.</p></details>
+          <details><summary>Why use DBSCAN, and what changes if you choose another method?</summary><p><strong>Prepare with:</strong> explain the distance and minimum-size settings, why projected coordinates are used, and how the six tested settings changed results. Contrast this point-cluster screen with KDE for a smoothed count surface or segment-level rates, which need street assignment and compatible exposure data.</p></details>
+          <details><summary>What does the 2025 holdout check tell you?</summary><p><strong>Prepare with:</strong> in the primary 75 m / 5 setting, 2,246 of 8,677 2025 events were within 75 m of a training core point (25.88%). Call it later-year recurrence, not model accuracy or a forecast. Mention that recurrence varied across settings.</p></details>
+          <details><summary>Did the photo model prove that street features differ or train a model of your own?</summary><p><strong>Prepare with:</strong> explain the 13-photo YOLO26n pilot and its one-reviewer image-level check. It is pretrained inference, not custom training; there is no matched comparison photo sample, and the model missed a visible cyclist.</p></details>
+          <details><summary>What should a resident or planner do with the 429 candidates?</summary><p><strong>Prepare with:</strong> present them as a shortlist for record and street-context review. The analysis lacks pedestrian exposure, so the counts do not estimate personal risk, identify causes, or prove these locations were overlooked.</p></details>
+        </div>
+      </div>
+    </section>
+    <footer class="review-footer"><span>Review basis: project README, research report, recommendation, and published site content.</span><a href="index.html">Return to the map and findings</a></footer>
+  </main>
+</body>
+</html>

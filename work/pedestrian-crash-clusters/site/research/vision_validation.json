@@ -1,0 +1,76 @@
+{
+  "model": "Ultralytics YOLO26n pretrained on COCO, official ONNX release v8.4.0",
+  "model_source": "https://github.com/ultralytics/assets/releases/download/v8.4.0/yolo26n.onnx",
+  "model_sha256": "2e947b787d9e787b93a16772a5f55b1d4d8c4d86f53146149c5d6a642442d6f7",
+  "inference_runtime": "ONNX Runtime 1.32.0 CPUExecutionProvider",
+  "sample_size": 13,
+  "quality_screened_frames": 11,
+  "excluded_frames": 2,
+  "evaluation_unit": "Image-level presence/absence for a class; a frame with one or more model boxes is positive. Exact object counts and bounding-box overlap were not independently annotated.",
+  "manual_reference": "One-person visual review of the original KartaView images and overlaid detections. Labels record whether a class is visible anywhere in the frame (yes/no/unclear), not object counts or bounding-box overlap.",
+  "screening_rule": "Exclude frames with severe whole-frame blur or glare that prevents reliable class-presence review. Keep unusual projections if a roadway is still visible, and report their effect as a model limitation.",
+  "metrics": [
+    {
+      "class": "car",
+      "tp": 10,
+      "fp": 0,
+      "tn": 0,
+      "fn": 1,
+      "precision": 1.0,
+      "recall": 0.9090909090909091,
+      "f1": 0.9523809523809523,
+      "accuracy": 0.9090909090909091,
+      "reviewed_frames": 11
+    },
+    {
+      "class": "traffic light",
+      "tp": 6,
+      "fp": 0,
+      "tn": 4,
+      "fn": 1,
+      "precision": 1.0,
+      "recall": 0.8571428571428571,
+      "f1": 0.923076923076923,
+      "accuracy": 0.9090909090909091,
+      "reviewed_frames": 11
+    },
+    {
+      "class": "person",
+      "tp": 3,
+      "fp": 0,
+      "tn": 6,
+      "fn": 0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "accuracy": 1.0,
+      "reviewed_frames": 9
+    },
+    {
+      "class": "bicycle",
+      "tp": 0,
+      "fp": 0,
+      "tn": 9,
+      "fn": 1,
+      "precision": null,
+      "recall": 0.0,
+      "f1": null,
+      "accuracy": 0.9,
+      "reviewed_frames": 10
+    }
+  ],
+  "observed_failure": "The cyclist visible in KartaView image 328330847 was not detected as a bicycle. The panoramic roadway frame 2629057865 contains visible cars but returned no target-class detections.",
+  "interpretation": "This is a manually checked pilot on 11 usable frames from eight priority corridors in four boroughs. It is not an independent, double-annotated benchmark. It does not show corridor differences, street-wide hazard rates, or validated crosswalk/bike-lane recognition.",
+  "limitations": [
+    "The 10 sampled priority corridors had imagery within the 100 m screen in eight corridors; both selected Staten Island lines had no nearby image, so the model sample covers four boroughs.",
+    "Images are selected for available coverage and capped at two distinct sequences per corridor; this is not representative of all NYC streets.",
+    "Most sample images are from 2017–2021; the imagery is historical and cannot describe current conditions.",
+    "The COCO detector has no crosswalk or bike-lane class, and a detected person or vehicle is not by itself a safety hazard.",
+    "Manual review was done by one reviewer. The small sample and class imbalance make the scores descriptive only.",
+    "The underlying crash analysis remains separate and cannot be explained by these images."
+  ],
+  "attribution": "© Grab and KartaView Contributors (CC BY-SA 4.0)",
+  "results_csv": "vision_detections.csv",
+  "sample_metadata": "vision_sample.json",
+  "manual_labels": "vision_manual_review.json"
+}

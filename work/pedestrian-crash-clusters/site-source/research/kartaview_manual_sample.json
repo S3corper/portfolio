@@ -1,0 +1,126 @@
+{
+  "source": "https://api.kartaview.org/2.0/photo/",
+  "query": {
+    "lat": "40.7515075",
+    "lng": "-73.9428448",
+    "radius": "100"
+  },
+  "query_has_more_data": false,
+  "source_credit": "© Grab and KartaView Contributors (CC BY-SA 4.0)",
+  "images": [
+    {
+      "sample_number": 1,
+      "image_id": "2629057865",
+      "sequence_id": "11629954",
+      "capture_time": "2025-10-31 15:06:01.000",
+      "latitude": 40.750941,
+      "longitude": -73.943311,
+      "image_url": "https://cdn.kartaview.org/pr:sharp/aHR0cHM6Ly9zdG9yYWdlMTMub3BlbnN0cmVldGNhbS5vcmcvZmlsZXMvcGhvdG8vMjAyNi80LzI4L3RoLzExNjI5OTU0XzVkNmE1XzY5ZjAzOTcyMTY1MDUuanBn",
+      "temporary_local_path": "C:\\Users\\leung\\Documents\\MUSA_6950_AI\\worktrees\\imagery-analysis\\research\\_sample_images\\sample_01_2629057865.jpg",
+      "license": "CC BY-SA 4.0",
+      "required_credit": "© Grab and KartaView Contributors",
+      "manual_labels": {
+        "marked_crosswalk_visible": "no in frame",
+        "bike_lane_visible": "no in frame",
+        "vehicle_blocking_bike_lane": "not assessable (bike lane not visible)",
+        "image_quality_usable": "limited; roadway visible but target street features not shown",
+        "notes": "Manual visual review: roadway/elevated-infrastructure view. Frame-level observation only; not evidence that features are absent at the location."
+      }
+    },
+    {
+      "sample_number": 2,
+      "image_id": "368541089",
+      "sequence_id": "1350573",
+      "capture_time": "2019-03-11 21:40:00.000",
+      "latitude": 40.751635,
+      "longitude": -73.9427,
+      "image_url": "https://cdn.kartaview.org/pr:sharp/aHR0cHM6Ly9zdG9yYWdlMTEub3BlbnN0cmVldGNhbS5vcmcvZmlsZXMvcGhvdG8vMjAxOS8zLzEyL3RoLzEzNTA1NzNfYjYyNDBfNzc2MC5qcGc",
+      "temporary_local_path": "C:\\Users\\leung\\Documents\\MUSA_6950_AI\\worktrees\\imagery-analysis\\research\\_sample_images\\sample_02_368541089.jpg",
+      "license": "CC BY-SA 4.0",
+      "required_credit": "© Grab and KartaView Contributors",
+      "manual_labels": {
+        "marked_crosswalk_visible": "no in frame",
+        "bike_lane_visible": "no in frame",
+        "vehicle_blocking_bike_lane": "not assessable (bike lane not visible)",
+        "image_quality_usable": "limited; roadway visible but target street features not shown",
+        "notes": "Manual visual review: roadway/elevated-infrastructure view. Frame-level observation only; not evidence that features are absent at the location."
+      }
+    },
+    {
+      "sample_number": 3,
+      "image_id": "368352487",
+      "sequence_id": "1350007",
+      "capture_time": "2019-03-11 14:52:17.000",
+      "latitude": 40.751657,
+      "longitude": -73.942823,
+      "image_url": "https://cdn.kartaview.org/pr:sharp/aHR0cHM6Ly9zdG9yYWdlMTEub3BlbnN0cmVldGNhbS5vcmcvZmlsZXMvcGhvdG8vMjAxOS8zLzExL3RoLzEzNTAwMDdfZjA5YTJfNzIxNS5qcGc",
+      "temporary_local_path": "C:\\Users\\leung\\Documents\\MUSA_6950_AI\\worktrees\\imagery-analysis\\research\\_sample_images\\sample_03_368352487.jpg",
+      "license": "CC BY-SA 4.0",
+      "required_credit": "© Grab and KartaView Contributors",
+      "manual_labels": {
+        "marked_crosswalk_visible": "no in frame",
+        "bike_lane_visible": "no in frame",
+        "vehicle_blocking_bike_lane": "not assessable (bike lane not visible)",
+        "image_quality_usable": "limited; roadway visible but target street features not shown",
+        "notes": "Manual visual review: roadway/elevated-infrastructure view. Frame-level observation only; not evidence that features are absent at the location."
+      }
+    },
+    {
+      "sample_number": 4,
+      "image_id": "367983119",
+      "sequence_id": "1349457",
+      "capture_time": "2019-03-09 15:18:53.000",
+      "latitude": 40.751593,
+      "longitude": -73.942733,
+      "image_url": "https://cdn.kartaview.org/pr:sharp/aHR0cHM6Ly9zdG9yYWdlMTEub3BlbnN0cmVldGNhbS5vcmcvZmlsZXMvcGhvdG8vMjAxOS8zLzEwL3RoLzEzNDk0NTdfMzE0ZTZfNzcxMC5qcGc",
+      "temporary_local_path": "C:\\Users\\leung\\Documents\\MUSA_6950_AI\\worktrees\\imagery-analysis\\research\\_sample_images\\sample_04_367983119.jpg",
+      "license": "CC BY-SA 4.0",
+      "required_credit": "© Grab and KartaView Contributors",
+      "manual_labels": {
+        "marked_crosswalk_visible": "no in frame",
+        "bike_lane_visible": "no in frame",
+        "vehicle_blocking_bike_lane": "not assessable (bike lane not visible)",
+        "image_quality_usable": "limited; roadway visible but target street features not shown",
+        "notes": "Manual visual review: roadway/elevated-infrastructure view. Frame-level observation only; not evidence that features are absent at the location."
+      }
+    },
+    {
+      "sample_number": 5,
+      "image_id": "367346957",
+      "sequence_id": "1348889",
+      "capture_time": "2019-03-08 21:52:23.000",
+      "latitude": 40.751624,
+      "longitude": -73.942773,
+      "image_url": "https://cdn.kartaview.org/pr:sharp/aHR0cHM6Ly9zdG9yYWdlMTEub3BlbnN0cmVldGNhbS5vcmcvZmlsZXMvcGhvdG8vMjAxOS8zLzgvdGgvMTM0ODg4OV9mNzdlNl80NDA0LmpwZw",
+      "temporary_local_path": "C:\\Users\\leung\\Documents\\MUSA_6950_AI\\worktrees\\imagery-analysis\\research\\_sample_images\\sample_05_367346957.jpg",
+      "license": "CC BY-SA 4.0",
+      "required_credit": "© Grab and KartaView Contributors",
+      "manual_labels": {
+        "marked_crosswalk_visible": "no in frame",
+        "bike_lane_visible": "no in frame",
+        "vehicle_blocking_bike_lane": "not assessable (bike lane not visible)",
+        "image_quality_usable": "limited; roadway visible but target street features not shown",
+        "notes": "Manual visual review: roadway/elevated-infrastructure view. Frame-level observation only; not evidence that features are absent at the location."
+      }
+    },
+    {
+      "sample_number": 6,
+      "image_id": "367974919",
+      "sequence_id": "1349499",
+      "capture_time": "2019-03-05 15:56:17.000",
+      "latitude": 40.751632,
+      "longitude": -73.942711,
+      "image_url": "https://cdn.kartaview.org/pr:sharp/aHR0cHM6Ly9zdG9yYWdlMTEub3BlbnN0cmVldGNhbS5vcmcvZmlsZXMvcGhvdG8vMjAxOS8zLzEwL3RoLzEzNDk0OTlfYzAyMTRfMTg3MC5qcGc",
+      "temporary_local_path": "C:\\Users\\leung\\Documents\\MUSA_6950_AI\\worktrees\\imagery-analysis\\research\\_sample_images\\sample_06_367974919.jpg",
+      "license": "CC BY-SA 4.0",
+      "required_credit": "© Grab and KartaView Contributors",
+      "manual_labels": {
+        "marked_crosswalk_visible": "no in frame",
+        "bike_lane_visible": "no in frame",
+        "vehicle_blocking_bike_lane": "not assessable (bike lane not visible)",
+        "image_quality_usable": "limited; roadway visible but target street features not shown",
+        "notes": "Manual visual review: roadway/elevated-infrastructure view. Frame-level observation only; not evidence that features are absent at the location."
+      }
+    }
+  ]
+}

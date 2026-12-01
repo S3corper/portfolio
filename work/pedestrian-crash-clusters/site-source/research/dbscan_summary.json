@@ -1,0 +1,32 @@
+{
+  "query_timestamp_utc": "2026-11-30T18:48:12+00:00",
+  "study_start": "2022-01-01",
+  "study_end": "2025-12-31",
+  "train_events_2022_2024": 25167,
+  "holdout_events_2025": 8677,
+  "primary_model": {
+    "eps_m": 75,
+    "min_samples": 5,
+    "train_clusters": 1127,
+    "train_events_clustered": 8797,
+    "train_share_clustered_pct": 34.95,
+    "holdout_events_near_train_cores": 2246,
+    "holdout_recurrence_pct": 25.88
+  },
+  "centroid_overlay_rule": "A centroid is beyond a current DOT layer only when both distances exceed the selected cutoff; this is not a statement about the whole cluster.",
+  "primary_centroids_more_than_25m_from_both_layers": 573,
+  "temporal_screen": {
+    "rule": "At least two distinct training years from 2022–2024 and at least one 2025 holdout event assigned within 75 m of a training core point.",
+    "clusters_meeting_rule": 873,
+    "centroids_more_than_25m_from_both_layers": 429
+  },
+  "distance_cutoff_sensitivity_m": {
+    "10": 486,
+    "25": 429,
+    "50": 351,
+    "100": 277
+  },
+  "parameter_sensitivity_csv": "dbscan_sensitivity.csv",
+  "geojson": "dbscan_primary.geojson",
+  "all_settings_geojson": "dbscan_clusters.geojson"
+}

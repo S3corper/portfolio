@@ -1,0 +1,25 @@
+{
+  "review_method": "One-person visual review of the original, unannotated KartaView frames. Each label records whether at least one object of that class is visible anywhere in the image. Exact object counts and bounding-box overlap were not reviewed.",
+  "review_scope": ["person", "bicycle", "car", "traffic light"],
+  "labels": {
+    "2633535896": {"person": "yes", "bicycle": "no", "car": "yes", "traffic light": "yes"},
+    "2634631441": {"person": "yes", "bicycle": "no", "car": "yes", "traffic light": "yes"},
+    "328330847": {"person": "yes", "bicycle": "yes", "car": "yes", "traffic light": "yes"},
+    "369727419": {"person": "yes", "bicycle": "no", "car": "yes", "traffic light": "yes"},
+    "334461409": {"person": "no", "bicycle": "no", "car": "yes", "traffic light": "yes"},
+    "366689635": {"person": "yes", "bicycle": "no", "car": "yes", "traffic light": "yes"},
+    "364932855": {"person": "no", "bicycle": "no", "car": "yes", "traffic light": "yes"},
+    "364369361": {"person": "yes", "bicycle": "no", "car": "yes", "traffic light": "yes"},
+    "334246939": {"person": "yes", "bicycle": "no", "car": "yes", "traffic light": "unclear"},
+    "363235055": {"person": "no", "bicycle": "no", "car": "yes", "traffic light": "yes"},
+    "295759631": {"person": "yes", "bicycle": "no", "car": "yes", "traffic light": "yes"},
+    "334958573": {"person": "yes", "bicycle": "yes", "car": "yes", "traffic light": "unclear"},
+    "317837955": {"person": "yes", "bicycle": "yes", "car": "yes", "traffic light": "no"}
+  },
+  "notes": [
+    "The cyclist in photo 328330847 is visible in the street but the COCO model did not return a bicycle box.",
+    "People are small and distant in some frames; the sample is too small for a performance claim beyond this illustrative screen.",
+    "The bicycle label means the COCO bicycle class, not specifically a person riding a bicycle."
+  ],
+  "attribution": "© Grab and KartaView Contributors (CC BY-SA 4.0)"
+}

@@ -1,0 +1,9 @@
+geopandas
+pandas
+requests
+shapely
+pyproj
+numpy
+Pillow
+onnxruntime>=1.32
+scikit-learn>=1.5

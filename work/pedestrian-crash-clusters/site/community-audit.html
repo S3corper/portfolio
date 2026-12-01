@@ -1,0 +1,182 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="A structured worksheet for residents and community groups to manually review a candidate location from the NYC pedestrian crash-cluster map.">
+  <title>Community Location Review · NYC Street-Safety Field Notes</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=DM+Sans:wght@400;500;600;700&family=Fraunces:opsz,wght@9..144,600;9..144,700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <style>
+    .audit-wrap{max-width:980px;margin:0 auto;padding:50px 28px 80px}
+    .audit-hero{max-width:790px;margin-bottom:34px}
+    .audit-hero h1{font:700 clamp(42px,6vw,68px)/1.03 var(--serif);letter-spacing:-.035em;margin:0}
+    .audit-hero h1 em{font-style:normal;color:var(--green)}
+    .audit-hero p:last-child{font-size:18px;line-height:1.6;color:#42534a;margin:18px 0 0}
+    .local-note{background:#fff3d3;border:1px solid #ead79e;border-left:4px solid var(--orange);padding:15px 18px;margin:25px 0 32px;line-height:1.55}
+    .local-note strong{display:block;margin-bottom:4px}
+    .audit-form{display:grid;gap:22px}
+    .audit-section{background:#fffdf8;border:1px solid var(--line);box-shadow:3px 4px 0 rgba(31,42,38,.06);padding:23px 25px}
+    .audit-section h2{font:700 27px/1.2 var(--serif);margin:0 0 8px}
+    .audit-section>p{color:var(--muted);font-size:16px;line-height:1.55;margin:0 0 17px}
+    .field-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:15px 18px}
+    .field{display:grid;gap:6px}
+    .field.full{grid-column:1/-1}
+    .field label,.audit-section legend{font-weight:700;font-size:16px}
+    .field small{font-size:14px;line-height:1.45;color:var(--muted)}
+    input[type=text],input[type=date],input[type=time],select,textarea{width:100%;font:16px var(--sans);line-height:1.45;color:var(--ink);background:#fff;border:1px solid #aeb8ae;border-radius:3px;padding:10px 11px}
+    textarea{min-height:105px;resize:vertical}
+    input:focus,select:focus,textarea:focus,button:focus-visible,a:focus-visible{outline:3px solid #e3a848;outline-offset:2px}
+    .check-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px 18px;margin-top:10px}
+    .check{display:flex;align-items:flex-start;gap:10px;line-height:1.45;font-size:16px}
+    .check input{width:18px;height:18px;margin:2px 0 0;accent-color:var(--green);flex:none}
+    .audit-actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:23px}
+    .audit-actions button{border:1px solid var(--green);border-radius:4px;padding:11px 16px;font:600 15px var(--sans);cursor:pointer}
+    .download-button{background:var(--green);color:#fff;box-shadow:3px 4px 0 #203e33}
+    .clear-button{background:transparent;color:var(--green)}
+    .form-status{min-height:25px;color:var(--green);font-size:14px;margin:11px 0 0}
+    .audit-footer{border-top:1px solid var(--line);margin-top:34px;padding-top:18px;display:flex;justify-content:space-between;gap:18px;align-items:center;color:var(--muted);font-size:14px}
+    .audit-footer a{color:var(--green);font-weight:700}
+    @media(max-width:650px){.audit-wrap{padding:36px 19px 58px}.audit-section{padding:19px 16px}.field-grid,.check-grid{grid-template-columns:1fr}.field.full{grid-column:auto}.audit-section h2{font-size:24px}.audit-hero p:last-child{font-size:16px}.audit-footer{display:block}.audit-footer>*{display:block;margin:8px 0}}
+    @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+  </style>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to the worksheet</a>
+  <header class="masthead">
+    <a class="wordmark" href="index.html#top" aria-label="Field Notes, return to project home"><span class="wordmark-mark">AI</span><span>FIELD NOTES <small>NYC · STREET SAFETY</small></span></a>
+    <nav aria-label="Main navigation"><a href="index.html#map-section">Cluster map</a><a href="public-guide.html#use">How to use it</a><a href="assessment.html">Course review</a></nav>
+    <span class="issue">COMMUNITY REVIEW</span>
+  </header>
+
+  <main id="main" class="audit-wrap">
+    <section class="audit-hero" aria-labelledby="audit-title">
+      <p class="eyebrow"><span class="drawn-star" aria-hidden="true">✳</span> A careful second look</p>
+      <h1 id="audit-title">Review a location.<br><em>Keep the evidence clear.</em></h1>
+      <p>Use this worksheet to record what you checked around a candidate centroid, what you observed in public space, and what still needs verification. Local knowledge adds context; it does not turn a map screen into a safety finding.</p>
+    </section>
+
+    <aside class="local-note" aria-label="Important privacy and interpretation note">
+      <strong>This worksheet stays on your device.</strong>
+      Your entries are not sent or saved to the project team. Select “Download review note” to keep a text copy that you can share yourself. Do not include names, faces, private details, or personal contact information.
+    </aside>
+
+    <form id="audit-form" class="audit-form">
+      <section class="audit-section" aria-labelledby="location-title">
+        <h2 id="location-title">1. Identify the map location</h2>
+        <p>Record the candidate as shown on the map. A centroid is a summary point for a cluster, not the exact crash site or the cluster’s full boundary.</p>
+        <div class="field-grid">
+          <div class="field"><label for="candidate-id">Candidate or cluster ID</label><input id="candidate-id" name="candidate-id" type="text" autocomplete="off" placeholder="Example: candidate 104"></div>
+          <div class="field"><label for="borough">Borough</label><select id="borough" name="borough"><option value="">Choose if known</option><option>Bronx</option><option>Brooklyn</option><option>Manhattan</option><option>Queens</option><option>Staten Island</option><option>Not sure</option></select></div>
+          <div class="field full"><label for="street">Nearest street or intersection</label><input id="street" name="street" type="text" autocomplete="off" placeholder="Use a public street name; mark uncertainty"></div>
+          <div class="field"><label for="review-date">Review date</label><input id="review-date" name="review-date" type="date"></div>
+          <div class="field"><label for="review-time">Approximate time</label><input id="review-time" name="review-time" type="time"></div>
+        </div>
+      </section>
+
+      <section class="audit-section" aria-labelledby="sources-title">
+        <h2 id="sources-title">2. Check the study evidence</h2>
+        <p>Separate what the project data says from what you saw on site. The map’s recent crash layer is context only; it is not the 2022–2025 analysis.</p>
+        <fieldset>
+          <legend>What did you verify?</legend>
+          <div class="check-grid">
+            <label class="check"><input type="checkbox" name="checks" value="candidate layer and method">Candidate layer and stated method</label>
+            <label class="check"><input type="checkbox" name="checks" value="underlying source records">Underlying source records or linked table</label>
+            <label class="check"><input type="checkbox" name="checks" value="training years and 2025 recurrence">Training years and 2025 recurrence</label>
+            <label class="check"><input type="checkbox" name="checks" value="current NYC DOT layers">Current NYC DOT corridor and intersection layers</label>
+            <label class="check"><input type="checkbox" name="checks" value="centroid is approximate">Centroid is approximate; cluster boundary is not shown</label>
+            <label class="check"><input type="checkbox" name="checks" value="could not verify all records">I could not verify all records or layers</label>
+          </div>
+        </fieldset>
+        <div class="field-grid" style="margin-top:16px">
+          <div class="field full"><label for="data-notes">Evidence notes</label><textarea id="data-notes" name="data-notes" placeholder="What source or map layer did you check? What remains uncertain?"></textarea></div>
+        </div>
+      </section>
+
+      <section class="audit-section" aria-labelledby="observed-title">
+        <h2 id="observed-title">3. Record observable street context</h2>
+        <p>Describe visible conditions at the time and location of your review. Do not infer that a feature caused a crash or that the street is safe or dangerous.</p>
+        <fieldset>
+          <legend>What did you observe from a public place?</legend>
+          <div class="check-grid">
+            <label class="check"><input type="checkbox" name="observations" value="crossing or signal visibility">Crossing or signal visibility</label>
+            <label class="check"><input type="checkbox" name="observations" value="sidewalk or curb-ramp continuity">Sidewalk or curb-ramp continuity</label>
+            <label class="check"><input type="checkbox" name="observations" value="vehicle turning or stopping activity">Vehicle turning or stopping activity</label>
+            <label class="check"><input type="checkbox" name="observations" value="lighting and sight lines">Lighting and sight lines</label>
+            <label class="check"><input type="checkbox" name="observations" value="construction or temporary condition">Construction or temporary condition</label>
+            <label class="check"><input type="checkbox" name="observations" value="no site visit">No site visit; desk review only</label>
+          </div>
+        </fieldset>
+        <div class="field-grid" style="margin-top:16px">
+          <div class="field full"><label for="context-notes">What did you see?</label><textarea id="context-notes" name="context-notes" placeholder="Stick to observable details. Include what you could not see or verify."></textarea></div>
+          <div class="field full"><label for="uncertainty">What else could explain or change this observation?</label><textarea id="uncertainty" name="uncertainty" placeholder="For example: time of day, weather, changing construction, location uncertainty, or missing records."></textarea></div>
+        </div>
+      </section>
+
+      <section class="audit-section" aria-labelledby="followup-title">
+        <h2 id="followup-title">4. Write one bounded follow-up question</h2>
+        <p>Make the next step something a resident, classmate, or agency reviewer can check. Avoid a conclusion that the data cannot support.</p>
+        <div class="field-grid">
+          <div class="field full"><label for="follow-up">What specific question should be checked next?</label><textarea id="follow-up" name="follow-up" placeholder="Example: Can the current signal timing and crossing geometry at this intersection be confirmed with a daytime site review?"></textarea></div>
+          <div class="field full"><label for="reviewer-role">Review context (optional)</label><input id="reviewer-role" name="reviewer-role" type="text" autocomplete="off" placeholder="Example: resident desk review, community board walk-through, class field audit"></div>
+        </div>
+      </section>
+
+      <div class="audit-actions">
+        <button class="download-button" type="button" id="download-note">Download review note</button>
+        <button class="clear-button" type="reset">Clear worksheet</button>
+      </div>
+      <p id="form-status" class="form-status" aria-live="polite"></p>
+    </form>
+
+    <footer class="audit-footer"><span>Use the map and public guide to check study details before sharing a location note.</span><a href="index.html#map-section">Return to the cluster map</a></footer>
+  </main>
+
+  <script>
+    const form = document.querySelector('#audit-form');
+    const status = document.querySelector('#form-status');
+    const values = (name) => [...form.querySelectorAll(`[name="${name}"]:checked`)].map((item) => item.value);
+    const textValue = (name) => {
+      const field = form.elements.namedItem(name);
+      return field ? field.value.trim() : '';
+    };
+    const buildLines = () => [
+      'NYC STREET-SAFETY COMMUNITY REVIEW NOTE',
+      'This is a manual observation, not a safety grade or causal finding.',
+      '',
+      `Candidate / cluster ID: ${textValue('candidate-id') || 'Not provided'}`,
+      `Borough: ${textValue('borough') || 'Not provided'}`,
+      `Nearest street / intersection: ${textValue('street') || 'Not provided'}`,
+      `Review date: ${textValue('review-date') || 'Not provided'}`,
+      `Approximate time: ${textValue('review-time') || 'Not provided'}`,
+      '',
+      `Evidence checks: ${values('checks').join('; ') || 'None selected'}`,
+      `Evidence notes: ${textValue('data-notes') || 'None'}`,
+      '',
+      `Observed context: ${values('observations').join('; ') || 'None selected'}`,
+      `Observation notes: ${textValue('context-notes') || 'None'}`,
+      `Uncertainty / alternative context: ${textValue('uncertainty') || 'None recorded'}`,
+      '',
+      `Bounded follow-up question: ${textValue('follow-up') || 'Not provided'}`,
+      `Review context: ${textValue('reviewer-role') || 'Not provided'}`,
+      '',
+      'The website does not receive this note. Share it manually if you choose.'
+    ];
+    document.querySelector('#download-note').addEventListener('click', () => {
+      const blob = new Blob([buildLines().join('\n')], { type: 'text/plain;charset=utf-8' });
+      const link = document.createElement('a');
+      link.href = URL.createObjectURL(blob);
+      link.download = 'nyc-street-safety-review-note.txt';
+      link.click();
+      const downloadUrl = link.href;
+      setTimeout(() => URL.revokeObjectURL(downloadUrl), 1000);
+      status.textContent = 'Review note downloaded to your device. It was not sent to the project team.';
+    });
+    form.addEventListener('reset', () => {
+      status.textContent = 'Worksheet cleared. Nothing was sent.';
+    });
+  </script>
+</body>
+</html>

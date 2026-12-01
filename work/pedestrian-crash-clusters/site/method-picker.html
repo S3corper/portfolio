@@ -1,0 +1,191 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="A guide to choosing a spatial analysis method for NYC pedestrian crash data based on the question and available data.">
+  <title>Choose an Analysis Method · NYC Street-Safety Field Notes</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=DM+Sans:wght@400;500;600;700&family=Fraunces:opsz,wght@9..144,600;9..144,700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <style>
+    .picker-wrap{max-width:1000px;margin:auto;padding:50px 28px 78px}
+    .picker-hero{max-width:800px;margin-bottom:33px}
+    .picker-hero h1{font:700 clamp(42px,6vw,68px)/1.03 var(--serif);letter-spacing:-.035em;margin:0}
+    .picker-hero h1 em{font-style:normal;color:var(--green)}
+    .picker-hero>p:last-child{font-size:18px;line-height:1.6;color:#42534a;margin:18px 0 0}
+    .picker-grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(280px,.85fr);gap:22px;align-items:start}
+    .picker-panel,.result-panel{background:#fffdf8;border:1px solid var(--line);box-shadow:3px 4px 0 rgba(31,42,38,.06);padding:23px;border-radius:4px}
+    .picker-panel h2,.result-panel h2{font:700 25px/1.2 var(--serif);margin:0 0 15px}
+    .picker-form{display:grid;gap:20px}
+    .picker-form fieldset{border:0;border-top:1px solid var(--line);padding:15px 0 0;margin:0}
+    .picker-form legend{font-weight:700;font-size:16px;padding:0 0 8px}
+    .choice-list{display:grid;gap:8px}
+    .choice{display:flex;align-items:flex-start;gap:10px;border:1px solid #d9ded6;border-radius:3px;padding:10px 12px;font-size:15px;line-height:1.45;cursor:pointer}
+    .choice:has(input:checked){background:#eaf1e7;border-color:#77927d}
+    .choice input{width:18px;height:18px;accent-color:var(--green);margin:2px 0 0;flex:none}
+    .data-checks{display:grid;gap:10px}
+    .data-check{display:flex;align-items:flex-start;gap:10px;font-size:15px;line-height:1.45}
+    .data-check input{width:18px;height:18px;accent-color:var(--green);margin:2px 0 0;flex:none}
+    .hint{font-size:14px;line-height:1.5;color:var(--muted);margin:7px 0 0}
+    .result-panel{position:sticky;top:18px;background:#f1f4ed}
+    .status-tag{display:inline-block;padding:5px 8px;border-radius:2px;font:10px var(--mono);letter-spacing:.06em;text-transform:uppercase;margin-bottom:11px}
+    .status-current{background:#d8e8d5;color:#234c36}
+    .status-more{background:#f6e7bc;color:#74531c}
+    .status-ready{background:#dceaf0;color:#28536a}
+    .result-panel h3{font:700 27px/1.15 var(--serif);margin:0 0 10px}
+    .result-panel p{font-size:15px;line-height:1.55;color:#46594d;margin:10px 0}
+    .result-panel strong{color:var(--ink)}
+    .method-caveat{border-left:3px solid var(--orange);padding-left:13px;margin-top:17px!important}
+    .method-links{display:flex;gap:15px;flex-wrap:wrap;margin-top:20px}
+    .method-links a{color:var(--green);font-weight:700;text-decoration-thickness:1px;text-underline-offset:3px}
+    .smallprint{font-size:13px!important;color:var(--muted)!important;margin-top:18px!important}
+    .picker-footer{border-top:1px solid var(--line);margin-top:35px;padding-top:17px;color:var(--muted);font-size:14px;display:flex;justify-content:space-between;gap:15px;flex-wrap:wrap}
+    .picker-footer a{color:var(--green);font-weight:700}
+    @media(max-width:760px){.picker-grid{grid-template-columns:1fr}.result-panel{position:static}}
+    @media(max-width:600px){.picker-wrap{padding:36px 19px 56px}.picker-hero>p:last-child{font-size:16px}.picker-panel,.result-panel{padding:18px}.choice{font-size:14px}}
+    @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+  </style>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to the method guide</a>
+  <header class="masthead">
+    <a class="wordmark" href="index.html#top" aria-label="Field Notes, return to project home"><span class="wordmark-mark">AI</span><span>FIELD NOTES <small>NYC · STREET SAFETY</small></span></a>
+    <nav aria-label="Main navigation"><a href="index.html#map-section">Cluster map</a><a href="public-guide.html#methods">Methods guide</a><a href="community-audit.html">Community review</a></nav>
+    <span class="issue">METHOD CHOOSER</span>
+  </header>
+
+  <main id="main" class="picker-wrap">
+    <section class="picker-hero" aria-labelledby="picker-title">
+      <p class="eyebrow"><span class="drawn-star" aria-hidden="true">✳</span> Start with the question and data</p>
+      <h1 id="picker-title">Choose a method.<br><em>Know what it can answer.</em></h1>
+      <p>This small guide suggests an analysis design from your goal and available inputs. It does not run a model or calculate new results. A method is only useful when its data requirements and limits fit the question.</p>
+    </section>
+
+    <div class="picker-grid">
+      <section class="picker-panel" aria-labelledby="form-title">
+        <h2 id="form-title">What are you trying to learn?</h2>
+        <form id="method-form" class="picker-form">
+          <fieldset>
+            <legend>Choose one main question</legend>
+            <div class="choice-list">
+              <label class="choice"><input type="radio" name="goal" value="clusters" checked>Where do crash points form recurring spatial groups?</label>
+              <label class="choice"><input type="radio" name="goal" value="surface">Where are reports concentrated across a continuous area?</label>
+              <label class="choice"><input type="radio" name="goal" value="scan">Are there unusual clusters within defined time and area windows?</label>
+              <label class="choice"><input type="radio" name="goal" value="segments">Which street segments have repeated recorded crashes?</label>
+              <label class="choice"><input type="radio" name="goal" value="rates">How do crash counts relate to pedestrian volume?</label>
+              <label class="choice"><input type="radio" name="goal" value="compare">How do comparable street groups differ?</label>
+            </div>
+          </fieldset>
+          <fieldset>
+            <legend>Which inputs do you have?</legend>
+            <div class="data-checks">
+              <label class="data-check"><input type="checkbox" name="events" checked>Crash point locations and event dates</label>
+              <label class="data-check"><input type="checkbox" name="segments">Street-segment geometry and a map-matching plan</label>
+              <label class="data-check"><input type="checkbox" name="exposure">Pedestrian volumes matched by place and time</label>
+              <label class="data-check"><input type="checkbox" name="comparison">A comparison group with defined matching variables</label>
+              <label class="data-check"><input type="checkbox" name="baseline">A defensible population or comparison baseline</label>
+            </div>
+            <p class="hint">Select only inputs you have checked. A checkbox cannot establish that the data are complete or comparable.</p>
+          </fieldset>
+        </form>
+      </section>
+
+      <section id="recommendation" class="result-panel" aria-labelledby="result-title" aria-live="polite" aria-atomic="true">
+        <span id="status-tag" class="status-tag status-current">Used in this project</span>
+        <h2 id="result-title">Suggested method</h2>
+        <h3 id="method-name">DBSCAN + temporal holdout</h3>
+        <p id="method-answer"><strong>Answers:</strong> where geocoded crash points form spatial groups and whether reports recur near 2022–24 clusters in 2025.</p>
+        <p id="method-needs"><strong>Minimum inputs:</strong> crash locations and dates, a projected coordinate system, and declared neighborhood/minimum-size settings.</p>
+        <p id="method-limits" class="method-caveat"><strong>Limit:</strong> reports are counts, not pedestrian-exposure-adjusted rates. Recurrence is not a forecast, cause, or street grade.</p>
+        <p id="method-data-note" class="smallprint">The current project has these inputs and reports six DBSCAN settings. Its findings are a screening result for manual review.</p>
+        <div class="method-links"><a href="public-guide.html#methods">Read method tradeoffs</a><a href="index.html#cluster-results">See current results</a></div>
+      </section>
+    </div>
+
+    <footer class="picker-footer"><a href="community-audit.html">Record a structured location review</a><a href="index.html#top">Return to the project</a></footer>
+  </main>
+
+  <script>
+    const form = document.querySelector('#method-form');
+    const output = {
+      tag: document.querySelector('#status-tag'),
+      name: document.querySelector('#method-name'),
+      answer: document.querySelector('#method-answer'),
+      needs: document.querySelector('#method-needs'),
+      limits: document.querySelector('#method-limits'),
+      note: document.querySelector('#method-data-note')
+    };
+    const has = (name) => form.elements.namedItem(name)?.checked === true;
+    const recommendations = {
+      clusters: {
+        name: 'DBSCAN + temporal holdout', current: true,
+        answer: 'where geocoded crash points form spatial groups and whether reports recur near 2022–24 clusters in 2025.',
+        needs: 'crash locations and dates, a projected coordinate system, and declared neighborhood/minimum-size settings.',
+        limit: 'reports are counts, not pedestrian-exposure-adjusted rates. Recurrence is not a forecast, cause, or street grade.',
+        note: 'The current project has these inputs and reports six DBSCAN settings. Its findings are a screening result for manual review.'
+      },
+      surface: {
+        name: 'Kernel-density surface', current: false,
+        answer: 'where event points are locally concentrated across a continuous surface, instead of assigning points to discrete clusters.',
+        needs: 'crash locations, a projected coordinate system, and a chosen bandwidth and output cell size.',
+        limit: 'the surface changes with smoothing settings and still represents report concentration, not exposure-adjusted risk or danger.',
+        note: 'This could be a visual cross-check using the current point data. It has not been run for this project.'
+      },
+      scan: {
+        name: 'Space-time scan', current: false,
+        answer: 'whether a specified area/time window has an unusual event concentration relative to a defined background.',
+        needs: 'event dates and locations, predeclared space/time windows, and a defensible baseline. A relative-rate claim needs an at-risk population or suitable comparison.',
+        limit: 'scan windows affect results; a statistical cluster does not explain causes or establish individual risk.',
+        note: 'The project has dates and locations, but a defensible background/baseline has not been established. Treat this as future work.'
+      },
+      segments: {
+        name: 'Street-segment crash counts', current: false,
+        answer: 'which street segments have repeated recorded events, rather than which cluster centroids are nearby.',
+        needs: 'street centerline segments, crash locations/dates, a reproducible map-matching rule, and manual review of uncertain or mid-block matches.',
+        limit: 'segment counts remain counts. Without pedestrian volume, they do not estimate a person’s risk per trip.',
+        note: 'Street segments can add useful location context, but careful event-to-segment assignment is additional analysis not shown in the current results.'
+      },
+      rates: {
+        name: 'Exposure-aware rates at observed sites', current: false,
+        answer: 'how reported crash counts relate to pedestrian volume at the same locations and periods.',
+        needs: 'crash events and pedestrian counts aligned in both place and time; the denominator must represent the same exposure period.',
+        limit: 'the available count sites are sampled and limited. Do not generalize a small set of counts into citywide risk rates.',
+        note: 'The project has no aligned exposure denominator. Only use this method where paired counts actually exist.'
+      },
+      compare: {
+        name: 'Matched location comparison', current: false,
+        answer: 'how a predeclared outcome differs between comparable corridor or street groups after matching on observed context.',
+        needs: 'a comparison group, explicit matching variables (such as borough, street type, and time), and a consistent outcome. Exposure data strengthens rate interpretation.',
+        limit: 'matching reduces measured differences but does not eliminate hidden confounding or establish causality.',
+        note: 'No matched comparison group is included in the current project. This is a future design, not a result.'
+      }
+    };
+    const requiredInputs = {
+      clusters: ['events'], surface: ['events'], scan: ['events', 'baseline'],
+      segments: ['events', 'segments'], rates: ['events', 'exposure'], compare: ['events', 'comparison']
+    };
+    const inputNames = {
+      events: 'crash locations and dates', segments: 'street segments', exposure: 'paired pedestrian exposure',
+      comparison: 'a comparison group', baseline: 'a defensible baseline'
+    };
+    function update() {
+      const goal = form.querySelector('[name="goal"]:checked')?.value || 'clusters';
+      const result = recommendations[goal];
+      const missing = requiredInputs[goal].filter((key) => !has(key));
+      const ready = missing.length === 0;
+      output.tag.textContent = result.current ? 'Implemented in this project' : ready ? 'Inputs selected · method not run' : 'Needs more data';
+      output.tag.className = `status-tag ${result.current ? 'status-current' : ready ? 'status-ready' : 'status-more'}`;
+      output.name.textContent = result.name;
+      output.answer.innerHTML = `<strong>Answers:</strong> ${result.answer}`;
+      output.needs.innerHTML = `<strong>Minimum inputs:</strong> ${result.needs}`;
+      output.limits.innerHTML = `<strong>Limit:</strong> ${result.limit}`;
+      const inputNote = missing.length ? ` Missing: ${missing.map((key) => inputNames[key]).join(', ')}.` : '';
+      output.note.textContent = result.note + inputNote;
+    }
+    form.addEventListener('change', update);
+    update();
+  </script>
+</body>
+</html>

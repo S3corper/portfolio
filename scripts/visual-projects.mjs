@@ -29,8 +29,8 @@ export const visualProjects = [
     tools:['Python','DBSCAN','GeoPandas','NYC Open Data'], metric:'429', metricLabel:'candidate centroids flagged for closer review',
     role:'Crash-data analysis, density clustering, temporal holdout check, and spatial comparison with current NYC DOT priority layers', outcome:'429 centroids passed the recurrence and distance screen; manual review is needed',
     figureCaption:'Concept sketch for the project. Dots are illustrative and do not show actual crash locations.',
-    sourceUrl:'https://nyc-street-safety-audit.genial-tetra-8373.chatgpt.site/', sourceLabel:'Explore the interactive crash-cluster audit ↗',
-    liveProjectUrl:'https://nyc-street-safety-audit.genial-tetra-8373.chatgpt.site/', liveProjectLabel:'Explore the interactive crash-cluster audit ↗',
+    sourceUrl:'https://nyc-street-safety-audit.genial-tetra-8373.chatgpt.site/', sourceLabel:'Open the original hosted audit ↗',
+    liveProjectUrl:'site/', liveProjectLabel:'Explore the GitHub Pages copy ↗',
     note:'Summary based on the linked project audit. Its live page includes the source datasets, analysis code, sensitivity results, and additional limitations.',
     sections:[
       ['The question','Where have pedestrian-injury crashes repeatedly clustered since 2022, and which locations outside published NYC DOT Vision Zero priority layers may merit a closer street-safety review?'],

@@ -1,0 +1,14 @@
+research/_models/
+research/_vision_sample_images/
+research/vision-contact-sheet.jpg
+research/vision-detections-contact-sheet.jpg
+research/_centroid_images/
+# Temporary candidate and inference helper files
+research/_centroid_gallery_13/
+research/_candidate_previews/
+research/_vision_runtime/
+research/_candidate_preview_manifest.json
+research/centroid_gallery_contact.jpg
+research/centroid_gallery_raw_contact.jpg
+research/centroid_gallery_boxes_contact.jpg
+research/candidates_*.jpg

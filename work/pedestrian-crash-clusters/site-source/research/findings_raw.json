@@ -1,0 +1,55 @@
+{
+  "study_period": {
+    "start_date": "2022-01-01",
+    "end_date": "2025-12-31",
+    "query_date": "2026-11-30"
+  },
+  "classification": "Priority corridors are the current official NYC DOT VZV pedestrian KSI lines. NYC DOT's 2023 plan reports 2017–2021 as its KSI reference period; crashes here are an independent 2022–2025 follow-up. Comparison is all other constructed NYC street centerline miles, not a matched-safe sample.",
+  "buffer_meters": 10.0,
+  "priority_corridors": {
+    "crash_events": 14267,
+    "pedestrians_injured": 14684,
+    "pedestrians_killed": 192,
+    "pedestrian_casualties": 14876,
+    "current_centerline_miles": 669.6,
+    "injury_crashes_per_100_centerline_miles_4yr": 2130.8,
+    "pedestrian_casualties_per_100_centerline_miles_4yr": 2221.8
+  },
+  "other_constructed_streets": {
+    "crash_events": 19577,
+    "pedestrians_injured": 20212,
+    "pedestrians_killed": 249,
+    "pedestrian_casualties": 20461,
+    "current_centerline_miles": 5766.2,
+    "injury_crashes_per_100_centerline_miles_4yr": 339.5,
+    "pedestrian_casualties_per_100_centerline_miles_4yr": 354.8
+  },
+  "all_constructed_streets": {
+    "crash_events": 33844,
+    "pedestrians_injured": 34896,
+    "pedestrians_killed": 441,
+    "pedestrian_casualties": 35337,
+    "current_centerline_miles": 6435.8,
+    "injury_crashes_per_100_centerline_miles_4yr": 525.9,
+    "pedestrian_casualties_per_100_centerline_miles_4yr": 549.1
+  },
+  "priority_to_comparison_casualty_rate_ratio": 6.26,
+  "source_info": {
+    "query_timestamp_utc": "2026-11-30T10:19:04+00:00",
+    "query_date": "2026-11-30",
+    "study_period_start_inclusive": "2022-01-01",
+    "study_period_end_exclusive": "2026-01-01",
+    "crashes_dataset": "https://data.cityofnewyork.us/resource/h9gi-nx95.json",
+    "priority_corridors_dataset": "https://data.cityofnewyork.us/resource/36nr-7fbp.geojson",
+    "street_centerline_dataset": "https://data.cityofnewyork.us/resource/inkn-q76z.json",
+    "crash_filter": "crash_date >= '2022-01-01T00:00:00' AND crash_date < '2026-01-01T00:00:00' AND latitude IS NOT NULL AND longitude IS NOT NULL AND latitude != '0' AND longitude != '0' AND (number_of_pedestrians_injured > 0 OR number_of_pedestrians_killed > 0)",
+    "street_filter": "status = '2' AND rw_type = '1' (constructed streets only)",
+    "proximity_rule": "Crash point or street-centerline length within 10 m of an official priority-corridor geometry counts as priority/corridor-adjacent.",
+    "corridor_features": 199,
+    "crash_rows_downloaded": 33844,
+    "constructed_street_segments_downloaded": 99354,
+    "valid_crash_points": 33844,
+    "invalid_coordinates_dropped": 0
+  },
+  "interpretation": "A descriptive proximity comparison of police-reported pedestrian-injury crashes against current street-centerline length. It is not an image-based feature audit, traffic-exposure-adjusted risk estimate, matched comparison, or causal analysis."
+}

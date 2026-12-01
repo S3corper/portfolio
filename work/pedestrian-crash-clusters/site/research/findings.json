@@ -1,0 +1,74 @@
+{
+  "study_period": {
+    "start_date": "2022-01-01",
+    "end_date": "2025-12-31",
+    "query_date": "2026-11-30"
+  },
+  "answer": "In 2022–2025, 14,267 of 33,844 geocoded police-reported crash events involving pedestrian injury or death (42.2%) had a crash point within 10 m of a current NYC DOT Priority Corridor line. The buffers intersect 10.4% of constructed centerline mileage. Casualties per 100 miles of centerline are 2,221.8 inside the buffers and 354.8 outside (crude 6.26× ratio). Crash points are not snapped or joined to street segments; this descriptive proximity comparison is not a street-level or causal rate and does not answer whether visible street features differ.",
+  "scope": "Descriptive 10 m proximity comparison over 2022–2025, following NYC DOT's 2017–2021 KSI reference period. Crash events are grouped by point-in-buffer; mileage is grouped by centerline length inside or outside the same buffers. Crash points are not joined to centerlines, so groups are not matched crash-to-street denominators. No borough, speed, road-type, or traffic-volume matching; no causal or visual-feature conclusion.",
+  "metrics": [
+    {
+      "label": "Crash events involving pedestrian injury or death",
+      "priority_value": 14267,
+      "comparison_value": 19577,
+      "unit": "events (2022–2025; four years)",
+      "caveat": "Crash points within 10 m of official corridor lines versus outside; points are not snapped to street centerlines."
+    },
+    {
+      "label": "Share of four-year geocoded crash events",
+      "priority_value": 42.2,
+      "comparison_value": 57.8,
+      "unit": "percent",
+      "caveat": "Events are assigned by 10 m proximity; this is event share, not casualty share or exposure-adjusted risk."
+    },
+    {
+      "label": "Pedestrians injured or killed",
+      "priority_value": 14876,
+      "comparison_value": 20461,
+      "unit": "people (2022–2025; four years)",
+      "caveat": "Police-reported totals; records can be revised."
+    },
+    {
+      "label": "Share of four-year pedestrian casualties",
+      "priority_value": 42.1,
+      "comparison_value": 57.9,
+      "unit": "percent",
+      "caveat": "Counts reflect geocoded police-reported events; no travel-exposure denominator."
+    },
+    {
+      "label": "Casualties per 100 centerline miles",
+      "priority_value": 2221.8,
+      "comparison_value": 354.8,
+      "unit": "people per 100 centerline miles over four years",
+      "caveat": "Crash points are grouped inside/outside buffers; centerline lengths are clipped inside/outside those buffers. Crash events are not joined to individual streets. Not exposure-adjusted or matched."
+    }
+  ],
+  "sources": [
+    {
+      "name": "NYPD Motor Vehicle Collisions — Crashes",
+      "url": "https://data.cityofnewyork.us/Public-Safety/Motor-Vehicle-Collisions-Crashes/h9gi-nx95"
+    },
+    {
+      "name": "NYC DOT VZV Priority Corridors",
+      "url": "https://data.cityofnewyork.us/Transportation/VZV-Priority-Corridors/36nr-7fbp"
+    },
+    {
+      "name": "NYC Street Centerline (CSCL)",
+      "url": "https://data.cityofnewyork.us/City-Government/NYC-Street-Centerline-CSCL-/inkn-q76z"
+    }
+  ],
+  "visual_result": {
+    "answer": "A small YOLO26n model pilot ran on 13 real street photos. The comparison of visible features between priority and lower-crash streets remains inconclusive because there is no matched comparison-photo sample.",
+    "method": "Screened KartaView coverage within 100 m of three sample points on each of 10 NYC DOT priority corridors. Selected up to two recent frames from distinct photo sequences per corridor. Ran official YOLO26n ONNX (COCO-pretrained) on 13 frames and manually checked class presence in 11 readable frames.",
+    "coverage": "13 frames from 8 of 10 sampled priority corridors, covering the Bronx, Brooklyn, Manhattan, and Queens. Both selected Staten Island lines had no nearby image. Two frames with severe glare or blur were excluded from the manual reference check.",
+    "limitations": "Manual image-level checks found cars in 10/11 readable frames and traffic lights in 6/7 frames where present; one cyclist was missed. These small, single-reviewer checks do not verify counts or box overlap. Images are mostly historical; there is no matched lower-crash image sample. The COCO model cannot label crosswalks, bike lanes, or blocked bike lanes. No visual-feature difference between corridor groups can be concluded.",
+    "model": "Ultralytics YOLO26n, pretrained on COCO, run from the official ONNX v8.4.0 release with ONNX Runtime 1.32.0 on CPU.",
+    "sample_size": 13,
+    "usable_reference_frames": 11,
+    "sampled_corridors_with_images": 8,
+    "sampled_boroughs": ["Bronx", "Brooklyn", "Manhattan", "Queens"],
+    "manual_review": "Single-reviewer image-level class-presence labels; no independent annotation or bounding-box scoring.",
+    "source": "KartaView",
+    "url": "https://kartaview.org/"
+  }
+}

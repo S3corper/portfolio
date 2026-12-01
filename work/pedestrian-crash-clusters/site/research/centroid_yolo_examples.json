@@ -1,0 +1,230 @@
+{
+  "sample_count": 2,
+  "sample_note": "Two additional real KartaView frames near distinct centroids from the 429-candidate recurrence-and-distance screen. These examples are not included in the original 13-frame validation tallies.",
+  "model": "Ultralytics YOLO26n pretrained on COCO, official ONNX release v8.4.0",
+  "model_source": "https://github.com/ultralytics/assets/releases/download/v8.4.0/yolo26n.onnx",
+  "model_license": "AGPL-3.0",
+  "runtime": "ONNX Runtime 1.32.0 CPUExecutionProvider",
+  "confidence_threshold": 0.25,
+  "attribution": "© Grab and KartaView Contributors (CC BY-SA 4.0)",
+  "images": [
+    {
+      "image_id": "2633535896",
+      "sequence_id": "11709001",
+      "capture_time": "2026-09-02 20:50:13.000",
+      "latitude": 40.756335,
+      "longitude": -73.98669,
+      "centroid_distance_m": 81.1,
+      "image_url": "https://cdn.kartaview.org/pr:sharp/aHR0cHM6Ly9zdG9yYWdlMTMub3BlbnN0cmVldGNhbS5vcmcvZmlsZXMvcGhvdG8vMjAyNi85LzIyL3Byb2MvMTE3MDkwMDFfZjY3OGRfNmFiMjNmMzMyMTU1MS5qcGc",
+      "thumbnail_url": "https://cdn.kartaview.org/pr:sharp/aHR0cHM6Ly9zdG9yYWdlMTMub3BlbnN0cmVldGNhbS5vcmcvZmlsZXMvcGhvdG8vMjAyNi85LzIyL2x0aC8xMTcwOTAwMV9mNjc4ZF82YWIyM2YzMzIxNTUxLmpwZw",
+      "auto_image_status": "BLURRED",
+      "width": 2560,
+      "height": 1440,
+      "cluster_id": 42,
+      "street_names": "WEST 39 STREET / 7 AVENUE; 7 AVENUE / WEST 42 STREET; W 42 ST / 7 AVE",
+      "training_events": 36,
+      "holdout_2025_events": 6,
+      "centroid_latitude": 40.75565468590154,
+      "centroid_longitude": -73.98703847763929,
+      "license": "CC BY-SA 4.0",
+      "required_credit": "© Grab and KartaView Contributors (CC BY-SA 4.0)",
+      "manual_view_review": "Manually reviewed: forward-facing street-level view; a signalized intersection and crosswalk are visible; not a 360-degree panorama.",
+      "preview": "images/vision-centroid-2633535896.jpg",
+      "image_width": 2560,
+      "image_height": 1440,
+      "model": "Ultralytics YOLO26n pretrained on COCO, official ONNX release v8.4.0",
+      "model_source": "https://github.com/ultralytics/assets/releases/download/v8.4.0/yolo26n.onnx",
+      "model_license": "AGPL-3.0",
+      "confidence_threshold": 0.25,
+      "detections": [
+        {
+          "class_id": 2,
+          "class_name": "car",
+          "confidence": 0.8339,
+          "bbox_xyxy": [
+            1703,
+            941,
+            2375,
+            1328
+          ]
+        },
+        {
+          "class_id": 2,
+          "class_name": "car",
+          "confidence": 0.7971,
+          "bbox_xyxy": [
+            861,
+            923,
+            1632,
+            1427
+          ]
+        },
+        {
+          "class_id": 0,
+          "class_name": "person",
+          "confidence": 0.3422,
+          "bbox_xyxy": [
+            2490,
+            973,
+            2559,
+            1137
+          ]
+        },
+        {
+          "class_id": 0,
+          "class_name": "person",
+          "confidence": 0.3072,
+          "bbox_xyxy": [
+            24,
+            963,
+            89,
+            1035
+          ]
+        },
+        {
+          "class_id": 2,
+          "class_name": "car",
+          "confidence": 0.2835,
+          "bbox_xyxy": [
+            1658,
+            949,
+            1823,
+            1117
+          ]
+        },
+        {
+          "class_id": 9,
+          "class_name": "traffic light",
+          "confidence": 0.2629,
+          "bbox_xyxy": [
+            991,
+            750,
+            1016,
+            810
+          ]
+        }
+      ],
+      "interpretation": "Raw pretrained object detections for illustrative review; not a hazard classification or a validation metric."
+    },
+    {
+      "image_id": "2634631441",
+      "sequence_id": "11722087",
+      "capture_time": "2026-08-19 17:49:14.000",
+      "latitude": 40.625977,
+      "longitude": -73.928075,
+      "centroid_distance_m": 25.3,
+      "image_url": "https://cdn.kartaview.org/pr:sharp/aHR0cHM6Ly9zdG9yYWdlMTMub3BlbnN0cmVldGNhbS5vcmcvZmlsZXMvcGhvdG8vMjAyNi8xMC8yMC9wcm9jLzExNzIyMDg3XzZiOGFmXzZhZDc2MTdhZDMxY2IuanBn",
+      "thumbnail_url": "https://cdn.kartaview.org/pr:sharp/aHR0cHM6Ly9zdG9yYWdlMTMub3BlbnN0cmVldGNhbS5vcmcvZmlsZXMvcGhvdG8vMjAyNi8xMC8yMC9sdGgvMTE3MjIwODdfNmI4YWZfNmFkNzYxN2FkMzFjYi5qcGc",
+      "auto_image_status": "BLURRED",
+      "width": 2560,
+      "height": 1440,
+      "cluster_id": 330,
+      "street_names": "FLATLANDS AVENUE / UTICA AVENUE; UTICA AVENUE / AVENUE K; UTICA AVE / FLATLANDS AVE",
+      "training_events": 9,
+      "holdout_2025_events": 1,
+      "centroid_latitude": 40.625970800326805,
+      "centroid_longitude": -73.9277752003216,
+      "license": "CC BY-SA 4.0",
+      "required_credit": "© Grab and KartaView Contributors (CC BY-SA 4.0)",
+      "manual_view_review": "Manually reviewed: forward-facing street-level view; a signalized intersection, marked crosswalk, and bus-only lane are visible; not a 360-degree panorama.",
+      "preview": "images/vision-centroid-2634631441.jpg",
+      "image_width": 2560,
+      "image_height": 1440,
+      "model": "Ultralytics YOLO26n pretrained on COCO, official ONNX release v8.4.0",
+      "model_source": "https://github.com/ultralytics/assets/releases/download/v8.4.0/yolo26n.onnx",
+      "model_license": "AGPL-3.0",
+      "confidence_threshold": 0.25,
+      "detections": [
+        {
+          "class_id": 5,
+          "class_name": "bus",
+          "confidence": 0.9022,
+          "bbox_xyxy": [
+            551,
+            858,
+            937,
+            1218
+          ]
+        },
+        {
+          "class_id": 2,
+          "class_name": "car",
+          "confidence": 0.8489,
+          "bbox_xyxy": [
+            0,
+            980,
+            633,
+            1427
+          ]
+        },
+        {
+          "class_id": 5,
+          "class_name": "bus",
+          "confidence": 0.6668,
+          "bbox_xyxy": [
+            1132,
+            966,
+            1361,
+            1068
+          ]
+        },
+        {
+          "class_id": 2,
+          "class_name": "car",
+          "confidence": 0.4272,
+          "bbox_xyxy": [
+            1812,
+            1025,
+            1978,
+            1085
+          ]
+        },
+        {
+          "class_id": 7,
+          "class_name": "truck",
+          "confidence": 0.3791,
+          "bbox_xyxy": [
+            1329,
+            928,
+            1666,
+            1226
+          ]
+        },
+        {
+          "class_id": 2,
+          "class_name": "car",
+          "confidence": 0.301,
+          "bbox_xyxy": [
+            1329,
+            928,
+            1666,
+            1226
+          ]
+        },
+        {
+          "class_id": 2,
+          "class_name": "car",
+          "confidence": 0.2845,
+          "bbox_xyxy": [
+            2122,
+            1024,
+            2287,
+            1094
+          ]
+        },
+        {
+          "class_id": 7,
+          "class_name": "truck",
+          "confidence": 0.2817,
+          "bbox_xyxy": [
+            2130,
+            936,
+            2556,
+            1103
+          ]
+        }
+      ],
+      "interpretation": "Raw pretrained object detections for illustrative review; not a hazard classification or a validation metric."
+    }
+  ]
+}

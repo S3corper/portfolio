@@ -1,0 +1,6416 @@
+{
+  "metadata": {
+    "source": "NYPD Motor Vehicle Collisions - Crashes (NYC Open Data dataset h9gi-nx95)",
+    "source_url": "https://data.cityofnewyork.us/resource/h9gi-nx95.json",
+    "snapshot_date": "2026-11-30",
+    "snapshot_query_timestamp_utc": "2026-11-30T10:19:04+00:00",
+    "total_cached_source_records": 42350,
+    "snapshot_record_count": 800,
+    "selected_date_start": "2026-10-31",
+    "selected_date_end": "2026-11-26",
+    "selection": "Most recent 800 geocoded source records with at least one pedestrian injured or killed, ordered by crash_date descending.",
+    "notice": "Dated fallback snapshot only; not live and not current after 2026-11-30. The fixed analysis uses all eligible complete calendar-year records from 2022-01-01 through 2025-12-31, not this 800-row map snapshot."
+  },
+  "records": [
+    {
+      "crash_date": "2026-11-26T00:00:00",
+      "latitude": "40.79056",
+      "longitude": "-73.97262",
+      "borough": "MANHATTAN",
+      "number_of_pedestrians_injured": "1",
+      "number_of_pedestrians_killed": "0"
+    },
+    {
+      "crash_date": "2026-11-26T00:00:00",
+      "latitude": "40.757107",
+      "longitude": "-73.986404",
+      "borough": "MANHATTAN",
+      "number_of_pedestrians_injured": "1",
+      "number_of_pedestrians_killed": "0"
+    },
+    {
+      "crash_date": "2026-11-26T00:00:00",
+      "latitude": "40.707436",
+      "longitude": "-74.00406",
+      "borough": "MANHATTAN",
+      "number_of_pedestrians_injured": "1",
+      "number_of_pedestrians_killed": "0"
+    },
+    {
+      "crash_date": "2026-11-26T00:00:00",
+      "latitude": "40.748512",
+      "longitude": "-73.87556",
+      "borough": "QUEENS",
+      "number_of_pedestrians_injured": "1",
+      "number_of_pedestrians_killed": "0"
+    },
+    {
+      "crash_date": "2026-11-26T00:00:00",
+      "latitude": "40.618874",
+      "longitude": "-73.95215",
+      "borough": "BROOKLYN",
+      "number_of_pedestrians_injured": "1",
+      "number_of_pedestrians_killed": "0"
+    },
+    {
+      "crash_date": "2026-11-26T00:00:00",
+      "latitude": "40.830227",
+      "longitude": "-73.89857",
+      "borough": "BRONX",
+      "number_of_pedestrians_injured": "1",
+      "number_of_pedestrians_killed": "0"
+    },
+    {
+      "crash_date": "2026-11-26T00:00:00",
+      "latitude": "40.6946",
+      "longitude": "-73.848656",
+      "borough": "QUEENS",
+      "number_of_pedestrians_injured": "1",
+      "number_of_pedestrians_killed": "0"
+    },
+    {
+      "crash_date": "2026-11-26T00:00:00",
+      "latitude": "40.644825",
+      "longitude": "-73.99627",
+      "borough": "BROOKLYN",
+      "number_of_pedestrians_injured": "1",
+      "number_of_pedestrians_killed": "0"
+    },
+    {
+      "crash_date": "2026-11-26T00:00:00",
+      "latitude": "40.71337",
+      "longitude": "-73.93538",
+      "borough": "BROOKLYN",
+      "number_of_pedestrians_injured": "1",
+      "number_of_pedestrians_killed": "0"
+    },
+    {
+      "crash_date": "2026-11-26T00:00:00",
+      "latitude": "40.626774",
+      "longitude": "-73.94688",
+      "borough": "BROOKLYN",
+      "number_of_pedestrians_injured": "1",
+      "number_of_pedestrians_killed": "0"
+    },
+    {
+      "crash_date": "2026-11-26T00:00:00",
+      "latitude": "40.549595",
+      "longitude": "-74.13739",
+      "borough": "STATEN ISLAND",
+      "number_of_pedestrians_injured": "1",
+      "number_of_pedestrians_killed": "0"
+    },
+    {
+      "crash_date": "2026-11-26T00:00:00",
+      "latitude": "40.70717",
+      "longitude": "-73.9449",
+      "borough": "BROOKLYN",
+      "number_of_pedestrians_injured": "1",
+      "number_of_pedestrians_killed": "0"
+    },
+    {
+      "crash_date": "2026-11-26T00:00:00",
+      "latitude": "40.60184",
+      "longitude": "-74.00592",
+      "borough": "BROOKLYN",
+      "number_of_pedestrians_injured": "1",
+      "number_of_pedestrians_killed": "0"
+    },
+    {
+      "crash_date": "2026-11-26T00:00:00",
+      "latitude": "40.639317",
+      "longitude": "-73.95682",
+      "borough": "BROOKLYN",
+      "number_of_pedestrians_injured": "1",
+      "number_of_pedestrians_killed": "0"
+    },
+    {
+      "crash_date": "2026-11-26T00:00:00",
+      "latitude": "40.739918",
+      "longitude": "-73.88147",
+      "borough": "QUEENS",
+      "number_of_pedestrians_injured": "1",
+      "number_of_pedestrians_killed": "0"
+    },
+    {
+      "crash_date": "2026-11-26T00:00:00",
+      "latitude": "40.72159",
+      "longitude": "-73.73101",
+      "borough": "QUEENS",
+      "number_of_pedestrians_injured": "1",
+      "number_of_pedestrians_killed": "0"
+    },
+    {
+      "crash_date": "2026-11-26T00:00:00",
+      "latitude": "40.834732",
+      "longitude": "-73.94067",
+      "borough": "MANHATTAN",
+      "number_of_pedestrians_injured": "1",
+      "number_of_pedestrians_killed": "0"
+    },
+    {
+      "crash_date": "2026-11-26T00:00:00",
+      "latitude": "40.636703",
+      "longitude": "-73.99037",
+      "borough": "BROOKLYN",
+      "number_of_pedestrians_injured": "1",
+      "number_of_pedestrians_killed": "0"
+    },
+    {
+      "crash_date": "2026-11-26T00:00:00",
+      "latitude": "40.834682",
+      "longitude": "-73.94443",
+      "borough": "MANHATTAN",
+      "number_of_pedestrians_injured": "1",
+      "number_of_pedestrians_killed": "0"
+    },
+    {
+      "crash_date": "2026-11-26T00:00:00",
+      "latitude": "40.699356",
+      "longitude": "-73.91215",
+      "borough": "BROOKLYN",
+      "number_of_pedestrians_injured": "1",
+      "number_of_pedestrians_killed": "0"
+    },
+    {
+      "crash_date": "2026-11-26T00:00:00",
+      "latitude": "40.835094",
+      "longitude": "-73.88696",
+      "borough": "BRONX",
+      "number_of_pedestrians_injured": "1",
+      "number_of_pedestrians_killed": "0"
+    },
+    {
+      "crash_date": "2026-11-26T00:00:00",
+      "latitude": "40.616653",
+      "longitude": "-73.972336",
+      "borough": "BROOKLYN",
+      "number_of_pedestrians_injured": "1",
+      "number_of_pedestrians_killed": "0"
+    },
+    {
+      "crash_date": "2026-11-26T00:00:00",
+      "latitude": "40.703728",
+      "longitude": "-73.82154",
+      "borough": "QUEENS",
+      "number_of_pedestrians_injured": "1",
+      "number_of_pedestrians_killed": "0"
+    },
+    {
+      "crash_date": "2026-11-26T00:00:00",
+      "latitude": "40.590748",
+      "longitude": "-73.968376",
+      "borough": "BROOKLYN",
+      "number_of_pedestrians_injured": "1",
+      "number_of_pedestrians_killed": "0"
+    },
+    {
+      "crash_date": "2026-11-26T00:00:00",
+      "latitude": "40.75443",
+      "longitude": "-74.00211",
+      "borough": "MANHATTAN",
+      "number_of_pedestrians_injured": "1",
+      "number_of_pedestrians_killed": "0"
+    },
+    {
+      "crash_date": "2026-11-26T00:00:00",
+      "latitude": "40.60719",
+      "longitude": "-74.16242",
+      "borough": null,
+      "number_of_pedestrians_injured": "0",
+      "number_of_pedestrians_killed": "1"
+    },
+    {
+      "crash_date": "2026-11-26T00:00:00",
+      "latitude": "40.74856",
+      "longitude": "-73.876366",
+      "borough": "QUEENS",
+      "number_of_pedestrians_injured": "1",
+      "number_of_pedestrians_killed": "0"
+    },
+    {
+      "crash_date": "2026-11-26T00:00:00",
+      "latitude": "40.578316",
+      "longitude": "-73.96078",
+      "borough": "BROOKLYN",
+      "number_of_pedestrians_injured": "1",
+      "number_of_pedestrians_killed": "0"
+    },
+    {
+      "crash_date": "2026-11-26T00:00:00",
+      "latitude": "40.818604",
+      "longitude": "-73.88916",
+      "borough": "BRONX",
+      "number_of_pedestrians_injured": "1",
+      "number_of_pedestrians_killed": "0"
+    },
+    {
+      "crash_date": "2026-11-26T00:00:00",
+      "latitude": "40.58217",
+      "longitude": "-73.958954",
+      "borough": "BROOKLYN",
+      "number_of_pedestrians_injured": "1",
+      "number_of_pedestrians_killed": "0"
+    },
+    {
+      "crash_date": "2026-11-26T00:00:00",
+      "latitude": "40.838844",
+      "longitude": "-73.87816",
+      "borough": "BRONX",
+      "number_of_pedestrians_injured": "1",
+      "number_of_pedestrians_killed": "0"
+    },
+    {
+      "crash_date": "2026-11-25T00:00:00",
+      "latitude": "40.805058",
+      "longitude": "-73.93903",
+      "borough": "MANHATTAN",
+      "number_of_pedestrians_injured": "1",
+      "number_of_pedestrians_killed": "0"
+    },
+    {
+      "crash_date": "2026-11-25T00:00:00",
+      "latitude": "40.690235",
+      "longitude": "-73.82456",
+      "borough": "QUEENS",
+      "number_of_pedestrians_injured": "1",
+      "number_of_pedestrians_killed": "0"
+    },
+    {
+      "crash_date": "2026-11-25T00:00:00",
+      "latitude": "40.717678",
+      "longitude": "-73.81712",
+      "borough": "QUEENS",
+      "number_of_pedestrians_injured": "1",
+      "number_of_pedestrians_killed": "0"
+    },
+    {
+      "crash_date": "2026-11-25T00:00:00",
+      "latitude": "40.602272",
+      "longitude": "-73.75336",
+      "borough": "QUEENS",
+      "number_of_pedestrians_injured": "1",
+      "number_of_pedestrians_killed": "0"
+    },
+    {
+      "crash_date": "2026-11-25T00:00:00",
+      "latitude": "40.842068",
+      "longitude": "-73.87608",
+      "borough": "BRONX",
+      "number_of_pedestrians_injured": "1",
+      "number_of_pedestrians_killed": "0"
+    },
+    {
+      "crash_date": "2026-11-25T00:00:00",
+      "latitude": "40.655594",
+      "longitude": "-73.94716",
+      "borough": "BROOKLYN",
+      "number_of_pedestrians_injured": "1",
+      "number_of_pedestrians_killed": "0"
+    },
+    {
+      "crash_date": "2026-11-25T00:00:00",
+      "latitude": "40.796158",
+      "longitude": "-73.94765",
+      "borough": "MANHATTAN",
+      "number_of_pedestrians_injured": "2",
+      "number_of_pedestrians_killed": "0"
+    },
+    {
+      "crash_date": "2026-11-25T00:00:00",
+      "latitude": "40.624523",
+      "longitude": "-74.11701",
+      "borough": "STATEN ISLAND",
+      "number_of_pedestrians_injured": "1",
+      "number_of_pedestrians_killed": "0"
+    },
+    {
+      "crash_date": "2026-11-25T00:00:00",
+      "latitude": "40.593742",
+      "longitude": "-73.960846",
+      "borough": "BROOKLYN",
+      "number_of_pedestrians_injured": "1",
+      "number_of_pedestrians_killed": "0"
+    },
+    {
+      "crash_date": "2026-11-25T00:00:00",
+      "latitude": "40.668797",
+      "longitude": "-73.93112",
+      "borough": "BROOKLYN",
+      "number_of_pedestrians_injured": "1",
+      "number_of_pedestrians_killed": "0"
+    },
+    {
+      "crash_date": "2026-11-25T00:00:00",
+      "latitude": "40.68992",
+      "longitude": "-73.77789",
+      "borough": "QUEENS",
+      "number_of_pedestrians_injured": "1",
+      "number_of_pedestrians_killed": "0"
+    },
+    {
+      "crash_date": "2026-11-25T00:00:00",
+      "latitude": "40.855553",
+      "longitude": "-73.887566",
+      "borough": "BRONX",
+      "number_of_pedestrians_injured": "1",
+      "number_of_pedestrians_killed": "0"
+    },
+    {
+      "crash_date": "2026-11-25T00:00:00",
+      "latitude": "40.665203",
+      "longitude": "-73.90184",
+      "borough": "BROOKLYN",
+      "number_of_pedestrians_injured": "1",
+      "number_of_pedestrians_killed": "0"
+    },
+    {
+      "crash_date": "2026-11-25T00:00:00",
+      "latitude": "40.642384",
+      "longitude": "-73.925385",
+      "borough": "BROOKLYN",
+      "number_of_pedestrians_injured": "1",
+      "number_of_pedestrians_killed": "0"
+    },
+    {
+      "crash_date": "2026-11-25T00:00:00",
+      "latitude": "40.64322",
+      "longitude": "-74.0087",
+      "borough": "BROOKLYN",
+      "number_of_pedestrians_injured": "1",
+      "number_of_pedestrians_killed": "0"
+    },
+    {
+      "crash_date": "2026-11-25T00:00:00",
+      "latitude": "40.614723",
+      "longitude": "-73.975174",
+      "borough": "BROOKLYN",
+      "number_of_pedestrians_injured": "1",
+      "number_of_pedestrians_killed": "0"
+    },
+    {
+      "crash_date": "2026-11-25T00:00:00",
+      "latitude": "40.6937",
+      "longitude": "-73.82783",
+      "borough": "QUEENS",
+      "number_of_pedestrians_injured": "1",
+      "number_of_pedestrians_killed": "0"
+    },
+    {
+      "crash_date": "2026-11-25T00:00:00",
+      "latitude": "40.652462",
+      "longitude": "-73.92285",
+      "borough": "BROOKLYN",
+      "number_of_pedestrians_injured": "1",
+      "number_of_pedestrians_killed": "0"
+    },
+    {
+      "crash_date": "2026-11-25T00:00:00",
+      "latitude": "40.847816",
+      "longitude": "-73.90753",
+      "borough": "BRONX",
+      "number_of_pedestrians_injured": "1",
+      "number_of_pedestrians_killed": "0"
+    },
+    {
+      "crash_date": "2026-11-25T00:00:00",
+      "latitude": "40.758972",
+      "longitude": "-73.89213",
+      "borough": "QUEENS",
+      "number_of_pedestrians_injured": "1",
+      "number_of_pedestrians_killed": "0"
+    },
+    {
+      "crash_date": "2026-11-24T00:00:00",
+      "latitude": "40.685837",
+      "longitude": "-73.82685",
+      "borough": "QUEENS",
+      "number_of_pedestrians_injured": "1",
+      "number_of_pedestrians_killed": "0"
+    },
+    {
+      "crash_date": "2026-11-24T00:00:00",
+      "latitude": "40.738697",
+      "longitude": "-73.85897",
+      "borough": "QUEENS",
+      "number_of_pedestrians_injured": "2",
+      "number_of_pedestrians_killed": "0"
+    },
+    {
+      "crash_date": "2026-11-24T00:00:00",
+      "latitude": "40.760994",
+      "longitude": "-73.99076",
+      "borough": "MANHATTAN",
+      "number_of_pedestrians_injured": "1",
+      "number_of_pedestrians_killed": "0"
+    },
+    {
+      "crash_date": "2026-11-24T00:00:00",
+      "latitude": "40.631466",
+      "longitude": "-74.027794",
+      "borough": "BROOKLYN",
+      "number_of_pedestrians_injured": "1",
+      "number_of_pedestrians_killed": "0"
+    },
+    {
+      "crash_date": "2026-11-24T00:00:00",
+      "latitude": "40.712925",
+      "longitude": "-73.97816",
+      "borough": "MANHATTAN",
+      "number_of_pedestrians_injured": "0",
+      "number_of_pedestrians_killed": "1"
+    },
+    {
+      "crash_date": "2026-11-24T00:00:00",
+      "latitude": "40.68177",
+      "longitude": "-73.96753",
+      "borough": "BROOKLYN",
+      "number_of_pedestrians_injured": "1",
+      "number_of_pedestrians_killed": "0"
+    },
+    {
+      "crash_date": "2026-11-24T00:00:00",
+      "latitude": "40.84398",
+      "longitude": "-73.91386",
+      "borough": "BRONX",
+      "number_of_pedestrians_injured": "1",
+      "number_of_pedestrians_killed": "0"
+    },
+    {
+      "crash_date": "2026-11-24T00:00:00",
+      "latitude": "40.635983",
+      "longitude": "-73.974106",
+      "borough": "BROOKLYN",
+      "number_of_pedestrians_injured": "1",
+      "number_of_pedestrians_killed": "0"
+    },
+    {
+      "crash_date": "2026-11-24T00:00:00",
+      "latitude": "40.59213",
+      "longitude": "-73.78895",
+      "borough": "QUEENS",
+      "number_of_pedestrians_injured": "1",
+      "number_of_pedestrians_killed": "0"
+    },
+    {
+      "crash_date": "2026-11-24T00:00:00",
+      "latitude": "40.85231",
+      "longitude": "-73.8981",
+      "borough": "BRONX",
+      "number_of_pedestrians_injured": "1",
+      "number_of_pedestrians_killed": "0"
+    },
+    {
+      "crash_date": "2026-11-24T00:00:00",
+      "latitude": "40.611404",
+      "longitude": "-74.009514",
+      "borough": "BROOKLYN",
+      "number_of_pedestrians_injured": "1",
+      "number_of_pedestrians_killed": "0"
+    },
+    {
+      "crash_date": "2026-11-24T00:00:00",
+      "latitude": "40.721283",
+      "longitude": "-73.75323",
+      "borough": "QUEENS",
+      "number_of_pedestrians_injured": "1",
+      "number_of_pedestrians_killed": "0"
+    },
+    {
+      "crash_date": "2026-11-24T00:00:00",
+      "latitude": "40.757973",
+      "longitude": "-73.985535",
+      "borough": "MANHATTAN",
+      "number_of_pedestrians_injured": "1",
+      "number_of_pedestrians_killed": "0"
+    },
+    {
+      "crash_date": "2026-11-24T00:00:00",
+      "latitude": "40.627365",
+      "longitude": "-74.16656",
+      "borough": null,
+      "number_of_pedestrians_injured": "1",
+      "number_of_pedestrians_killed": "0"
+    },
+    {
+      "crash_date": "2026-11-24T00:00:00",
+      "latitude": "40.812202",
+      "longitude": "-73.94225",
+      "borough": "MANHATTAN",
+      "number_of_pedestrians_injured": "1",
+      "number_of_pedestrians_killed": "0"
+    },
+    {
+      "crash_date": "2026-11-24T00:00:00",
+      "latitude": "40.86551",
+      "longitude": "-73.86352",
+      "borough": "BRONX",
+      "number_of_pedestrians_injured": "1",
+      "number_of_pedestrians_killed": "0"
+    },
+    {
+      "crash_date": "2026-11-24T00:00:00",
+      "latitude": "40.72129",
+      "longitude": "-73.8115",
+      "borough": "QUEENS",
+      "number_of_pedestrians_injured": "1",
+      "number_of_pedestrians_killed": "0"
+    },
+    {
+      "crash_date": "2026-11-24T00:00:00",
+      "latitude": "40.670242",
+      "longitude": "-73.907",
+      "borough": "BROOKLYN",
+      "number_of_pedestrians_injured": "1",
+      "number_of_pedestrians_killed": "0"
+    },
+    {
+      "crash_date": "2026-11-24T00:00:00",
+      "latitude": "40.727383",
+      "longitude": "-73.8641",
+      "borough": "QUEENS",
+      "number_of_pedestrians_injured": "1",
+      "number_of_pedestrians_killed": "0"
+    },
+    {
+      "crash_date": "2026-11-24T00:00:00",
+      "latitude": "40.737907",
+      "longitude": "-73.87717",
+      "borough": "QUEENS",
+      "number_of_pedestrians_injured": "1",
+      "number_of_pedestrians_killed": "0"
+    },
+    {
+      "crash_date": "2026-11-24T00:00:00",
+      "latitude": "40.68405",
+      "longitude": "-73.977455",
+      "borough": "BROOKLYN",
+      "number_of_pedestrians_injured": "1",
+      "number_of_pedestrians_killed": "0"
+    },
+    {
+      "crash_date": "2026-11-24T00:00:00",
+      "latitude": "40.632793",
+      "longitude": "-74.13404",
+      "borough": null,
+      "number_of_pedestrians_injured": "1",
+      "number_of_pedestrians_killed": "0"
+    },
+    {
+      "crash_date": "2026-11-24T00:00:00",
+      "latitude": "40.846657",
+      "longitude": "-73.89618",
+      "borough": "BRONX",
+      "number_of_pedestrians_injured": "1",
+      "number_of_pedestrians_killed": "0"
+    },
+    {
+      "crash_date": "2026-11-24T00:00:00",
+      "latitude": "40.781715",
+      "longitude": "-73.82384",
+      "borough": "QUEENS",
+      "number_of_pedestrians_injured": "1",
+      "number_of_pedestrians_killed": "0"
+    },
+    {
+      "crash_date": "2026-11-24T00:00:00",
+      "latitude": "40.895374",
+      "longitude": "-73.863556",
+      "borough": "BRONX",
+      "number_of_pedestrians_injured": "1",
+      "number_of_pedestrians_killed": "0"
+    },
+    {
+      "crash_date": "2026-11-24T00:00:00",
+      "latitude": "40.644325",
+      "longitude": "-73.92873",
+      "borough": "BROOKLYN",
+      "number_of_pedestrians_injured": "1",
+      "number_of_pedestrians_killed": "0"
+    },
+    {
+      "crash_date": "2026-11-24T00:00:00",
+      "latitude": "40.77786",
+      "longitude": "-73.94572",
+      "borough": "MANHATTAN",
+      "number_of_pedestrians_injured": "1",
+      "number_of_pedestrians_killed": "0"
+    },
+    {
+      "crash_date": "2026-11-24T00:00:00",
+      "latitude": "40.628387",
+      "longitude": "-73.9243",
+      "borough": "BROOKLYN",
+      "number_of_pedestrians_injured": "1",
+      "number_of_pedestrians_killed": "0"
+    },
+    {
+      "crash_date": "2026-11-24T00:00:00",
+      "latitude": "40.895752",
+      "longitude": "-73.864914",
+      "borough": "BRONX",
+      "number_of_pedestrians_injured": "1",
+      "number_of_pedestrians_killed": "0"
+    },
+    {
+      "crash_date": "2026-11-24T00:00:00",
+      "latitude": "40.58833",
+      "longitude": "-73.804306",
+      "borough": "QUEENS",
+      "number_of_pedestrians_injured": "1",
+      "number_of_pedestrians_killed": "0"
+    },
+    {
+      "crash_date": "2026-11-24T00:00:00",
+      "latitude": "40.81813",
+      "longitude": "-73.891",
+      "borough": "BRONX",
+      "number_of_pedestrians_injured": "1",
+      "number_of_pedestrians_killed": "0"
+    },
+    {
+      "crash_date": "2026-11-24T00:00:00",
+      "latitude": "40.636982",
+      "longitude": "-74.14527",
+      "borough": null,
+      "number_of_pedestrians_injured": "1",
+      "number_of_pedestrians_killed": "0"
+    },
+    {
+      "crash_date": "2026-11-23T00:00:00",
+      "latitude": "40.676876",
+      "longitude": "-73.949844",
+      "borough": "BROOKLYN",
+      "number_of_pedestrians_injured": "1",
+      "number_of_pedestrians_killed": "0"
+    },
+    {
+      "crash_date": "2026-11-23T00:00:00",
+      "latitude": "40.665493",
+      "longitude": "-73.88474",
+      "borough": "BROOKLYN",
+      "number_of_pedestrians_injured": "1",
+      "number_of_pedestrians_killed": "0"
+    },
+    {
+      "crash_date": "2026-11-23T00:00:00",
+      "latitude": "40.828835",
+      "longitude": "-73.827",
+      "borough": "BRONX",
+      "number_of_pedestrians_injured": "2",
+      "number_of_pedestrians_killed": "0"
+    },
+    {
+      "crash_date": "2026-11-23T00:00:00",
+      "latitude": "40.715805",
+      "longitude": "-74.00265",
+      "borough": "MANHATTAN",
+      "number_of_pedestrians_injured": "1",
+      "number_of_pedestrians_killed": "0"
+    },
+    {
+      "crash_date": "2026-11-23T00:00:00",
+      "latitude": "40.822838",
+      "longitude": "-73.94192",
+      "borough": "MANHATTAN",
+      "number_of_pedestrians_injured": "1",
+      "number_of_pedestrians_killed": "0"
+    },
+    {
+      "crash_date": "2026-11-23T00:00:00",
+      "latitude": "40.698208",
+      "longitude": "-73.98203",
+      "borough": "BROOKLYN",
+      "number_of_pedestrians_injured": "1",
+      "number_of_pedestrians_killed": "0"
+    },
+    {
+      "crash_date": "2026-11-23T00:00:00",
+      "latitude": "40.846107",
+      "longitude": "-73.93608",
+      "borough": "MANHATTAN",
+      "number_of_pedestrians_injured": "1",
+      "number_of_pedestrians_killed": "0"
+    },
+    {
+      "crash_date": "2026-11-23T00:00:00",
+      "latitude": "40.72122",
+      "longitude": "-73.8847",
+      "borough": "QUEENS",
+      "number_of_pedestrians_injured": "3",
+      "number_of_pedestrians_killed": "0"
+    },
+    {
+      "crash_date": "2026-11-23T00:00:00",
+      "latitude": "40.71334",
+      "longitude": "-73.87376",
+      "borough": "QUEENS",
+      "number_of_pedestrians_injured": "1",
+      "number_of_pedestrians_killed": "0"
+    },
+    {
+      "crash_date": "2026-11-23T00:00:00",
+      "latitude": "40.873302",
+      "longitude": "-73.85364",
+      "borough": "BRONX",
+      "number_of_pedestrians_injured": "1",
+      "number_of_pedestrians_killed": "0"
+    },
+    {
+      "crash_date": "2026-11-23T00:00:00",
+      "latitude": "40.64644",
+      "longitude": "-73.927864",
+      "borough": "BROOKLYN",
+      "number_of_pedestrians_injured": "1",
+      "number_of_pedestrians_killed": "0"
+    },
+    {
+      "crash_date": "2026-11-23T00:00:00",
+      "latitude": "40.678246",
+      "longitude": "-73.771095",
+      "borough": "QUEENS",
+      "number_of_pedestrians_injured": "1",
+      "number_of_pedestrians_killed": "0"
+    },
+    {
+      "crash_date": "2026-11-23T00:00:00",
+      "latitude": "40.58479",
+      "longitude": "-74.0885",
+      "borough": "STATEN ISLAND",
+      "number_of_pedestrians_injured": "2",
+      "number_of_pedestrians_killed": "0"
+    },
+    {
+      "crash_date": "2026-11-23T00:00:00",
+      "latitude": "40.672333",
+      "longitude": "-73.99893",
+      "borough": "BROOKLYN",
+      "number_of_pedestrians_injured": "1",
+      "number_of_pedestrians_killed": "0"
+    },
+    {
+      "crash_date": "2026-11-23T00:00:00",
+      "latitude": "40.65711",
+      "longitude": "-74.00151",
+      "borough": "BROOKLYN",
+      "number_of_pedestrians_injured": "1",
+      "number_of_pedestrians_killed": "0"
+    },
+    {
+      "crash_date": "2026-11-23T00:00:00",
+      "latitude": "40.768127",
+      "longitude": "-73.87624",
+      "borough": "QUEENS",
+      "number_of_pedestrians_injured": "1",
+      "number_of_pedestrians_killed": "0"
+    },
+    {
+      "crash_date": "2026-11-23T00:00:00",
+      "latitude": "40.689156",
+      "longitude": "-73.78607",
+      "borough": "QUEENS",
+      "number_of_pedestrians_injured": "1",
+      "number_of_pedestrians_killed": "0"
+    },
+    {
+      "crash_date": "2026-11-23T00:00:00",
+      "latitude": "40.747543",
+      "longitude": "-73.97078",
+      "borough": "MANHATTAN",
+      "number_of_pedestrians_injured": "1",
+      "number_of_pedestrians_killed": "0"
+    },
+    {
+      "crash_date": "2026-11-23T00:00:00",
+      "latitude": "40.595028",
+      "longitude": "-73.954735",
+      "borough": "BROOKLYN",
+      "number_of_pedestrians_injured": "1",
+      "number_of_pedestrians_killed": "0"
+    },
+    {
+      "crash_date": "2026-11-23T00:00:00",
+      "latitude": "40.602196",
+      "longitude": "-73.755226",
+      "borough": "QUEENS",
+      "number_of_pedestrians_injured": "1",
+      "number_of_pedestrians_killed": "0"
+    },
+    {
+      "crash_date": "2026-11-23T00:00:00",
+      "latitude": "40.75296",
+      "longitude": "-73.87353",
+      "borough": "QUEENS",
+      "number_of_pedestrians_injured": "1",
+      "number_of_pedestrians_killed": "0"
+    },
+    {
+      "crash_date": "2026-11-23T00:00:00",
+      "latitude": "40.63315",
+      "longitude": "-73.92355",
+      "borough": "BROOKLYN",
+      "number_of_pedestrians_injured": "1",
+      "number_of_pedestrians_killed": "0"
+    },
+    {
+      "crash_date": "2026-11-22T00:00:00",
+      "latitude": "40.87829",
+      "longitude": "-73.870056",
+      "borough": "BRONX",
+      "number_of_pedestrians_injured": "1",
+      "number_of_pedestrians_killed": "0"
+    },
+    {
+      "crash_date": "2026-11-22T00:00:00",
+      "latitude": "40.68186",
+      "longitude": "-73.98827",
+      "borough": "BROOKLYN",
+      "number_of_pedestrians_injured": "1",
+      "number_of_pedestrians_killed": "0"
+    },
+    {
+      "crash_date": "2026-11-22T00:00:00",
+      "latitude": "40.61223",
+      "longitude": "-73.965706",
+      "borough": "BROOKLYN",
+      "number_of_pedestrians_injured": "1",
+      "number_of_pedestrians_killed": "0"
+    },
+    {
+      "crash_date": "2026-11-22T00:00:00",
+      "latitude": "40.75896",
+      "longitude": "-73.82984",
+      "borough": "QUEENS",
+      "number_of_pedestrians_injured": "1",
+      "number_of_pedestrians_killed": "0"
+    },
+    {
+      "crash_date": "2026-11-22T00:00:00",
+      "latitude": "40.76199",
+      "longitude": "-73.86933",
+      "borough": "QUEENS",
+      "number_of_pedestrians_injured": "1",
+      "number_of_pedestrians_killed": "0"
+    },
+    {
+      "crash_date": "2026-11-22T00:00:00",
+      "latitude": "40.677982",
+      "longitude": "-73.87211",
+      "borough": "BROOKLYN",
+      "number_of_pedestrians_injured": "1",
+      "number_of_pedestrians_killed": "0"
+    },
+    {
+      "crash_date": "2026-11-22T00:00:00",
+      "latitude": "40.632492",
+      "longitude": "-73.93414",
+      "borough": "BROOKLYN",
+      "number_of_pedestrians_injured": "1",
+      "number_of_pedestrians_killed": "0"
+    },
+    {
+      "crash_date": "2026-11-22T00:00:00",
+      "latitude": "40.61462",
+      "longitude": "-73.96866",
+      "borough": "BROOKLYN",
+      "number_of_pedestrians_injured": "1",
+      "number_of_pedestrians_killed": "0"
+    },
+    {
+      "crash_date": "2026-11-22T00:00:00",
+      "latitude": "40.693844",
+      "longitude": "-73.901184",
+      "borough": "QUEENS",
+      "number_of_pedestrians_injured": "1",
+      "number_of_pedestrians_killed": "0"
+    },
+    {
+      "crash_date": "2026-11-22T00:00:00",
+      "latitude": "40.71486",
+      "longitude": "-73.96187",
+      "borough": "BROOKLYN",
+      "number_of_pedestrians_injured": "1",
+      "number_of_pedestrians_killed": "0"
+    },
+    {
+      "crash_date": "2026-11-22T00:00:00",
+      "latitude": "40.6589",
+      "longitude": "-73.84179",
+      "borough": "QUEENS",
+      "number_of_pedestrians_injured": "1",
+      "number_of_pedestrians_killed": "0"
+    },
+    {
+      "crash_date": "2026-11-22T00:00:00",
+      "latitude": "40.754734",
+      "longitude": "-73.865135",
+      "borough": "QUEENS",
+      "number_of_pedestrians_injured": "1",
+      "number_of_pedestrians_killed": "0"
+    },
+    {
+      "crash_date": "2026-11-22T00:00:00",
+      "latitude": "40.639294",
+      "longitude": "-74.01278",
+      "borough": "BROOKLYN",
+      "number_of_pedestrians_injured": "1",
+      "number_of_pedestrians_killed": "0"
+    },
+    {
+      "crash_date": "2026-11-22T00:00:00",
+      "latitude": "40.68977",
+      "longitude": "-73.82717",
+      "borough": "QUEENS",
+      "number_of_pedestrians_injured": "1",
+      "number_of_pedestrians_killed": "0"
+    },
+    {
+      "crash_date": "2026-11-22T00:00:00",
+      "latitude": "40.634563",
+      "longitude": "-73.97193",
+      "borough": "BROOKLYN",
+      "number_of_pedestrians_injured": "1",
+      "number_of_pedestrians_killed": "0"
+    },
+    {
+      "crash_date": "2026-11-22T00:00:00",
+      "latitude": "40.695637",
+      "longitude": "-73.80371",
+      "borough": "QUEENS",
+      "number_of_pedestrians_injured": "1",
+      "number_of_pedestrians_killed": "0"
+    },
+    {
+      "crash_date": "2026-11-22T00:00:00",
+      "latitude": "40.839146",
+      "longitude": "-73.886246",
+      "borough": "BRONX",
+      "number_of_pedestrians_injured": "1",
+      "number_of_pedestrians_killed": "0"
+    },
+    {
+      "crash_date": "2026-11-22T00:00:00",
+      "latitude": "40.704132",
+      "longitude": "-73.93024",
+      "borough": "BROOKLYN",
+      "number_of_pedestrians_injured": "1",
+      "number_of_pedestrians_killed": "0"
+    },
+    {
+      "crash_date": "2026-11-22T00:00:00",
+      "latitude": "40.743782",
+      "longitude": "-73.97351",
+      "borough": "MANHATTAN",
+      "number_of_pedestrians_injured": "1",
+      "number_of_pedestrians_killed": "0"
+    },
+    {
+      "crash_date": "2026-11-22T00:00:00",
+      "latitude": "40.8464",
+      "longitude": "-73.89337",
+      "borough": "BRONX",
+      "number_of_pedestrians_injured": "1",
+      "number_of_pedestrians_killed": "0"
+    },
+    {
+      "crash_date": "2026-11-21T00:00:00",
+      "latitude": "40.66973",
+      "longitude": "-73.941",
+      "borough": "BROOKLYN",
+      "number_of_pedestrians_injured": "1",
+      "number_of_pedestrians_killed": "0"
+    },
+    {
+      "crash_date": "2026-11-21T00:00:00",
+      "latitude": "40.75763",
+      "longitude": "-73.82798",
+      "borough": "QUEENS",
+      "number_of_pedestrians_injured": "1",
+      "number_of_pedestrians_killed": "0"
+    },
+    {
+      "crash_date": "2026-11-21T00:00:00",
+      "latitude": "40.761555",
+      "longitude": "-73.99407",
+      "borough": "MANHATTAN",
+      "number_of_pedestrians_injured": "1",
+      "number_of_pedestrians_killed": "0"
+    },
+    {
+      "crash_date": "2026-11-21T00:00:00",
+      "latitude": "40.680138",
+      "longitude": "-73.860535",
+      "borough": "QUEENS",
+      "number_of_pedestrians_injured": "1",
+      "number_of_pedestrians_killed": "0"
+    },
+    {
+      "crash_date": "2026-11-21T00:00:00",
+      "latitude": "40.714622",
+      "longitude": "-73.99818",
+      "borough": "MANHATTAN",
+      "number_of_pedestrians_injured": "1",
+      "number_of_pedestrians_killed": "0"
+    },
+    {
+      "crash_date": "2026-11-21T00:00:00",
+      "latitude": "40.84168",
+      "longitude": "-73.93749",
+      "borough": "MANHATTAN",
+      "number_of_pedestrians_injured": "1",
+      "number_of_pedestrians_killed": "0"
+    },
+    {
+      "crash_date": "2026-11-21T00:00:00",
+      "latitude": "40.83238",
+      "longitude": "-73.8927",
+      "borough": "BRONX",
+      "number_of_pedestrians_injured": "1",
+      "number_of_pedestrians_killed": "0"
+    },
+    {
+      "crash_date": "2026-11-21T00:00:00",
+      "latitude": "40.756268",
+      "longitude": "-73.82352",
+      "borough": "QUEENS",
+      "number_of_pedestrians_injured": "1",
+      "number_of_pedestrians_killed": "0"
+    },
+    {
+      "crash_date": "2026-11-21T00:00:00",
+      "latitude": "40.805016",
+      "longitude": "-73.92108",
+      "borough": "BRONX",
+      "number_of_pedestrians_injured": "1",
+      "number_of_pedestrians_killed": "0"
+    },
+    {
+      "crash_date": "2026-11-21T00:00:00",
+      "latitude": "40.705418",
+      "longitude": "-73.82921",
+      "borough": "QUEENS",
+      "number_of_pedestrians_injured": "2",
+      "number_of_pedestrians_killed": "0"
+    },
+    {
+      "crash_date": "2026-11-21T00:00:00",
+      "latitude": "40.67058",
+      "longitude": "-73.930954",
+      "borough": "BROOKLYN",
+      "number_of_pedestrians_injured": "1",
+      "number_of_pedestrians_killed": "0"
+    },
+    {
+      "crash_date": "2026-11-21T00:00:00",
+      "latitude": "40.889458",
+      "longitude": "-73.89827",
+      "borough": "BRONX",
+      "number_of_pedestrians_injured": "1",
+      "number_of_pedestrians_killed": "0"
+    },
+    {
+      "crash_date": "2026-11-21T00:00:00",
+      "latitude": "40.74094",
+      "longitude": "-73.917244",
+      "borough": "QUEENS",
+      "number_of_pedestrians_injured": "1",
+      "number_of_pedestrians_killed": "0"
+    },
+    {
+      "crash_date": "2026-11-21T00:00:00",
+      "latitude": "40.746643",
+      "longitude": "-73.89139",
+      "borough": "QUEENS",
+      "number_of_pedestrians_injured": "1",
+      "number_of_pedestrians_killed": "0"
+    },
+    {
+      "crash_date": "2026-11-21T00:00:00",
+      "latitude": "40.834732",
+      "longitude": "-73.94067",
+      "borough": "MANHATTAN",
+      "number_of_pedestrians_injured": "1",
+      "number_of_pedestrians_killed": "0"
+    },
+    {
+      "crash_date": "2026-11-21T00:00:00",
+      "latitude": "40.86357",
+      "longitude": "-73.92601",
+      "borough": "MANHATTAN",
+      "number_of_pedestrians_injured": "2",
+      "number_of_pedestrians_killed": "0"
+    },
+    {
+      "crash_date": "2026-11-21T00:00:00",
+      "latitude": "40.736073",
+      "longitude": "-73.77355",
+      "borough": "QUEENS",
+      "number_of_pedestrians_injured": "1",
+      "number_of_pedestrians_killed": "0"
+    },
+    {
+      "crash_date": "2026-11-21T00:00:00",
+      "latitude": "40.7044",
+      "longitude": "-73.923836",
+      "borough": "BROOKLYN",
+      "number_of_pedestrians_injured": "1",
+      "number_of_pedestrians_killed": "0"
+    },
+    {
+      "crash_date": "2026-11-21T00:00:00",
+      "latitude": "40.59392",
+      "longitude": "-73.939644",
+      "borough": "BROOKLYN",
+      "number_of_pedestrians_injured": "1",
+      "number_of_pedestrians_killed": "0"
+    },
+    {
+      "crash_date": "2026-11-21T00:00:00",
+      "latitude": "40.66528",
+      "longitude": "-73.73536",
+      "borough": null,
+      "number_of_pedestrians_injured": "1",
+      "number_of_pedestrians_killed": "0"
+    },
+    {
+      "crash_date": "2026-11-21T00:00:00",
+      "latitude": "40.554893",
+      "longitude": "-74.139",
+      "borough": "STATEN ISLAND",
+      "number_of_pedestrians_injured": "1",
+      "number_of_pedestrians_killed": "0"
+    },
+    {
+      "crash_date": "2026-11-21T00:00:00",
+      "latitude": "40.812862",
+      "longitude": "-73.92342",
+      "borough": "BRONX",
+      "number_of_pedestrians_injured": "1",
+      "number_of_pedestrians_killed": "0"
+    },
+    {
+      "crash_date": "2026-11-20T00:00:00",
+      "latitude": "40.73247",
+      "longitude": "-73.86164",
+      "borough": "QUEENS",
+      "number_of_pedestrians_injured": "1",
+      "number_of_pedestrians_killed": "0"
+    },
+    {
+      "crash_date": "2026-11-20T00:00:00",
+      "latitude": "40.79505",
+      "longitude": "-73.93316",
+      "borough": "MANHATTAN",
+      "number_of_pedestrians_injured": "2",
+      "number_of_pedestrians_killed": "0"
+    },
+    {
+      "crash_date": "2026-11-20T00:00:00",
+      "latitude": "40.662464",
+      "longitude": "-73.91881",
+      "borough": "BROOKLYN",
+      "number_of_pedestrians_injured": "1",
+      "number_of_pedestrians_killed": "0"
+    },
+    {
+      "crash_date": "2026-11-20T00:00:00",
+      "latitude": "40.57519",
+      "longitude": "-74.10077",
+      "borough": "STATEN ISLAND",
+      "number_of_pedestrians_injured": "1",
+      "number_of_pedestrians_killed": "0"
+    },
+    {
+      "crash_date": "2026-11-20T00:00:00",
+      "latitude": "40.723427",
+      "longitude": "-73.99027",
+      "borough": "MANHATTAN",
+      "number_of_pedestrians_injured": "1",
+      "number_of_pedestrians_killed": "0"
+    },
+    {
+      "crash_date": "2026-11-20T00:00:00",
+      "latitude": "40.888836",
+      "longitude": "-73.84371",
+      "borough": "BRONX",
+      "number_of_pedestrians_injured": "1",
+      "number_of_pedestrians_killed": "0"
+    },
+    {
+      "crash_date": "2026-11-20T00:00:00",
+      "latitude": "40.632736",
+      "longitude": "-74.03316",
+      "borough": "BROOKLYN",
+      "number_of_pedestrians_injured": "1",
+      "number_of_pedestrians_killed": "0"
+    },
+    {
+      "crash_date": "2026-11-20T00:00:00",
+      "latitude": "40.722824",
+      "longitude": "-73.82462",
+      "borough": "QUEENS",
+      "number_of_pedestrians_injured": "1",
+      "number_of_pedestrians_killed": "0"
+    },
+    {
+      "crash_date": "2026-11-20T00:00:00",
+      "latitude": "40.6906",
+      "longitude": "-73.924385",
+      "borough": "BROOKLYN",
+      "number_of_pedestrians_injured": "1",
+      "number_of_pedestrians_killed": "0"
+    },
+    {
+      "crash_date": "2026-11-20T00:00:00",
+      "latitude": "40.70087",
+      "longitude": "-73.89852",
+      "borough": "QUEENS",
+      "number_of_pedestrians_injured": "1",
+      "number_of_pedestrians_killed": "0"
+    },
+    {
+      "crash_date": "2026-11-20T00:00:00",
+      "latitude": "40.72209",
+      "longitude": "-73.75797",
+      "borough": "QUEENS",
+      "number_of_pedestrians_injured": "1",
+      "number_of_pedestrians_killed": "0"
+    },
+    {
+      "crash_date": "2026-11-20T00:00:00",
+      "latitude": "40.631905",
+      "longitude": "-74.009705",
+      "borough": "BROOKLYN",
+      "number_of_pedestrians_injured": "1",
+      "number_of_pedestrians_killed": "0"
+    },
+    {
+      "crash_date": "2026-11-20T00:00:00",
+      "latitude": "40.72032",
+      "longitude": "-73.99404",
+      "borough": "MANHATTAN",
+      "number_of_pedestrians_injured": "1",
+      "number_of_pedestrians_killed": "0"
+    },
+    {
+      "crash_date": "2026-11-20T00:00:00",
+      "latitude": "40.88144",
+      "longitude": "-73.84875",
+      "borough": "BRONX",
+      "number_of_pedestrians_injured": "1",
+      "number_of_pedestrians_killed": "0"
+    },
+    {
+      "crash_date": "2026-11-20T00:00:00",
+      "latitude": "40.719624",
+      "longitude": "-73.91132",
+      "borough": "QUEENS",
+      "number_of_pedestrians_injured": "1",
+      "number_of_pedestrians_killed": "0"
+    },
+    {
+      "crash_date": "2026-11-20T00:00:00",
+      "latitude": "40.767258",
+      "longitude": "-73.91715",
+      "borough": "QUEENS",
+      "number_of_pedestrians_injured": "1",
+      "number_of_pedestrians_killed": "0"
+    },
+    {
+      "crash_date": "2026-11-20T00:00:00",
+      "latitude": "40.679825",
+      "longitude": "-73.99514",
+      "borough": "BROOKLYN",
+      "number_of_pedestrians_injured": "1",
+      "number_of_pedestrians_killed": "0"
+    },
+    {
+      "crash_date": "2026-11-20T00:00:00",
+      "latitude": "40.59882",
+      "longitude": "-73.98962",
+      "borough": "BROOKLYN",
+      "number_of_pedestrians_injured": "1",
+      "number_of_pedestrians_killed": "0"
+    },
+    {
+      "crash_date": "2026-11-20T00:00:00",
+      "latitude": "40.862717",
+      "longitude": "-73.90229",
+      "borough": "BRONX",
+      "number_of_pedestrians_injured": "1",
+      "number_of_pedestrians_killed": "0"
+    },
+    {
+      "crash_date": "2026-11-20T00:00:00",
+      "latitude": "40.70001",
+      "longitude": "-73.83089",
+      "borough": "QUEENS",
+      "number_of_pedestrians_injured": "1",
+      "number_of_pedestrians_killed": "0"
+    },
+    {
+      "crash_date": "2026-11-20T00:00:00",
+      "latitude": "40.774323",
+      "longitude": "-73.96148",
+      "borough": "MANHATTAN",
+      "number_of_pedestrians_injured": "1",
+      "number_of_pedestrians_killed": "0"
+    },
+    {
+      "crash_date": "2026-11-20T00:00:00",
+      "latitude": "40.759235",
+      "longitude": "-73.97523",
+      "borough": "MANHATTAN",
+      "number_of_pedestrians_injured": "1",
+      "number_of_pedestrians_killed": "0"
+    },
+    {
+      "crash_date": "2026-11-20T00:00:00",
+      "latitude": "40.744648",
+      "longitude": "-73.95205",
+      "borough": "QUEENS",
+      "number_of_pedestrians_injured": "1",
+      "number_of_pedestrians_killed": "0"
+    },
+    {
+      "crash_date": "2026-11-20T00:00:00",
+      "latitude": "40.807774",
+      "longitude": "-73.94548",
+      "borough": "MANHATTAN",
+      "number_of_pedestrians_injured": "1",
+      "number_of_pedestrians_killed": "0"
+    },
+    {
+      "crash_date": "2026-11-20T00:00:00",
+      "latitude": "40.671528",
+      "longitude": "-73.98026",
+      "borough": "BROOKLYN",
+      "number_of_pedestrians_injured": "1",
+      "number_of_pedestrians_killed": "0"
+    },
+    {
+      "crash_date": "2026-11-20T00:00:00",
+      "latitude": "40.741024",
+      "longitude": "-73.978615",
+      "borough": "MANHATTAN",
+      "number_of_pedestrians_injured": "1",
+      "number_of_pedestrians_killed": "0"
+    },
+    {
+      "crash_date": "2026-11-20T00:00:00",
+      "latitude": "40.67994",
+      "longitude": "-73.884674",
+      "borough": "BROOKLYN",
+      "number_of_pedestrians_injured": "1",
+      "number_of_pedestrians_killed": "0"
+    },
+    {
+      "crash_date": "2026-11-20T00:00:00",
+      "latitude": "40.65249",
+      "longitude": "-73.95266",
+      "borough": "BROOKLYN",
+      "number_of_pedestrians_injured": "1",
+      "number_of_pedestrians_killed": "0"
+    },
+    {
+      "crash_date": "2026-11-20T00:00:00",
+      "latitude": "40.82419",
+      "longitude": "-73.91384",
+      "borough": "BRONX",
+      "number_of_pedestrians_injured": "1",
+      "number_of_pedestrians_killed": "0"
+    },
+    {
+      "crash_date": "2026-11-20T00:00:00",
+      "latitude": "40.64511",
+      "longitude": "-73.97988",
+      "borough": "BROOKLYN",
+      "number_of_pedestrians_injured": "1",
+      "number_of_pedestrians_killed": "0"
+    },
+    {
+      "crash_date": "2026-11-20T00:00:00",
+      "latitude": "40.788692",
+      "longitude": "-73.782295",
+      "borough": "QUEENS",
+      "number_of_pedestrians_injured": "1",
+      "number_of_pedestrians_killed": "0"
+    },
+    {
+      "crash_date": "2026-11-20T00:00:00",
+      "latitude": "40.677208",
+      "longitude": "-73.89724",
+      "borough": "BROOKLYN",
+      "number_of_pedestrians_injured": "1",
+      "number_of_pedestrians_killed": "0"
+    },
+    {
+      "crash_date": "2026-11-20T00:00:00",
+      "latitude": "40.884632",
+      "longitude": "-73.914925",
+      "borough": "BRONX",
+      "number_of_pedestrians_injured": "1",
+      "number_of_pedestrians_killed": "0"
+    },
+    {
+      "crash_date": "2026-11-20T00:00:00",
+      "latitude": "40.863213",
+      "longitude": "-73.867424",
+      "borough": "BRONX",
+      "number_of_pedestrians_injured": "1",
+      "number_of_pedestrians_killed": "0"
+    },
+    {
+      "crash_date": "2026-11-19T00:00:00",
+      "latitude": "40.67094",
+      "longitude": "-73.87793",
+      "borough": "BROOKLYN",
+      "number_of_pedestrians_injured": "1",
+      "number_of_pedestrians_killed": "0"
+    },
+    {
+      "crash_date": "2026-11-19T00:00:00",
+      "latitude": "40.685795",
+      "longitude": "-73.91164",
+      "borough": "BROOKLYN",
+      "number_of_pedestrians_injured": "1",
+      "number_of_pedestrians_killed": "0"
+    },
+    {
+      "crash_date": "2026-11-19T00:00:00",
+      "latitude": "40.857525",
+      "longitude": "-73.88179",
+      "borough": "BRONX",
+      "number_of_pedestrians_injured": "1",
+      "number_of_pedestrians_killed": "0"
+    },
+    {
+      "crash_date": "2026-11-19T00:00:00",
+      "latitude": "40.785877",
+      "longitude": "-73.94922",
+      "borough": "MANHATTAN",
+      "number_of_pedestrians_injured": "1",
+      "number_of_pedestrians_killed": "0"
+    },
+    {
+      "crash_date": "2026-11-19T00:00:00",
+      "latitude": "40.70346",
+      "longitude": "-73.78835",
+      "borough": "QUEENS",
+      "number_of_pedestrians_injured": "1",
+      "number_of_pedestrians_killed": "0"
+    },
+    {
+      "crash_date": "2026-11-19T00:00:00",
+      "latitude": "40.764736",
+      "longitude": "-73.982216",
+      "borough": "MANHATTAN",
+      "number_of_pedestrians_injured": "1",
+      "number_of_pedestrians_killed": "0"
+    },
+    {
+      "crash_date": "2026-11-19T00:00:00",
+      "latitude": "40.718018",
+      "longitude": "-73.999954",
+      "borough": "MANHATTAN",
+      "number_of_pedestrians_injured": "1",
+      "number_of_pedestrians_killed": "0"
+    },
+    {
+      "crash_date": "2026-11-19T00:00:00",
+      "latitude": "40.611313",
+      "longitude": "-73.95167",
+      "borough": "BROOKLYN",
+      "number_of_pedestrians_injured": "1",
+      "number_of_pedestrians_killed": "0"
+    },
+    {
+      "crash_date": "2026-11-19T00:00:00",
+      "latitude": "40.66399",
+      "longitude": "-73.92987",
+      "borough": "BROOKLYN",
+      "number_of_pedestrians_injured": "1",
+      "number_of_pedestrians_killed": "0"
+    },
+    {
+      "crash_date": "2026-11-19T00:00:00",
+      "latitude": "40.6646",
+      "longitude": "-73.994026",
+      "borough": "BROOKLYN",
+      "number_of_pedestrians_injured": "1",
+      "number_of_pedestrians_killed": "0"
+    },
+    {
+      "crash_date": "2026-11-19T00:00:00",
+      "latitude": "40.73444",
+      "longitude": "-74.00618",
+      "borough": "MANHATTAN",
+      "number_of_pedestrians_injured": "1",
+      "number_of_pedestrians_killed": "0"
+    },
+    {
+      "crash_date": "2026-11-19T00:00:00",
+      "latitude": "40.790695",
+      "longitude": "-73.84086",
+      "borough": "QUEENS",
+      "number_of_pedestrians_injured": "1",
+      "number_of_pedestrians_killed": "0"
+    },
+    {
+      "crash_date": "2026-11-19T00:00:00",
+      "latitude": "40.70123",
+      "longitude": "-73.90256",
+      "borough": "QUEENS",
+      "number_of_pedestrians_injured": "1",
+      "number_of_pedestrians_killed": "0"
+    },
+    {
+      "crash_date": "2026-11-19T00:00:00",
+      "latitude": "40.714188",
+      "longitude": "-73.9887",
+      "borough": "MANHATTAN",
+      "number_of_pedestrians_injured": "1",
+      "number_of_pedestrians_killed": "0"
+    },
+    {
+      "crash_date": "2026-11-19T00:00:00",
+      "latitude": "40.766983",
+      "longitude": "-73.91689",
+      "borough": "QUEENS",
+      "number_of_pedestrians_injured": "1",
+      "number_of_pedestrians_killed": "0"
+    },
+    {
+      "crash_date": "2026-11-19T00:00:00",
+      "latitude": "40.710045",
+      "longitude": "-73.74305",
+      "borough": "QUEENS",
+      "number_of_pedestrians_injured": "1",
+      "number_of_pedestrians_killed": "0"
+    },
+    {
+      "crash_date": "2026-11-19T00:00:00",
+      "latitude": "40.575653",
+      "longitude": "-74.104546",
+      "borough": "STATEN ISLAND",
+      "number_of_pedestrians_injured": "1",
+      "number_of_pedestrians_killed": "0"
+    },
+    {
+      "crash_date": "2026-11-19T00:00:00",
+      "latitude": "40.728035",
+      "longitude": "-74.00215",
+      "borough": "MANHATTAN",
+      "number_of_pedestrians_injured": "1",
+      "number_of_pedestrians_killed": "0"
+    },
+    {
+      "crash_date": "2026-11-19T00:00:00",
+      "latitude": "40.829338",
+      "longitude": "-73.92852",
+      "borough": "BRONX",
+      "number_of_pedestrians_injured": "1",
+      "number_of_pedestrians_killed": "0"
+    },
+    {
+      "crash_date": "2026-11-19T00:00:00",
+      "latitude": "40.697117",
+      "longitude": "-73.934006",
+      "borough": "BROOKLYN",
+      "number_of_pedestrians_injured": "1",
+      "number_of_pedestrians_killed": "0"
+    },
+    {
+      "crash_date": "2026-11-19T00:00:00",
+      "latitude": "40.607235",
+      "longitude": "-73.99194",
+      "borough": "BROOKLYN",
+      "number_of_pedestrians_injured": "1",
+      "number_of_pedestrians_killed": "0"
+    },
+    {
+      "crash_date": "2026-11-19T00:00:00",
+      "latitude": "40.7271",
+      "longitude": "-73.9802",
+      "borough": "MANHATTAN",
+      "number_of_pedestrians_injured": "1",
+      "number_of_pedestrians_killed": "0"
+    },
+    {
+      "crash_date": "2026-11-19T00:00:00",
+      "latitude": "40.704113",
+      "longitude": "-73.94785",
+      "borough": "BROOKLYN",
+      "number_of_pedestrians_injured": "1",
+      "number_of_pedestrians_killed": "0"
+    },
+    {
+      "crash_date": "2026-11-19T00:00:00",
+      "latitude": "40.821995",
+      "longitude": "-73.90371",
+      "borough": "BRONX",
+      "number_of_pedestrians_injured": "1",
+      "number_of_pedestrians_killed": "0"
+    },
+    {
+      "crash_date": "2026-11-19T00:00:00",
+      "latitude": "40.72654",
+      "longitude": "-73.8304",
+      "borough": "QUEENS",
+      "number_of_pedestrians_injured": "1",
+      "number_of_pedestrians_killed": "0"
+    },
+    {
+      "crash_date": "2026-11-19T00:00:00",
+      "latitude": "40.84061",
+      "longitude": "-73.94315",
+      "borough": "MANHATTAN",
+      "number_of_pedestrians_injured": "1",
+      "number_of_pedestrians_killed": "0"
+    },
+    {
+      "crash_date": "2026-11-19T00:00:00",
+      "latitude": "40.73247",
+      "longitude": "-73.86164",
+      "borough": "QUEENS",
+      "number_of_pedestrians_injured": "1",
+      "number_of_pedestrians_killed": "0"
+    },
+    {
+      "crash_date": "2026-11-19T00:00:00",
+      "latitude": "40.790295",
+      "longitude": "-73.96939",
+      "borough": "MANHATTAN",
+      "number_of_pedestrians_injured": "1",
+      "number_of_pedestrians_killed": "0"
+    },
+    {
+      "crash_date": "2026-11-19T00:00:00",
+      "latitude": "40.62183",
+      "longitude": "-73.946144",
+      "borough": "BROOKLYN",
+      "number_of_pedestrians_injured": "1",
+      "number_of_pedestrians_killed": "0"
+    },
+    {
+      "crash_date": "2026-11-18T00:00:00",
+      "latitude": "40.881687",
+      "longitude": "-73.902824",
+      "borough": "BRONX",
+      "number_of_pedestrians_injured": "1",
+      "number_of_pedestrians_killed": "0"
+    },
+    {
+      "crash_date": "2026-11-18T00:00:00",
+      "latitude": "40.682693",
+      "longitude": "-73.990425",
+      "borough": "BROOKLYN",
+      "number_of_pedestrians_injured": "1",
+      "number_of_pedestrians_killed": "0"
+    },
+    {
+      "crash_date": "2026-11-18T00:00:00",
+      "latitude": "40.85249",
+      "longitude": "-73.9277",
+      "borough": "MANHATTAN",
+      "number_of_pedestrians_injured": "1",
+      "number_of_pedestrians_killed": "0"
+    },
+    {
+      "crash_date": "2026-11-18T00:00:00",
+      "latitude": "40.822838",
+      "longitude": "-73.94192",
+      "borough": "MANHATTAN",
+      "number_of_pedestrians_injured": "1",
+      "number_of_pedestrians_killed": "0"
+    },
+    {
+      "crash_date": "2026-11-18T00:00:00",
+      "latitude": "40.719833",
+      "longitude": "-73.98754",
+      "borough": "MANHATTAN",
+      "number_of_pedestrians_injured": "1",
+      "number_of_pedestrians_killed": "0"
+    },
+    {
+      "crash_date": "2026-11-18T00:00:00",
+      "latitude": "40.737797",
+      "longitude": "-73.88728",
+      "borough": "QUEENS",
+      "number_of_pedestrians_injured": "1",
+      "number_of_pedestrians_killed": "0"
+    },
+    {
+      "crash_date": "2026-11-18T00:00:00",
+      "latitude": "40.837605",
+      "longitude": "-73.901955",
+      "borough": "BRONX",
+      "number_of_pedestrians_injured": "1",
+      "number_of_pedestrians_killed": "0"
+    },
+    {
+      "crash_date": "2026-11-18T00:00:00",
+      "latitude": "40.702667",
+      "longitude": "-73.944016",
+      "borough": "BROOKLYN",
+      "number_of_pedestrians_injured": "1",
+      "number_of_pedestrians_killed": "0"
+    },
+    {
+      "crash_date": "2026-11-18T00:00:00",
+      "latitude": "40.68138",
+      "longitude": "-73.953514",
+      "borough": "BROOKLYN",
+      "number_of_pedestrians_injured": "1",
+      "number_of_pedestrians_killed": "0"
+    },
+    {
+      "crash_date": "2026-11-18T00:00:00",
+      "latitude": "40.745632",
+      "longitude": "-73.90642",
+      "borough": "QUEENS",
+      "number_of_pedestrians_injured": "1",
+      "number_of_pedestrians_killed": "0"
+    },
+    {
+      "crash_date": "2026-11-18T00:00:00",
+      "latitude": "40.742954",
+      "longitude": "-73.92003",
+      "borough": "QUEENS",
+      "number_of_pedestrians_injured": "1",
+      "number_of_pedestrians_killed": "0"
+    },
+    {
+      "crash_date": "2026-11-18T00:00:00",
+      "latitude": "40.588955",
+      "longitude": "-74.16759",
+      "borough": null,
+      "number_of_pedestrians_injured": "1",
+      "number_of_pedestrians_killed": "0"
+    },
+    {
+      "crash_date": "2026-11-18T00:00:00",
+      "latitude": "40.705227",
+      "longitude": "-73.75205",
+      "borough": "QUEENS",
+      "number_of_pedestrians_injured": "1",
+      "number_of_pedestrians_killed": "0"
+    },
+    {
+      "crash_date": "2026-11-18T00:00:00",
+      "latitude": "40.70636",
+      "longitude": "-73.90526",
+      "borough": "QUEENS",
+      "number_of_pedestrians_injured": "1",
+      "number_of_pedestrians_killed": "0"
+    },
+    {
+      "crash_date": "2026-11-18T00:00:00",
+      "latitude": "40.697716",
+      "longitude": "-73.96773",
+      "borough": "BROOKLYN",
+      "number_of_pedestrians_injured": "1",
+      "number_of_pedestrians_killed": "0"
+    },
+    {
+      "crash_date": "2026-11-18T00:00:00",
+      "latitude": "40.764725",
+      "longitude": "-73.924255",
+      "borough": "QUEENS",
+      "number_of_pedestrians_injured": "1",
+      "number_of_pedestrians_killed": "0"
+    },
+    {
+      "crash_date": "2026-11-18T00:00:00",
+      "latitude": "40.7494",
+      "longitude": "-73.875725",
+      "borough": "QUEENS",
+      "number_of_pedestrians_injured": "1",
+      "number_of_pedestrians_killed": "0"
+    },
+    {
+      "crash_date": "2026-11-18T00:00:00",
+      "latitude": "40.595043",
+      "longitude": "-74.08235",
+      "borough": "STATEN ISLAND",
+      "number_of_pedestrians_injured": "1",
+      "number_of_pedestrians_killed": "0"
+    },
+    {
+      "crash_date": "2026-11-18T00:00:00",
+      "latitude": "40.74544",
+      "longitude": "-73.975395",
+      "borough": "MANHATTAN",
+      "number_of_pedestrians_injured": "1",
+      "number_of_pedestrians_killed": "0"
+    },
+    {
+      "crash_date": "2026-11-18T00:00:00",
+      "latitude": "40.8606",
+      "longitude": "-73.89226",
+      "borough": "BRONX",
+      "number_of_pedestrians_injured": "1",
+      "number_of_pedestrians_killed": "0"
+    },
+    {
+      "crash_date": "2026-11-18T00:00:00",
+      "latitude": "40.850254",
+      "longitude": "-73.900696",
+      "borough": "BRONX",
+      "number_of_pedestrians_injured": "1",
+      "number_of_pedestrians_killed": "0"
+    },
+    {
+      "crash_date": "2026-11-18T00:00:00",
+      "latitude": "40.74532",
+      "longitude": "-73.71519",
+      "borough": "QUEENS",
+      "number_of_pedestrians_injured": "1",
+      "number_of_pedestrians_killed": "0"
+    },
+    {
+      "crash_date": "2026-11-18T00:00:00",
+      "latitude": "40.749577",
+      "longitude": "-73.973946",
+      "borough": "MANHATTAN",
+      "number_of_pedestrians_injured": "1",
+      "number_of_pedestrians_killed": "0"
+    },
+    {
+      "crash_date": "2026-11-18T00:00:00",
+      "latitude": "40.59485",
+      "longitude": "-73.969154",
+      "borough": "BROOKLYN",
+      "number_of_pedestrians_injured": "1",
+      "number_of_pedestrians_killed": "0"
+    },
+    {
+      "crash_date": "2026-11-18T00:00:00",
+      "latitude": "40.665493",
+      "longitude": "-73.921364",
+      "borough": "BROOKLYN",
+      "number_of_pedestrians_injured": "1",
+      "number_of_pedestrians_killed": "0"
+    },
+    {
+      "crash_date": "2026-11-18T00:00:00",
+      "latitude": "40.62971",
+      "longitude": "-73.904854",
+      "borough": "BROOKLYN",
+      "number_of_pedestrians_injured": "1",
+      "number_of_pedestrians_killed": "0"
+    },
+    {
+      "crash_date": "2026-11-18T00:00:00",
+      "latitude": "40.676342",
+      "longitude": "-73.91093",
+      "borough": "BROOKLYN",
+      "number_of_pedestrians_injured": "1",
+      "number_of_pedestrians_killed": "0"
+    },
+    {
+      "crash_date": "2026-11-18T00:00:00",
+      "latitude": "40.680325",
+      "longitude": "-73.82897",
+      "borough": "QUEENS",
+      "number_of_pedestrians_injured": "1",
+      "number_of_pedestrians_killed": "0"
+    },
+    {
+      "crash_date": "2026-11-18T00:00:00",
+      "latitude": "40.558887",
+      "longitude": "-74.19769",
+      "borough": "STATEN ISLAND",
+      "number_of_pedestrians_injured": "1",
+      "number_of_pedestrians_killed": "0"
+    },
+    {
+      "crash_date": "2026-11-18T00:00:00",
+      "latitude": "40.636078",
+      "longitude": "-74.01971",
+      "borough": "BROOKLYN",
+      "number_of_pedestrians_injured": "1",
+      "number_of_pedestrians_killed": "0"
+    },
+    {
+      "crash_date": "2026-11-18T00:00:00",
+      "latitude": "40.561523",
+      "longitude": "-74.17185",
+      "borough": "STATEN ISLAND",
+      "number_of_pedestrians_injured": "1",
+      "number_of_pedestrians_killed": "0"
+    },
+    {
+      "crash_date": "2026-11-17T00:00:00",
+      "latitude": "40.743866",
+      "longitude": "-73.825676",
+      "borough": "QUEENS",
+      "number_of_pedestrians_injured": "1",
+      "number_of_pedestrians_killed": "0"
+    },
+    {
+      "crash_date": "2026-11-17T00:00:00",
+      "latitude": "40.876507",
+      "longitude": "-73.85126",
+      "borough": "BRONX",
+      "number_of_pedestrians_injured": "1",
+      "number_of_pedestrians_killed": "0"
+    },
+    {
+      "crash_date": "2026-11-17T00:00:00",
+      "latitude": "40.601433",
+      "longitude": "-74.00514",
+      "borough": "BROOKLYN",
+      "number_of_pedestrians_injured": "1",
+      "number_of_pedestrians_killed": "0"
+    },
+    {
+      "crash_date": "2026-11-17T00:00:00",
+      "latitude": "40.677982",
+      "longitude": "-73.87211",
+      "borough": "BROOKLYN",
+      "number_of_pedestrians_injured": "1",
+      "number_of_pedestrians_killed": "0"
+    },
+    {
+      "crash_date": "2026-11-17T00:00:00",
+      "latitude": "40.735554",
+      "longitude": "-73.97935",
+      "borough": "MANHATTAN",
+      "number_of_pedestrians_injured": "1",
+      "number_of_pedestrians_killed": "0"
+    },
+    {
+      "crash_date": "2026-11-17T00:00:00",
+      "latitude": "40.75514",
+      "longitude": "-73.92212",
+      "borough": "QUEENS",
+      "number_of_pedestrians_injured": "1",
+      "number_of_pedestrians_killed": "0"
+    },
+    {
+      "crash_date": "2026-11-17T00:00:00",
+      "latitude": "40.709866",
+      "longitude": "-73.96695",
+      "borough": "BROOKLYN",
+      "number_of_pedestrians_injured": "1",
+      "number_of_pedestrians_killed": "0"
+    },
+    {
+      "crash_date": "2026-11-17T00:00:00",
+      "latitude": "40.58667",
+      "longitude": "-73.96615",
+      "borough": "BROOKLYN",
+      "number_of_pedestrians_injured": "1",
+      "number_of_pedestrians_killed": "0"
+    },
+    {
+      "crash_date": "2026-11-17T00:00:00",
+      "latitude": "40.740273",
+      "longitude": "-73.89585",
+      "borough": "QUEENS",
+      "number_of_pedestrians_injured": "1",
+      "number_of_pedestrians_killed": "0"
+    },
+    {
+      "crash_date": "2026-11-17T00:00:00",
+      "latitude": "40.76019",
+      "longitude": "-73.914696",
+      "borough": "QUEENS",
+      "number_of_pedestrians_injured": "1",
+      "number_of_pedestrians_killed": "0"
+    },
+    {
+      "crash_date": "2026-11-17T00:00:00",
+      "latitude": "40.669544",
+      "longitude": "-73.91714",
+      "borough": "BROOKLYN",
+      "number_of_pedestrians_injured": "1",
+      "number_of_pedestrians_killed": "0"
+    },
+    {
+      "crash_date": "2026-11-17T00:00:00",
+      "latitude": "40.58945",
+      "longitude": "-73.96052",
+      "borough": "BROOKLYN",
+      "number_of_pedestrians_injured": "1",
+      "number_of_pedestrians_killed": "0"
+    },
+    {
+      "crash_date": "2026-11-17T00:00:00",
+      "latitude": "40.830715",
+      "longitude": "-73.87409",
+      "borough": "BRONX",
+      "number_of_pedestrians_injured": "1",
+      "number_of_pedestrians_killed": "0"
+    },
+    {
+      "crash_date": "2026-11-17T00:00:00",
+      "latitude": "40.86502",
+      "longitude": "-73.89276",
+      "borough": "BRONX",
+      "number_of_pedestrians_injured": "2",
+      "number_of_pedestrians_killed": "0"
+    },
+    {
+      "crash_date": "2026-11-17T00:00:00",
+      "latitude": "40.774357",
+      "longitude": "-73.90819",
+      "borough": "QUEENS",
+      "number_of_pedestrians_injured": "1",
+      "number_of_pedestrians_killed": "0"
+    },
+    {
+      "crash_date": "2026-11-17T00:00:00",
+      "latitude": "40.683727",
+      "longitude": "-73.967964",
+      "borough": "BROOKLYN",
+      "number_of_pedestrians_injured": "1",
+      "number_of_pedestrians_killed": "0"
+    },
+    {
+      "crash_date": "2026-11-17T00:00:00",
+      "latitude": "40.675236",
+      "longitude": "-73.971054",
+      "borough": "BROOKLYN",
+      "number_of_pedestrians_injured": "1",
+      "number_of_pedestrians_killed": "0"
+    },
+    {
+      "crash_date": "2026-11-17T00:00:00",
+      "latitude": "40.717075",
+      "longitude": "-74.00625",
+      "borough": "MANHATTAN",
+      "number_of_pedestrians_injured": "1",
+      "number_of_pedestrians_killed": "0"
+    },
+    {
+      "crash_date": "2026-11-17T00:00:00",
+      "latitude": "40.82164",
+      "longitude": "-73.93908",
+      "borough": "MANHATTAN",
+      "number_of_pedestrians_injured": "1",
+      "number_of_pedestrians_killed": "0"
+    },
+    {
+      "crash_date": "2026-11-17T00:00:00",
+      "latitude": "40.61652",
+      "longitude": "-73.985855",
+      "borough": "BROOKLYN",
+      "number_of_pedestrians_injured": "1",
+      "number_of_pedestrians_killed": "0"
+    },
+    {
+      "crash_date": "2026-11-17T00:00:00",
+      "latitude": "40.86543",
+      "longitude": "-73.86736",
+      "borough": "BRONX",
+      "number_of_pedestrians_injured": "1",
+      "number_of_pedestrians_killed": "0"
+    },
+    {
+      "crash_date": "2026-11-17T00:00:00",
+      "latitude": "40.65649",
+      "longitude": "-73.88835",
+      "borough": "BROOKLYN",
+      "number_of_pedestrians_injured": "1",
+      "number_of_pedestrians_killed": "0"
+    },
+    {
+      "crash_date": "2026-11-17T00:00:00",
+      "latitude": "40.65265",
+      "longitude": "-73.86979",
+      "borough": "BROOKLYN",
+      "number_of_pedestrians_injured": "1",
+      "number_of_pedestrians_killed": "0"
+    },
+    {
+      "crash_date": "2026-11-17T00:00:00",
+      "latitude": "40.6565",
+      "longitude": "-73.90466",
+      "borough": "BROOKLYN",
+      "number_of_pedestrians_injured": "1",
+      "number_of_pedestrians_killed": "0"
+    },
+    {
+      "crash_date": "2026-11-17T00:00:00",
+      "latitude": "40.772583",
+      "longitude": "-73.910355",
+      "borough": "QUEENS",
+      "number_of_pedestrians_injured": "1",
+      "number_of_pedestrians_killed": "0"
+    },
+    {
+      "crash_date": "2026-11-17T00:00:00",
+      "latitude": "40.658295",
+      "longitude": "-73.93108",
+      "borough": "BROOKLYN",
+      "number_of_pedestrians_injured": "1",
+      "number_of_pedestrians_killed": "0"
+    },
+    {
+      "crash_date": "2026-11-17T00:00:00",
+      "latitude": "40.590546",
+      "longitude": "-74.10534",
+      "borough": "STATEN ISLAND",
+      "number_of_pedestrians_injured": "1",
+      "number_of_pedestrians_killed": "0"
+    },
+    {
+      "crash_date": "2026-11-17T00:00:00",
+      "latitude": "40.629036",
+      "longitude": "-74.165375",
+      "borough": null,
+      "number_of_pedestrians_injured": "1",
+      "number_of_pedestrians_killed": "0"
+    },
+    {
+      "crash_date": "2026-11-17T00:00:00",
+      "latitude": "40.87948",
+      "longitude": "-73.8673",
+      "borough": "BRONX",
+      "number_of_pedestrians_injured": "1",
+      "number_of_pedestrians_killed": "0"
+    },
+    {
+      "crash_date": "2026-11-17T00:00:00",
+      "latitude": "40.682026",
+      "longitude": "-73.873695",
+      "borough": "BROOKLYN",
+      "number_of_pedestrians_injured": "1",
+      "number_of_pedestrians_killed": "0"
+    },
+    {
+      "crash_date": "2026-11-17T00:00:00",
+      "latitude": "40.672348",
+      "longitude": "-73.914085",
+      "borough": "BROOKLYN",
+      "number_of_pedestrians_injured": "1",
+      "number_of_pedestrians_killed": "0"
+    },
+    {
+      "crash_date": "2026-11-17T00:00:00",
+      "latitude": "40.84458",
+      "longitude": "-73.88133",
+      "borough": "BRONX",
+      "number_of_pedestrians_injured": "1",
+      "number_of_pedestrians_killed": "0"
+    },
+    {
+      "crash_date": "2026-11-17T00:00:00",
+      "latitude": "40.76539",
+      "longitude": "-73.938194",
+      "borough": "QUEENS",
+      "number_of_pedestrians_injured": "1",
+      "number_of_pedestrians_killed": "0"
+    },
+    {
+      "crash_date": "2026-11-17T00:00:00",
+      "latitude": "40.89551",
+      "longitude": "-73.85648",
+      "borough": "BRONX",
+      "number_of_pedestrians_injured": "1",
+      "number_of_pedestrians_killed": "0"
+    },
+    {
+      "crash_date": "2026-11-17T00:00:00",
+      "latitude": "40.672367",
+      "longitude": "-73.93079",
+      "borough": "BROOKLYN",
+      "number_of_pedestrians_injured": "1",
+      "number_of_pedestrians_killed": "0"
+    },
+    {
+      "crash_date": "2026-11-17T00:00:00",
+      "latitude": "40.852272",
+      "longitude": "-73.83937",
+      "borough": "BRONX",
+      "number_of_pedestrians_injured": "1",
+      "number_of_pedestrians_killed": "0"
+    },
+    {
+      "crash_date": "2026-11-17T00:00:00",
+      "latitude": "40.79726",
+      "longitude": "-73.94052",
+      "borough": "MANHATTAN",
+      "number_of_pedestrians_injured": "1",
+      "number_of_pedestrians_killed": "0"
+    },
+    {
+      "crash_date": "2026-11-17T00:00:00",
+      "latitude": "40.639988",
+      "longitude": "-73.94841",
+      "borough": "BROOKLYN",
+      "number_of_pedestrians_injured": "1",
+      "number_of_pedestrians_killed": "0"
+    },
+    {
+      "crash_date": "2026-11-17T00:00:00",
+      "latitude": "40.880688",
+      "longitude": "-73.8857",
+      "borough": "BRONX",
+      "number_of_pedestrians_injured": "1",
+      "number_of_pedestrians_killed": "0"
+    },
+    {
+      "crash_date": "2026-11-16T00:00:00",
+      "latitude": "40.69481",
+      "longitude": "-73.79012",
+      "borough": "QUEENS",
+      "number_of_pedestrians_injured": "1",
+      "number_of_pedestrians_killed": "0"
+    },
+    {
+      "crash_date": "2026-11-16T00:00:00",
+      "latitude": "40.836357",
+      "longitude": "-73.86018",
+      "borough": "BRONX",
+      "number_of_pedestrians_injured": "1",
+      "number_of_pedestrians_killed": "0"
+    },
+    {
+      "crash_date": "2026-11-16T00:00:00",
+      "latitude": "40.672333",
+      "longitude": "-73.99893",
+      "borough": "BROOKLYN",
+      "number_of_pedestrians_injured": "1",
+      "number_of_pedestrians_killed": "0"
+    },
+    {
+      "crash_date": "2026-11-16T00:00:00",
+      "latitude": "40.719288",
+      "longitude": "-73.80397",
+      "borough": "QUEENS",
+      "number_of_pedestrians_injured": "1",
+      "number_of_pedestrians_killed": "0"
+    },
+    {
+      "crash_date": "2026-11-16T00:00:00",
+      "latitude": "40.74436",
+      "longitude": "-73.878784",
+      "borough": "QUEENS",
+      "number_of_pedestrians_injured": "1",
+      "number_of_pedestrians_killed": "0"
+    },
+    {
+      "crash_date": "2026-11-16T00:00:00",
+      "latitude": "40.647133",
+      "longitude": "-74.00462",
+      "borough": "BROOKLYN",
+      "number_of_pedestrians_injured": "1",
+      "number_of_pedestrians_killed": "0"
+    },
+    {
+      "crash_date": "2026-11-16T00:00:00",
+      "latitude": "40.664345",
+      "longitude": "-73.93154",
+      "borough": "BROOKLYN",
+      "number_of_pedestrians_injured": "1",
+      "number_of_pedestrians_killed": "0"
+    },
+    {
+      "crash_date": "2026-11-16T00:00:00",
+      "latitude": "40.693535",
+      "longitude": "-73.852875",
+      "borough": "QUEENS",
+      "number_of_pedestrians_injured": "1",
+      "number_of_pedestrians_killed": "0"
+    },
+    {
+      "crash_date": "2026-11-16T00:00:00",
+      "latitude": "40.712654",
+      "longitude": "-73.91051",
+      "borough": "QUEENS",
+      "number_of_pedestrians_injured": "1",
+      "number_of_pedestrians_killed": "0"
+    },
+    {
+      "crash_date": "2026-11-16T00:00:00",
+      "latitude": "40.680054",
+      "longitude": "-73.9409",
+      "borough": "BROOKLYN",
+      "number_of_pedestrians_injured": "1",
+      "number_of_pedestrians_killed": "0"
+    },
+    {
+      "crash_date": "2026-11-16T00:00:00",
+      "latitude": "40.75097",
+      "longitude": "-73.82577",
+      "borough": "QUEENS",
+      "number_of_pedestrians_injured": "1",
+      "number_of_pedestrians_killed": "0"
+    },
+    {
+      "crash_date": "2026-11-16T00:00:00",
+      "latitude": "40.830345",
+      "longitude": "-73.901184",
+      "borough": "BRONX",
+      "number_of_pedestrians_injured": "1",
+      "number_of_pedestrians_killed": "0"
+    },
+    {
+      "crash_date": "2026-11-16T00:00:00",
+      "latitude": "40.85391",
+      "longitude": "-73.88363",
+      "borough": "BRONX",
+      "number_of_pedestrians_injured": "1",
+      "number_of_pedestrians_killed": "0"
+    },
+    {
+      "crash_date": "2026-11-16T00:00:00",
+      "latitude": "40.59219",
+      "longitude": "-74.08739",
+      "borough": "STATEN ISLAND",
+      "number_of_pedestrians_injured": "1",
+      "number_of_pedestrians_killed": "0"
+    },
+    {
+      "crash_date": "2026-11-16T00:00:00",
+      "latitude": "40.64503",
+      "longitude": "-73.919975",
+      "borough": "BROOKLYN",
+      "number_of_pedestrians_injured": "1",
+      "number_of_pedestrians_killed": "0"
+    },
+    {
+      "crash_date": "2026-11-16T00:00:00",
+      "latitude": "40.595028",
+      "longitude": "-73.954735",
+      "borough": "BROOKLYN",
+      "number_of_pedestrians_injured": "1",
+      "number_of_pedestrians_killed": "0"
+    },
+    {
+      "crash_date": "2026-11-16T00:00:00",
+      "latitude": "40.66309",
+      "longitude": "-73.96239",
+      "borough": "BROOKLYN",
+      "number_of_pedestrians_injured": "1",
+      "number_of_pedestrians_killed": "0"
+    },
+    {
+      "crash_date": "2026-11-16T00:00:00",
+      "latitude": "40.689896",
+      "longitude": "-73.946526",
+      "borough": "BROOKLYN",
+      "number_of_pedestrians_injured": "1",
+      "number_of_pedestrians_killed": "0"
+    },
+    {
+      "crash_date": "2026-11-16T00:00:00",
+      "latitude": "40.858448",
+      "longitude": "-73.898506",
+      "borough": "BRONX",
+      "number_of_pedestrians_injured": "1",
+      "number_of_pedestrians_killed": "0"
+    },
+    {
+      "crash_date": "2026-11-16T00:00:00",
+      "latitude": "40.686234",
+      "longitude": "-73.82417",
+      "borough": "QUEENS",
+      "number_of_pedestrians_injured": "1",
+      "number_of_pedestrians_killed": "0"
+    },
+    {
+      "crash_date": "2026-11-16T00:00:00",
+      "latitude": "40.712494",
+      "longitude": "-73.78446",
+      "borough": "QUEENS",
+      "number_of_pedestrians_injured": "1",
+      "number_of_pedestrians_killed": "0"
+    },
+    {
+      "crash_date": "2026-11-16T00:00:00",
+      "latitude": "40.849854",
+      "longitude": "-73.89233",
+      "borough": "BRONX",
+      "number_of_pedestrians_injured": "1",
+      "number_of_pedestrians_killed": "0"
+    },
+    {
+      "crash_date": "2026-11-16T00:00:00",
+      "latitude": "40.844875",
+      "longitude": "-73.86779",
+      "borough": "BRONX",
+      "number_of_pedestrians_injured": "1",
+      "number_of_pedestrians_killed": "0"
+    },
+    {
+      "crash_date": "2026-11-16T00:00:00",
+      "latitude": "40.784977",
+      "longitude": "-73.982635",
+      "borough": "MANHATTAN",
+      "number_of_pedestrians_injured": "1",
+      "number_of_pedestrians_killed": "0"
+    },
+    {
+      "crash_date": "2026-11-16T00:00:00",
+      "latitude": "40.642826",
+      "longitude": "-73.9555",
+      "borough": "BROOKLYN",
+      "number_of_pedestrians_injured": "1",
+      "number_of_pedestrians_killed": "0"
+    },
+    {
+      "crash_date": "2026-11-16T00:00:00",
+      "latitude": "40.631844",
+      "longitude": "-74.152214",
+      "borough": null,
+      "number_of_pedestrians_injured": "1",
+      "number_of_pedestrians_killed": "0"
+    },
+    {
+      "crash_date": "2026-11-16T00:00:00",
+      "latitude": "40.847816",
+      "longitude": "-73.90753",
+      "borough": "BRONX",
+      "number_of_pedestrians_injured": "1",
+      "number_of_pedestrians_killed": "0"
+    },
+    {
+      "crash_date": "2026-11-16T00:00:00",
+      "latitude": "40.679478",
+      "longitude": "-73.75535",
+      "borough": null,
+      "number_of_pedestrians_injured": "1",
+      "number_of_pedestrians_killed": "0"
+    },
+    {
+      "crash_date": "2026-11-16T00:00:00",
+      "latitude": "40.660347",
+      "longitude": "-73.76797",
+      "borough": null,
+      "number_of_pedestrians_injured": "1",
+      "number_of_pedestrians_killed": "0"
+    },
+    {
+      "crash_date": "2026-11-16T00:00:00",
+      "latitude": "40.646885",
+      "longitude": "-73.94915",
+      "borough": "BROOKLYN",
+      "number_of_pedestrians_injured": "1",
+      "number_of_pedestrians_killed": "0"
+    },
+    {
+      "crash_date": "2026-11-16T00:00:00",
+      "latitude": "40.654625",
+      "longitude": "-73.94226",
+      "borough": "BROOKLYN",
+      "number_of_pedestrians_injured": "2",
+      "number_of_pedestrians_killed": "0"
+    },
+    {
+      "crash_date": "2026-11-16T00:00:00",
+      "latitude": "40.698555",
+      "longitude": "-73.90071",
+      "borough": "QUEENS",
+      "number_of_pedestrians_injured": "1",
+      "number_of_pedestrians_killed": "0"
+    },
+    {
+      "crash_date": "2026-11-16T00:00:00",
+      "latitude": "40.610703",
+      "longitude": "-73.92112",
+      "borough": "BROOKLYN",
+      "number_of_pedestrians_injured": "1",
+      "number_of_pedestrians_killed": "0"
+    },
+    {
+      "crash_date": "2026-11-16T00:00:00",
+      "latitude": "40.6481",
+      "longitude": "-73.914734",
+      "borough": "BROOKLYN",
+      "number_of_pedestrians_injured": "1",
+      "number_of_pedestrians_killed": "0"
+    },
+    {
+      "crash_date": "2026-11-16T00:00:00",
+      "latitude": "40.70215",
+      "longitude": "-73.82032",
+      "borough": "QUEENS",
+      "number_of_pedestrians_injured": "1",
+      "number_of_pedestrians_killed": "0"
+    },
+    {
+      "crash_date": "2026-11-16T00:00:00",
+      "latitude": "40.681515",
+      "longitude": "-73.90411",
+      "borough": "BROOKLYN",
+      "number_of_pedestrians_injured": "1",
+      "number_of_pedestrians_killed": "0"
+    },
+    {
+      "crash_date": "2026-11-16T00:00:00",
+      "latitude": "40.815",
+      "longitude": "-73.89401",
+      "borough": "BRONX",
+      "number_of_pedestrians_injured": "2",
+      "number_of_pedestrians_killed": "0"
+    },
+    {
+      "crash_date": "2026-11-16T00:00:00",
+      "latitude": "40.745117",
+      "longitude": "-73.90449",
+      "borough": "QUEENS",
+      "number_of_pedestrians_injured": "1",
+      "number_of_pedestrians_killed": "0"
+    },
+    {
+      "crash_date": "2026-11-15T00:00:00",
+      "latitude": "40.744507",
+      "longitude": "-73.97523",
+      "borough": "MANHATTAN",
+      "number_of_pedestrians_injured": "2",
+      "number_of_pedestrians_killed": "0"
+    },
+    {
+      "crash_date": "2026-11-15T00:00:00",
+      "latitude": "40.70431",
+      "longitude": "-73.919235",
+      "borough": "BROOKLYN",
+      "number_of_pedestrians_injured": "1",
+      "number_of_pedestrians_killed": "0"
+    },
+    {
+      "crash_date": "2026-11-15T00:00:00",
+      "latitude": "40.728767",
+      "longitude": "-73.98443",
+      "borough": "MANHATTAN",
+      "number_of_pedestrians_injured": "1",
+      "number_of_pedestrians_killed": "0"
+    },
+    {
+      "crash_date": "2026-11-15T00:00:00",
+      "latitude": "40.59522",
+      "longitude": "-73.758",
+      "borough": "QUEENS",
+      "number_of_pedestrians_injured": "1",
+      "number_of_pedestrians_killed": "0"
+    },
+    {
+      "crash_date": "2026-11-15T00:00:00",
+      "latitude": "40.727295",
+      "longitude": "-73.812805",
+      "borough": "QUEENS",
+      "number_of_pedestrians_injured": "1",
+      "number_of_pedestrians_killed": "0"
+    },
+    {
+      "crash_date": "2026-11-15T00:00:00",
+      "latitude": "40.81594",
+      "longitude": "-73.90913",
+      "borough": "BRONX",
+      "number_of_pedestrians_injured": "1",
+      "number_of_pedestrians_killed": "0"
+    },
+    {
+      "crash_date": "2026-11-15T00:00:00",
+      "latitude": "40.8429",
+      "longitude": "-73.93842",
+      "borough": "MANHATTAN",
+      "number_of_pedestrians_injured": "1",
+      "number_of_pedestrians_killed": "0"
+    },
+    {
+      "crash_date": "2026-11-15T00:00:00",
+      "latitude": "40.757145",
+      "longitude": "-73.99356",
+      "borough": "MANHATTAN",
+      "number_of_pedestrians_injured": "1",
+      "number_of_pedestrians_killed": "0"
+    },
+    {
+      "crash_date": "2026-11-15T00:00:00",
+      "latitude": "40.837868",
+      "longitude": "-73.863556",
+      "borough": "BRONX",
+      "number_of_pedestrians_injured": "1",
+      "number_of_pedestrians_killed": "0"
+    },
+    {
+      "crash_date": "2026-11-15T00:00:00",
+      "latitude": "40.711414",
+      "longitude": "-73.94769",
+      "borough": "BROOKLYN",
+      "number_of_pedestrians_injured": "1",
+      "number_of_pedestrians_killed": "0"
+    },
+    {
+      "crash_date": "2026-11-15T00:00:00",
+      "latitude": "40.854504",
+      "longitude": "-73.86771",
+      "borough": "BRONX",
+      "number_of_pedestrians_injured": "1",
+      "number_of_pedestrians_killed": "0"
+    },
+    {
+      "crash_date": "2026-11-15T00:00:00",
+      "latitude": "40.805725",
+      "longitude": "-73.954414",
+      "borough": "MANHATTAN",
+      "number_of_pedestrians_injured": "0",
+      "number_of_pedestrians_killed": "1"
+    },
+    {
+      "crash_date": "2026-11-15T00:00:00",
+      "latitude": "40.73599",
+      "longitude": "-73.8655",
+      "borough": "QUEENS",
+      "number_of_pedestrians_injured": "1",
+      "number_of_pedestrians_killed": "0"
+    },
+    {
+      "crash_date": "2026-11-15T00:00:00",
+      "latitude": "40.602646",
+      "longitude": "-73.99462",
+      "borough": "BROOKLYN",
+      "number_of_pedestrians_injured": "1",
+      "number_of_pedestrians_killed": "0"
+    },
+    {
+      "crash_date": "2026-11-15T00:00:00",
+      "latitude": "40.729904",
+      "longitude": "-73.987404",
+      "borough": "MANHATTAN",
+      "number_of_pedestrians_injured": "1",
+      "number_of_pedestrians_killed": "0"
+    },
+    {
+      "crash_date": "2026-11-15T00:00:00",
+      "latitude": "40.57507",
+      "longitude": "-73.9871",
+      "borough": "BROOKLYN",
+      "number_of_pedestrians_injured": "1",
+      "number_of_pedestrians_killed": "0"
+    },
+    {
+      "crash_date": "2026-11-15T00:00:00",
+      "latitude": "40.71512",
+      "longitude": "-73.773575",
+      "borough": "QUEENS",
+      "number_of_pedestrians_injured": "1",
+      "number_of_pedestrians_killed": "0"
+    },
+    {
+      "crash_date": "2026-11-15T00:00:00",
+      "latitude": "40.793316",
+      "longitude": "-73.80949",
+      "borough": "QUEENS",
+      "number_of_pedestrians_injured": "1",
+      "number_of_pedestrians_killed": "0"
+    },
+    {
+      "crash_date": "2026-11-14T00:00:00",
+      "latitude": "40.588955",
+      "longitude": "-74.16759",
+      "borough": null,
+      "number_of_pedestrians_injured": "2",
+      "number_of_pedestrians_killed": "0"
+    },
+    {
+      "crash_date": "2026-11-14T00:00:00",
+      "latitude": "40.676422",
+      "longitude": "-73.941536",
+      "borough": "BROOKLYN",
+      "number_of_pedestrians_injured": "1",
+      "number_of_pedestrians_killed": "0"
+    },
+    {
+      "crash_date": "2026-11-14T00:00:00",
+      "latitude": "40.855366",
+      "longitude": "-73.89877",
+      "borough": "BRONX",
+      "number_of_pedestrians_injured": "1",
+      "number_of_pedestrians_killed": "0"
+    },
+    {
+      "crash_date": "2026-11-14T00:00:00",
+      "latitude": "40.75471",
+      "longitude": "-73.988144",
+      "borough": "MANHATTAN",
+      "number_of_pedestrians_injured": "1",
+      "number_of_pedestrians_killed": "0"
+    },
+    {
+      "crash_date": "2026-11-14T00:00:00",
+      "latitude": "40.822716",
+      "longitude": "-73.90314",
+      "borough": "BRONX",
+      "number_of_pedestrians_injured": "1",
+      "number_of_pedestrians_killed": "0"
+    },
+    {
+      "crash_date": "2026-11-14T00:00:00",
+      "latitude": "40.690018",
+      "longitude": "-73.80323",
+      "borough": "QUEENS",
+      "number_of_pedestrians_injured": "1",
+      "number_of_pedestrians_killed": "0"
+    },
+    {
+      "crash_date": "2026-11-14T00:00:00",
+      "latitude": "40.70846",
+      "longitude": "-73.9458",
+      "borough": "BROOKLYN",
+      "number_of_pedestrians_injured": "1",
+      "number_of_pedestrians_killed": "0"
+    },
+    {
+      "crash_date": "2026-11-14T00:00:00",
+      "latitude": "40.72106",
+      "longitude": "-73.759445",
+      "borough": "QUEENS",
+      "number_of_pedestrians_injured": "1",
+      "number_of_pedestrians_killed": "0"
+    },
+    {
+      "crash_date": "2026-11-14T00:00:00",
+      "latitude": "40.722935",
+      "longitude": "-73.98864",
+      "borough": "MANHATTAN",
+      "number_of_pedestrians_injured": "1",
+      "number_of_pedestrians_killed": "0"
+    },
+    {
+      "crash_date": "2026-11-14T00:00:00",
+      "latitude": "40.670124",
+      "longitude": "-73.95527",
+      "borough": "BROOKLYN",
+      "number_of_pedestrians_injured": "1",
+      "number_of_pedestrians_killed": "0"
+    },
+    {
+      "crash_date": "2026-11-14T00:00:00",
+      "latitude": "40.598835",
+      "longitude": "-73.956406",
+      "borough": "BROOKLYN",
+      "number_of_pedestrians_injured": "1",
+      "number_of_pedestrians_killed": "0"
+    },
+    {
+      "crash_date": "2026-11-14T00:00:00",
+      "latitude": "40.753838",
+      "longitude": "-73.80582",
+      "borough": "QUEENS",
+      "number_of_pedestrians_injured": "1",
+      "number_of_pedestrians_killed": "0"
+    },
+    {
+      "crash_date": "2026-11-14T00:00:00",
+      "latitude": "40.83343",
+      "longitude": "-73.907074",
+      "borough": "BRONX",
+      "number_of_pedestrians_injured": "1",
+      "number_of_pedestrians_killed": "0"
+    },
+    {
+      "crash_date": "2026-11-14T00:00:00",
+      "latitude": "40.751442",
+      "longitude": "-73.97605",
+      "borough": "MANHATTAN",
+      "number_of_pedestrians_injured": "1",
+      "number_of_pedestrians_killed": "0"
+    },
+    {
+      "crash_date": "2026-11-14T00:00:00",
+      "latitude": "40.676037",
+      "longitude": "-73.790344",
+      "borough": "QUEENS",
+      "number_of_pedestrians_injured": "1",
+      "number_of_pedestrians_killed": "0"
+    },
+    {
+      "crash_date": "2026-11-14T00:00:00",
+      "latitude": "40.746063",
+      "longitude": "-73.993996",
+      "borough": "MANHATTAN",
+      "number_of_pedestrians_injured": "1",
+      "number_of_pedestrians_killed": "0"
+    },
+    {
+      "crash_date": "2026-11-14T00:00:00",
+      "latitude": "40.88505",
+      "longitude": "-73.89177",
+      "borough": "BRONX",
+      "number_of_pedestrians_injured": "1",
+      "number_of_pedestrians_killed": "0"
+    },
+    {
+      "crash_date": "2026-11-14T00:00:00",
+      "latitude": "40.687935",
+      "longitude": "-73.91539",
+      "borough": "BROOKLYN",
+      "number_of_pedestrians_injured": "1",
+      "number_of_pedestrians_killed": "0"
+    },
+    {
+      "crash_date": "2026-11-14T00:00:00",
+      "latitude": "40.75208",
+      "longitude": "-73.8819",
+      "borough": "QUEENS",
+      "number_of_pedestrians_injured": "1",
+      "number_of_pedestrians_killed": "0"
+    },
+    {
+      "crash_date": "2026-11-14T00:00:00",
+      "latitude": "40.59275",
+      "longitude": "-73.95015",
+      "borough": "BROOKLYN",
+      "number_of_pedestrians_injured": "1",
+      "number_of_pedestrians_killed": "0"
+    },
+    {
+      "crash_date": "2026-11-14T00:00:00",
+      "latitude": "40.851795",
+      "longitude": "-73.90278",
+      "borough": "BRONX",
+      "number_of_pedestrians_injured": "1",
+      "number_of_pedestrians_killed": "0"
+    },
+    {
+      "crash_date": "2026-11-14T00:00:00",
+      "latitude": "40.713993",
+      "longitude": "-73.9581",
+      "borough": "BROOKLYN",
+      "number_of_pedestrians_injured": "1",
+      "number_of_pedestrians_killed": "0"
+    },
+    {
+      "crash_date": "2026-11-14T00:00:00",
+      "latitude": "40.686497",
+      "longitude": "-73.9168",
+      "borough": "BROOKLYN",
+      "number_of_pedestrians_injured": "1",
+      "number_of_pedestrians_killed": "0"
+    },
+    {
+      "crash_date": "2026-11-13T00:00:00",
+      "latitude": "40.825596",
+      "longitude": "-73.82098",
+      "borough": "BRONX",
+      "number_of_pedestrians_injured": "1",
+      "number_of_pedestrians_killed": "0"
+    },
+    {
+      "crash_date": "2026-11-13T00:00:00",
+      "latitude": "40.749954",
+      "longitude": "-73.863144",
+      "borough": "QUEENS",
+      "number_of_pedestrians_injured": "1",
+      "number_of_pedestrians_killed": "0"
+    },
+    {
+      "crash_date": "2026-11-13T00:00:00",
+      "latitude": "40.737362",
+      "longitude": "-73.99684",
+      "borough": "MANHATTAN",
+      "number_of_pedestrians_injured": "1",
+      "number_of_pedestrians_killed": "0"
+    },
+    {
+      "crash_date": "2026-11-13T00:00:00",
+      "latitude": "40.750988",
+      "longitude": "-73.975365",
+      "borough": "MANHATTAN",
+      "number_of_pedestrians_injured": "1",
+      "number_of_pedestrians_killed": "0"
+    },
+    {
+      "crash_date": "2026-11-13T00:00:00",
+      "latitude": "40.62518",
+      "longitude": "-73.961395",
+      "borough": "BROOKLYN",
+      "number_of_pedestrians_injured": "1",
+      "number_of_pedestrians_killed": "0"
+    },
+    {
+      "crash_date": "2026-11-13T00:00:00",
+      "latitude": "40.652645",
+      "longitude": "-73.94977",
+      "borough": "BROOKLYN",
+      "number_of_pedestrians_injured": "1",
+      "number_of_pedestrians_killed": "0"
+    },
+    {
+      "crash_date": "2026-11-13T00:00:00",
+      "latitude": "40.747078",
+      "longitude": "-73.98134",
+      "borough": "MANHATTAN",
+      "number_of_pedestrians_injured": "1",
+      "number_of_pedestrians_killed": "0"
+    },
+    {
+      "crash_date": "2026-11-13T00:00:00",
+      "latitude": "40.61308",
+      "longitude": "-74.12256",
+      "borough": "STATEN ISLAND",
+      "number_of_pedestrians_injured": "1",
+      "number_of_pedestrians_killed": "0"
+    },
+    {
+      "crash_date": "2026-11-13T00:00:00",
+      "latitude": "40.776016",
+      "longitude": "-73.98724",
+      "borough": "MANHATTAN",
+      "number_of_pedestrians_injured": "1",
+      "number_of_pedestrians_killed": "0"
+    },
+    {
+      "crash_date": "2026-11-13T00:00:00",
+      "latitude": "40.664165",
+      "longitude": "-73.99055",
+      "borough": "BROOKLYN",
+      "number_of_pedestrians_injured": "1",
+      "number_of_pedestrians_killed": "0"
+    },
+    {
+      "crash_date": "2026-11-13T00:00:00",
+      "latitude": "40.804344",
+      "longitude": "-73.92157",
+      "borough": "BRONX",
+      "number_of_pedestrians_injured": "1",
+      "number_of_pedestrians_killed": "0"
+    },
+    {
+      "crash_date": "2026-11-13T00:00:00",
+      "latitude": "40.610172",
+      "longitude": "-74.12145",
+      "borough": "STATEN ISLAND",
+      "number_of_pedestrians_injured": "1",
+      "number_of_pedestrians_killed": "0"
+    },
+    {
+      "crash_date": "2026-11-13T00:00:00",
+      "latitude": "40.630283",
+      "longitude": "-73.97816",
+      "borough": "BROOKLYN",
+      "number_of_pedestrians_injured": "1",
+      "number_of_pedestrians_killed": "0"
+    },
+    {
+      "crash_date": "2026-11-13T00:00:00",
+      "latitude": "40.56524",
+      "longitude": "-74.1814",
+      "borough": "STATEN ISLAND",
+      "number_of_pedestrians_injured": "1",
+      "number_of_pedestrians_killed": "0"
+    },
+    {
+      "crash_date": "2026-11-13T00:00:00",
+      "latitude": "40.579437",
+      "longitude": "-74.108795",
+      "borough": "STATEN ISLAND",
+      "number_of_pedestrians_injured": "1",
+      "number_of_pedestrians_killed": "0"
+    },
+    {
+      "crash_date": "2026-11-13T00:00:00",
+      "latitude": "40.900433",
+      "longitude": "-73.86198",
+      "borough": "BRONX",
+      "number_of_pedestrians_injured": "1",
+      "number_of_pedestrians_killed": "0"
+    },
+    {
+      "crash_date": "2026-11-13T00:00:00",
+      "latitude": "40.746742",
+      "longitude": "-73.76316",
+      "borough": "QUEENS",
+      "number_of_pedestrians_injured": "1",
+      "number_of_pedestrians_killed": "0"
+    },
+    {
+      "crash_date": "2026-11-13T00:00:00",
+      "latitude": "40.81876",
+      "longitude": "-73.90875",
+      "borough": "BRONX",
+      "number_of_pedestrians_injured": "2",
+      "number_of_pedestrians_killed": "0"
+    },
+    {
+      "crash_date": "2026-11-13T00:00:00",
+      "latitude": "40.71837",
+      "longitude": "-73.84056",
+      "borough": "QUEENS",
+      "number_of_pedestrians_injured": "1",
+      "number_of_pedestrians_killed": "0"
+    },
+    {
+      "crash_date": "2026-11-13T00:00:00",
+      "latitude": "40.61439",
+      "longitude": "-74.15766",
+      "borough": null,
+      "number_of_pedestrians_injured": "1",
+      "number_of_pedestrians_killed": "0"
+    },
+    {
+      "crash_date": "2026-11-13T00:00:00",
+      "latitude": "40.729294",
+      "longitude": "-73.852234",
+      "borough": "QUEENS",
+      "number_of_pedestrians_injured": "1",
+      "number_of_pedestrians_killed": "0"
+    },
+    {
+      "crash_date": "2026-11-13T00:00:00",
+      "latitude": "40.74088",
+      "longitude": "-73.99007",
+      "borough": "MANHATTAN",
+      "number_of_pedestrians_injured": "1",
+      "number_of_pedestrians_killed": "0"
+    },
+    {
+      "crash_date": "2026-11-13T00:00:00",
+      "latitude": "40.80949",
+      "longitude": "-73.95166",
+      "borough": "MANHATTAN",
+      "number_of_pedestrians_injured": "1",
+      "number_of_pedestrians_killed": "0"
+    },
+    {
+      "crash_date": "2026-11-13T00:00:00",
+      "latitude": "40.625458",
+      "longitude": "-74.00565",
+      "borough": "BROOKLYN",
+      "number_of_pedestrians_injured": "1",
+      "number_of_pedestrians_killed": "0"
+    },
+    {
+      "crash_date": "2026-11-13T00:00:00",
+      "latitude": "40.74061",
+      "longitude": "-73.712456",
+      "borough": "QUEENS",
+      "number_of_pedestrians_injured": "1",
+      "number_of_pedestrians_killed": "0"
+    },
+    {
+      "crash_date": "2026-11-13T00:00:00",
+      "latitude": "40.87774",
+      "longitude": "-73.86582",
+      "borough": "BRONX",
+      "number_of_pedestrians_injured": "1",
+      "number_of_pedestrians_killed": "0"
+    },
+    {
+      "crash_date": "2026-11-13T00:00:00",
+      "latitude": "40.694214",
+      "longitude": "-73.75309",
+      "borough": "QUEENS",
+      "number_of_pedestrians_injured": "1",
+      "number_of_pedestrians_killed": "0"
+    },
+    {
+      "crash_date": "2026-11-13T00:00:00",
+      "latitude": "40.888092",
+      "longitude": "-73.853546",
+      "borough": "BRONX",
+      "number_of_pedestrians_injured": "1",
+      "number_of_pedestrians_killed": "0"
+    },
+    {
+      "crash_date": "2026-11-13T00:00:00",
+      "latitude": "40.762287",
+      "longitude": "-73.97026",
+      "borough": "MANHATTAN",
+      "number_of_pedestrians_injured": "1",
+      "number_of_pedestrians_killed": "0"
+    },
+    {
+      "crash_date": "2026-11-13T00:00:00",
+      "latitude": "40.72459",
+      "longitude": "-73.99128",
+      "borough": "MANHATTAN",
+      "number_of_pedestrians_injured": "1",
+      "number_of_pedestrians_killed": "0"
+    },
+    {
+      "crash_date": "2026-11-13T00:00:00",
+      "latitude": "40.707775",
+      "longitude": "-73.834724",
+      "borough": "QUEENS",
+      "number_of_pedestrians_injured": "1",
+      "number_of_pedestrians_killed": "0"
+    },
+    {
+      "crash_date": "2026-11-13T00:00:00",
+      "latitude": "40.79719",
+      "longitude": "-73.9718",
+      "borough": "MANHATTAN",
+      "number_of_pedestrians_injured": "1",
+      "number_of_pedestrians_killed": "0"
+    },
+    {
+      "crash_date": "2026-11-13T00:00:00",
+      "latitude": "40.65777",
+      "longitude": "-73.93961",
+      "borough": "BROOKLYN",
+      "number_of_pedestrians_injured": "0",
+      "number_of_pedestrians_killed": "1"
+    },
+    {
+      "crash_date": "2026-11-13T00:00:00",
+      "latitude": "40.619576",
+      "longitude": "-74.0046",
+      "borough": "BROOKLYN",
+      "number_of_pedestrians_injured": "1",
+      "number_of_pedestrians_killed": "0"
+    },
+    {
+      "crash_date": "2026-11-13T00:00:00",
+      "latitude": "40.618324",
+      "longitude": "-73.957184",
+      "borough": "BROOKLYN",
+      "number_of_pedestrians_injured": "1",
+      "number_of_pedestrians_killed": "0"
+    },
+    {
+      "crash_date": "2026-11-13T00:00:00",
+      "latitude": "40.668552",
+      "longitude": "-73.80986",
+      "borough": "QUEENS",
+      "number_of_pedestrians_injured": "1",
+      "number_of_pedestrians_killed": "0"
+    },
+    {
+      "crash_date": "2026-11-13T00:00:00",
+      "latitude": "40.766888",
+      "longitude": "-73.82395",
+      "borough": "QUEENS",
+      "number_of_pedestrians_injured": "1",
+      "number_of_pedestrians_killed": "0"
+    },
+    {
+      "crash_date": "2026-11-13T00:00:00",
+      "latitude": "40.80838",
+      "longitude": "-73.93081",
+      "borough": "BRONX",
+      "number_of_pedestrians_injured": "1",
+      "number_of_pedestrians_killed": "0"
+    },
+    {
+      "crash_date": "2026-11-13T00:00:00",
+      "latitude": "40.8188",
+      "longitude": "-73.95602",
+      "borough": "MANHATTAN",
+      "number_of_pedestrians_injured": "1",
+      "number_of_pedestrians_killed": "0"
+    },
+    {
+      "crash_date": "2026-11-13T00:00:00",
+      "latitude": "40.686028",
+      "longitude": "-73.82505",
+      "borough": "QUEENS",
+      "number_of_pedestrians_injured": "1",
+      "number_of_pedestrians_killed": "0"
+    },
+    {
+      "crash_date": "2026-11-13T00:00:00",
+      "latitude": "40.803593",
+      "longitude": "-73.91978",
+      "borough": "BRONX",
+      "number_of_pedestrians_injured": "1",
+      "number_of_pedestrians_killed": "0"
+    },
+    {
+      "crash_date": "2026-11-13T00:00:00",
+      "latitude": "40.580082",
+      "longitude": "-73.836266",
+      "borough": "QUEENS",
+      "number_of_pedestrians_injured": "1",
+      "number_of_pedestrians_killed": "0"
+    },
+    {
+      "crash_date": "2026-11-13T00:00:00",
+      "latitude": "40.83536",
+      "longitude": "-73.940216",
+      "borough": "MANHATTAN",
+      "number_of_pedestrians_injured": "1",
+      "number_of_pedestrians_killed": "0"
+    },
+    {
+      "crash_date": "2026-11-13T00:00:00",
+      "latitude": "40.7106",
+      "longitude": "-73.82772",
+      "borough": "QUEENS",
+      "number_of_pedestrians_injured": "1",
+      "number_of_pedestrians_killed": "0"
+    },
+    {
+      "crash_date": "2026-11-13T00:00:00",
+      "latitude": "40.681515",
+      "longitude": "-73.90411",
+      "borough": "BROOKLYN",
+      "number_of_pedestrians_injured": "1",
+      "number_of_pedestrians_killed": "0"
+    },
+    {
+      "crash_date": "2026-11-13T00:00:00",
+      "latitude": "40.58102",
+      "longitude": "-73.832886",
+      "borough": "QUEENS",
+      "number_of_pedestrians_injured": "1",
+      "number_of_pedestrians_killed": "0"
+    },
+    {
+      "crash_date": "2026-11-13T00:00:00",
+      "latitude": "40.685894",
+      "longitude": "-73.865234",
+      "borough": "QUEENS",
+      "number_of_pedestrians_injured": "1",
+      "number_of_pedestrians_killed": "0"
+    },
+    {
+      "crash_date": "2026-11-13T00:00:00",
+      "latitude": "40.615574",
+      "longitude": "-74.00876",
+      "borough": "BROOKLYN",
+      "number_of_pedestrians_injured": "1",
+      "number_of_pedestrians_killed": "0"
+    },
+    {
+      "crash_date": "2026-11-13T00:00:00",
+      "latitude": "40.680496",
+      "longitude": "-73.92857",
+      "borough": "BROOKLYN",
+      "number_of_pedestrians_injured": "1",
+      "number_of_pedestrians_killed": "0"
+    },
+    {
+      "crash_date": "2026-11-13T00:00:00",
+      "latitude": "40.61183",
+      "longitude": "-74.001076",
+      "borough": "BROOKLYN",
+      "number_of_pedestrians_injured": "1",
+      "number_of_pedestrians_killed": "0"
+    },
+    {
+      "crash_date": "2026-11-13T00:00:00",
+      "latitude": "40.75634",
+      "longitude": "-73.87793",
+      "borough": "QUEENS",
+      "number_of_pedestrians_injured": "1",
+      "number_of_pedestrians_killed": "0"
+    },
+    {
+      "crash_date": "2026-11-12T00:00:00",
+      "latitude": "40.6289",
+      "longitude": "-73.9766",
+      "borough": "BROOKLYN",
+      "number_of_pedestrians_injured": "1",
+      "number_of_pedestrians_killed": "0"
+    },
+    {
+      "crash_date": "2026-11-12T00:00:00",
+      "latitude": "40.746037",
+      "longitude": "-73.9344",
+      "borough": "QUEENS",
+      "number_of_pedestrians_injured": "1",
+      "number_of_pedestrians_killed": "0"
+    },
+    {
+      "crash_date": "2026-11-12T00:00:00",
+      "latitude": "40.756092",
+      "longitude": "-73.9913",
+      "borough": "MANHATTAN",
+      "number_of_pedestrians_injured": "1",
+      "number_of_pedestrians_killed": "0"
+    },
+    {
+      "crash_date": "2026-11-12T00:00:00",
+      "latitude": "40.74423",
+      "longitude": "-73.97414",
+      "borough": "MANHATTAN",
+      "number_of_pedestrians_injured": "1",
+      "number_of_pedestrians_killed": "0"
+    },
+    {
+      "crash_date": "2026-11-12T00:00:00",
+      "latitude": "40.76104",
+      "longitude": "-73.97537",
+      "borough": "MANHATTAN",
+      "number_of_pedestrians_injured": "1",
+      "number_of_pedestrians_killed": "0"
+    },
+    {
+      "crash_date": "2026-11-12T00:00:00",
+      "latitude": "40.637455",
+      "longitude": "-74.07692",
+      "borough": "STATEN ISLAND",
+      "number_of_pedestrians_injured": "1",
+      "number_of_pedestrians_killed": "0"
+    },
+    {
+      "crash_date": "2026-11-12T00:00:00",
+      "latitude": "40.831196",
+      "longitude": "-73.90025",
+      "borough": "BRONX",
+      "number_of_pedestrians_injured": "1",
+      "number_of_pedestrians_killed": "0"
+    },
+    {
+      "crash_date": "2026-11-12T00:00:00",
+      "latitude": "40.64759",
+      "longitude": "-74.01141",
+      "borough": "BROOKLYN",
+      "number_of_pedestrians_injured": "1",
+      "number_of_pedestrians_killed": "0"
+    },
+    {
+      "crash_date": "2026-11-12T00:00:00",
+      "latitude": "40.84543",
+      "longitude": "-73.91398",
+      "borough": "BRONX",
+      "number_of_pedestrians_injured": "1",
+      "number_of_pedestrians_killed": "0"
+    },
+    {
+      "crash_date": "2026-11-12T00:00:00",
+      "latitude": "40.7206",
+      "longitude": "-73.95476",
+      "borough": "BROOKLYN",
+      "number_of_pedestrians_injured": "1",
+      "number_of_pedestrians_killed": "0"
+    },
+    {
+      "crash_date": "2026-11-12T00:00:00",
+      "latitude": "40.746002",
+      "longitude": "-73.99426",
+      "borough": "MANHATTAN",
+      "number_of_pedestrians_injured": "1",
+      "number_of_pedestrians_killed": "0"
+    },
+    {
+      "crash_date": "2026-11-12T00:00:00",
+      "latitude": "40.87039",
+      "longitude": "-73.90152",
+      "borough": "BRONX",
+      "number_of_pedestrians_injured": "1",
+      "number_of_pedestrians_killed": "0"
+    },
+    {
+      "crash_date": "2026-11-12T00:00:00",
+      "latitude": "40.74982",
+      "longitude": "-73.941284",
+      "borough": "QUEENS",
+      "number_of_pedestrians_injured": "1",
+      "number_of_pedestrians_killed": "0"
+    },
+    {
+      "crash_date": "2026-11-12T00:00:00",
+      "latitude": "40.667507",
+      "longitude": "-73.880066",
+      "borough": "BROOKLYN",
+      "number_of_pedestrians_injured": "1",
+      "number_of_pedestrians_killed": "0"
+    },
+    {
+      "crash_date": "2026-11-12T00:00:00",
+      "latitude": "40.73733",
+      "longitude": "-73.99265",
+      "borough": "MANHATTAN",
+      "number_of_pedestrians_injured": "1",
+      "number_of_pedestrians_killed": "0"
+    },
+    {
+      "crash_date": "2026-11-12T00:00:00",
+      "latitude": "40.824657",
+      "longitude": "-73.89193",
+      "borough": "BRONX",
+      "number_of_pedestrians_injured": "1",
+      "number_of_pedestrians_killed": "0"
+    },
+    {
+      "crash_date": "2026-11-12T00:00:00",
+      "latitude": "40.760353",
+      "longitude": "-73.991234",
+      "borough": "MANHATTAN",
+      "number_of_pedestrians_injured": "1",
+      "number_of_pedestrians_killed": "0"
+    },
+    {
+      "crash_date": "2026-11-12T00:00:00",
+      "latitude": "40.76189",
+      "longitude": "-73.829666",
+      "borough": "QUEENS",
+      "number_of_pedestrians_injured": "1",
+      "number_of_pedestrians_killed": "0"
+    },
+    {
+      "crash_date": "2026-11-12T00:00:00",
+      "latitude": "40.61246",
+      "longitude": "-74.06933",
+      "borough": "STATEN ISLAND",
+      "number_of_pedestrians_injured": "1",
+      "number_of_pedestrians_killed": "0"
+    },
+    {
+      "crash_date": "2026-11-12T00:00:00",
+      "latitude": "40.7079",
+      "longitude": "-73.8511",
+      "borough": "QUEENS",
+      "number_of_pedestrians_injured": "1",
+      "number_of_pedestrians_killed": "0"
+    },
+    {
+      "crash_date": "2026-11-12T00:00:00",
+      "latitude": "40.732037",
+      "longitude": "-73.81492",
+      "borough": "QUEENS",
+      "number_of_pedestrians_injured": "1",
+      "number_of_pedestrians_killed": "0"
+    },
+    {
+      "crash_date": "2026-11-12T00:00:00",
+      "latitude": "40.68969",
+      "longitude": "-73.99236",
+      "borough": "BROOKLYN",
+      "number_of_pedestrians_injured": "1",
+      "number_of_pedestrians_killed": "0"
+    },
+    {
+      "crash_date": "2026-11-12T00:00:00",
+      "latitude": "40.724",
+      "longitude": "-73.82037",
+      "borough": "QUEENS",
+      "number_of_pedestrians_injured": "1",
+      "number_of_pedestrians_killed": "0"
+    },
+    {
+      "crash_date": "2026-11-12T00:00:00",
+      "latitude": "40.81654",
+      "longitude": "-73.88262",
+      "borough": "BRONX",
+      "number_of_pedestrians_injured": "1",
+      "number_of_pedestrians_killed": "0"
+    },
+    {
+      "crash_date": "2026-11-12T00:00:00",
+      "latitude": "40.789204",
+      "longitude": "-73.95482",
+      "borough": "MANHATTAN",
+      "number_of_pedestrians_injured": "1",
+      "number_of_pedestrians_killed": "0"
+    },
+    {
+      "crash_date": "2026-11-12T00:00:00",
+      "latitude": "40.54238",
+      "longitude": "-74.20219",
+      "borough": "STATEN ISLAND",
+      "number_of_pedestrians_injured": "1",
+      "number_of_pedestrians_killed": "0"
+    },
+    {
+      "crash_date": "2026-11-12T00:00:00",
+      "latitude": "40.676773",
+      "longitude": "-73.983475",
+      "borough": "BROOKLYN",
+      "number_of_pedestrians_injured": "1",
+      "number_of_pedestrians_killed": "0"
+    },
+    {
+      "crash_date": "2026-11-12T00:00:00",
+      "latitude": "40.681065",
+      "longitude": "-73.82636",
+      "borough": "QUEENS",
+      "number_of_pedestrians_injured": "1",
+      "number_of_pedestrians_killed": "0"
+    },
+    {
+      "crash_date": "2026-11-12T00:00:00",
+      "latitude": "40.857655",
+      "longitude": "-73.88917",
+      "borough": "BRONX",
+      "number_of_pedestrians_injured": "1",
+      "number_of_pedestrians_killed": "0"
+    },
+    {
+      "crash_date": "2026-11-12T00:00:00",
+      "latitude": "40.711845",
+      "longitude": "-73.85976",
+      "borough": "QUEENS",
+      "number_of_pedestrians_injured": "1",
+      "number_of_pedestrians_killed": "0"
+    },
+    {
+      "crash_date": "2026-11-12T00:00:00",
+      "latitude": "40.765354",
+      "longitude": "-73.81732",
+      "borough": "QUEENS",
+      "number_of_pedestrians_injured": "1",
+      "number_of_pedestrians_killed": "0"
+    },
+    {
+      "crash_date": "2026-11-12T00:00:00",
+      "latitude": "40.756325",
+      "longitude": "-73.8036",
+      "borough": "QUEENS",
+      "number_of_pedestrians_injured": "1",
+      "number_of_pedestrians_killed": "0"
+    },
+    {
+      "crash_date": "2026-11-12T00:00:00",
+      "latitude": "40.83946",
+      "longitude": "-73.93894",
+      "borough": "MANHATTAN",
+      "number_of_pedestrians_injured": "1",
+      "number_of_pedestrians_killed": "0"
+    },
+    {
+      "crash_date": "2026-11-12T00:00:00",
+      "latitude": "40.792957",
+      "longitude": "-73.79762",
+      "borough": "QUEENS",
+      "number_of_pedestrians_injured": "1",
+      "number_of_pedestrians_killed": "0"
+    },
+    {
+      "crash_date": "2026-11-12T00:00:00",
+      "latitude": "40.751064",
+      "longitude": "-73.87224",
+      "borough": "QUEENS",
+      "number_of_pedestrians_injured": "1",
+      "number_of_pedestrians_killed": "0"
+    },
+    {
+      "crash_date": "2026-11-12T00:00:00",
+      "latitude": "40.85208",
+      "longitude": "-73.92024",
+      "borough": "BRONX",
+      "number_of_pedestrians_injured": "1",
+      "number_of_pedestrians_killed": "0"
+    },
+    {
+      "crash_date": "2026-11-12T00:00:00",
+      "latitude": "40.757755",
+      "longitude": "-73.79303",
+      "borough": "QUEENS",
+      "number_of_pedestrians_injured": "1",
+      "number_of_pedestrians_killed": "0"
+    },
+    {
+      "crash_date": "2026-11-12T00:00:00",
+      "latitude": "40.879555",
+      "longitude": "-73.83727",
+      "borough": "BRONX",
+      "number_of_pedestrians_injured": "1",
+      "number_of_pedestrians_killed": "0"
+    },
+    {
+      "crash_date": "2026-11-12T00:00:00",
+      "latitude": "40.768734",
+      "longitude": "-73.73019",
+      "borough": "QUEENS",
+      "number_of_pedestrians_injured": "1",
+      "number_of_pedestrians_killed": "0"
+    },
+    {
+      "crash_date": "2026-11-12T00:00:00",
+      "latitude": "40.78023",
+      "longitude": "-73.961365",
+      "borough": "MANHATTAN",
+      "number_of_pedestrians_injured": "1",
+      "number_of_pedestrians_killed": "0"
+    },
+    {
+      "crash_date": "2026-11-12T00:00:00",
+      "latitude": "40.759895",
+      "longitude": "-73.82394",
+      "borough": "QUEENS",
+      "number_of_pedestrians_injured": "1",
+      "number_of_pedestrians_killed": "0"
+    },
+    {
+      "crash_date": "2026-11-12T00:00:00",
+      "latitude": "40.671444",
+      "longitude": "-73.77536",
+      "borough": "QUEENS",
+      "number_of_pedestrians_injured": "1",
+      "number_of_pedestrians_killed": "0"
+    },
+    {
+      "crash_date": "2026-11-12T00:00:00",
+      "latitude": "40.693043",
+      "longitude": "-73.92444",
+      "borough": "BROOKLYN",
+      "number_of_pedestrians_injured": "1",
+      "number_of_pedestrians_killed": "0"
+    },
+    {
+      "crash_date": "2026-11-12T00:00:00",
+      "latitude": "40.8382",
+      "longitude": "-73.90118",
+      "borough": "BRONX",
+      "number_of_pedestrians_injured": "1",
+      "number_of_pedestrians_killed": "0"
+    },
+    {
+      "crash_date": "2026-11-12T00:00:00",
+      "latitude": "40.737225",
+      "longitude": "-73.875694",
+      "borough": "QUEENS",
+      "number_of_pedestrians_injured": "1",
+      "number_of_pedestrians_killed": "0"
+    },
+    {
+      "crash_date": "2026-11-12T00:00:00",
+      "latitude": "40.755505",
+      "longitude": "-73.922905",
+      "borough": "QUEENS",
+      "number_of_pedestrians_injured": "1",
+      "number_of_pedestrians_killed": "0"
+    },
+    {
+      "crash_date": "2026-11-12T00:00:00",
+      "latitude": "40.818348",
+      "longitude": "-73.89412",
+      "borough": "BRONX",
+      "number_of_pedestrians_injured": "1",
+      "number_of_pedestrians_killed": "0"
+    },
+    {
+      "crash_date": "2026-11-12T00:00:00",
+      "latitude": "40.645073",
+      "longitude": "-73.95802",
+      "borough": "BROOKLYN",
+      "number_of_pedestrians_injured": "1",
+      "number_of_pedestrians_killed": "0"
+    },
+    {
+      "crash_date": "2026-11-12T00:00:00",
+      "latitude": "40.798584",
+      "longitude": "-73.933525",
+      "borough": "MANHATTAN",
+      "number_of_pedestrians_injured": "1",
+      "number_of_pedestrians_killed": "0"
+    },
+    {
+      "crash_date": "2026-11-12T00:00:00",
+      "latitude": "40.826607",
+      "longitude": "-73.92663",
+      "borough": "BRONX",
+      "number_of_pedestrians_injured": "1",
+      "number_of_pedestrians_killed": "0"
+    },
+    {
+      "crash_date": "2026-11-12T00:00:00",
+      "latitude": "40.60958",
+      "longitude": "-74.00649",
+      "borough": "BROOKLYN",
+      "number_of_pedestrians_injured": "1",
+      "number_of_pedestrians_killed": "0"
+    },
+    {
+      "crash_date": "2026-11-12T00:00:00",
+      "latitude": "40.6671",
+      "longitude": "-73.996666",
+      "borough": "BROOKLYN",
+      "number_of_pedestrians_injured": "1",
+      "number_of_pedestrians_killed": "0"
+    },
+    {
+      "crash_date": "2026-11-12T00:00:00",
+      "latitude": "40.8342",
+      "longitude": "-73.851685",
+      "borough": "BRONX",
+      "number_of_pedestrians_injured": "1",
+      "number_of_pedestrians_killed": "0"
+    },
+    {
+      "crash_date": "2026-11-12T00:00:00",
+      "latitude": "40.81737",
+      "longitude": "-73.90258",
+      "borough": "BRONX",
+      "number_of_pedestrians_injured": "1",
+      "number_of_pedestrians_killed": "0"
+    },
+    {
+      "crash_date": "2026-11-12T00:00:00",
+      "latitude": "40.674854",
+      "longitude": "-73.97078",
+      "borough": "BROOKLYN",
+      "number_of_pedestrians_injured": "1",
+      "number_of_pedestrians_killed": "0"
+    },
+    {
+      "crash_date": "2026-11-12T00:00:00",
+      "latitude": "40.822",
+      "longitude": "-73.93849",
+      "borough": "MANHATTAN",
+      "number_of_pedestrians_injured": "1",
+      "number_of_pedestrians_killed": "0"
+    },
+    {
+      "crash_date": "2026-11-11T00:00:00",
+      "latitude": "40.593105",
+      "longitude": "-73.95642",
+      "borough": "BROOKLYN",
+      "number_of_pedestrians_injured": "1",
+      "number_of_pedestrians_killed": "0"
+    },
+    {
+      "crash_date": "2026-11-11T00:00:00",
+      "latitude": "40.69696",
+      "longitude": "-73.98525",
+      "borough": "BROOKLYN",
+      "number_of_pedestrians_injured": "1",
+      "number_of_pedestrians_killed": "0"
+    },
+    {
+      "crash_date": "2026-11-11T00:00:00",
+      "latitude": "40.624912",
+      "longitude": "-74.1467",
+      "borough": null,
+      "number_of_pedestrians_injured": "1",
+      "number_of_pedestrians_killed": "0"
+    },
+    {
+      "crash_date": "2026-11-11T00:00:00",
+      "latitude": "40.66448",
+      "longitude": "-73.94789",
+      "borough": "BROOKLYN",
+      "number_of_pedestrians_injured": "1",
+      "number_of_pedestrians_killed": "0"
+    },
+    {
+      "crash_date": "2026-11-11T00:00:00",
+      "latitude": "40.64071",
+      "longitude": "-73.95238",
+      "borough": "BROOKLYN",
+      "number_of_pedestrians_injured": "1",
+      "number_of_pedestrians_killed": "0"
+    },
+    {
+      "crash_date": "2026-11-11T00:00:00",
+      "latitude": "40.622135",
+      "longitude": "-74.00402",
+      "borough": "BROOKLYN",
+      "number_of_pedestrians_injured": "1",
+      "number_of_pedestrians_killed": "0"
+    },
+    {
+      "crash_date": "2026-11-11T00:00:00",
+      "latitude": "40.645702",
+      "longitude": "-73.901436",
+      "borough": "BROOKLYN",
+      "number_of_pedestrians_injured": "1",
+      "number_of_pedestrians_killed": "0"
+    },
+    {
+      "crash_date": "2026-11-11T00:00:00",
+      "latitude": "40.806698",
+      "longitude": "-73.9425",
+      "borough": "MANHATTAN",
+      "number_of_pedestrians_injured": "1",
+      "number_of_pedestrians_killed": "0"
+    },
+    {
+      "crash_date": "2026-11-11T00:00:00",
+      "latitude": "40.652462",
+      "longitude": "-73.92285",
+      "borough": "BROOKLYN",
+      "number_of_pedestrians_injured": "1",
+      "number_of_pedestrians_killed": "0"
+    },
+    {
+      "crash_date": "2026-11-11T00:00:00",
+      "latitude": "40.638523",
+      "longitude": "-73.97318",
+      "borough": "BROOKLYN",
+      "number_of_pedestrians_injured": "1",
+      "number_of_pedestrians_killed": "0"
+    },
+    {
+      "crash_date": "2026-11-11T00:00:00",
+      "latitude": "40.878925",
+      "longitude": "-73.904785",
+      "borough": "BRONX",
+      "number_of_pedestrians_injured": "1",
+      "number_of_pedestrians_killed": "0"
+    },
+    {
+      "crash_date": "2026-11-11T00:00:00",
+      "latitude": "40.71786",
+      "longitude": "-73.96222",
+      "borough": "BROOKLYN",
+      "number_of_pedestrians_injured": "1",
+      "number_of_pedestrians_killed": "0"
+    },
+    {
+      "crash_date": "2026-11-11T00:00:00",
+      "latitude": "40.605537",
+      "longitude": "-73.96129",
+      "borough": "BROOKLYN",
+      "number_of_pedestrians_injured": "1",
+      "number_of_pedestrians_killed": "0"
+    },
+    {
+      "crash_date": "2026-11-11T00:00:00",
+      "latitude": "40.65648",
+      "longitude": "-73.74493",
+      "borough": null,
+      "number_of_pedestrians_injured": "1",
+      "number_of_pedestrians_killed": "0"
+    },
+    {
+      "crash_date": "2026-11-11T00:00:00",
+      "latitude": "40.669556",
+      "longitude": "-73.94497",
+      "borough": "BROOKLYN",
+      "number_of_pedestrians_injured": "1",
+      "number_of_pedestrians_killed": "0"
+    },
+    {
+      "crash_date": "2026-11-11T00:00:00",
+      "latitude": "40.86357",
+      "longitude": "-73.92601",
+      "borough": "MANHATTAN",
+      "number_of_pedestrians_injured": "1",
+      "number_of_pedestrians_killed": "0"
+    },
+    {
+      "crash_date": "2026-11-11T00:00:00",
+      "latitude": "40.637775",
+      "longitude": "-74.08001",
+      "borough": "STATEN ISLAND",
+      "number_of_pedestrians_injured": "1",
+      "number_of_pedestrians_killed": "0"
+    },
+    {
+      "crash_date": "2026-11-11T00:00:00",
+      "latitude": "40.756145",
+      "longitude": "-73.87979",
+      "borough": "QUEENS",
+      "number_of_pedestrians_injured": "1",
+      "number_of_pedestrians_killed": "0"
+    },
+    {
+      "crash_date": "2026-11-11T00:00:00",
+      "latitude": "40.80907",
+      "longitude": "-73.94454",
+      "borough": "MANHATTAN",
+      "number_of_pedestrians_injured": "1",
+      "number_of_pedestrians_killed": "0"
+    },
+    {
+      "crash_date": "2026-11-11T00:00:00",
+      "latitude": "40.663116",
+      "longitude": "-73.91588",
+      "borough": "BROOKLYN",
+      "number_of_pedestrians_injured": "1",
+      "number_of_pedestrians_killed": "0"
+    },
+    {
+      "crash_date": "2026-11-11T00:00:00",
+      "latitude": "40.616043",
+      "longitude": "-73.94483",
+      "borough": "BROOKLYN",
+      "number_of_pedestrians_injured": "1",
+      "number_of_pedestrians_killed": "0"
+    },
+    {
+      "crash_date": "2026-11-11T00:00:00",
+      "latitude": "40.89964",
+      "longitude": "-73.852234",
+      "borough": "BRONX",
+      "number_of_pedestrians_injured": "1",
+      "number_of_pedestrians_killed": "0"
+    },
+    {
+      "crash_date": "2026-11-10T00:00:00",
+      "latitude": "40.705914",
+      "longitude": "-73.95109",
+      "borough": "BROOKLYN",
+      "number_of_pedestrians_injured": "1",
+      "number_of_pedestrians_killed": "0"
+    },
+    {
+      "crash_date": "2026-11-10T00:00:00",
+      "latitude": "40.590107",
+      "longitude": "-73.97419",
+      "borough": "BROOKLYN",
+      "number_of_pedestrians_injured": "1",
+      "number_of_pedestrians_killed": "0"
+    },
+    {
+      "crash_date": "2026-11-10T00:00:00",
+      "latitude": "40.652637",
+      "longitude": "-73.882935",
+      "borough": "BROOKLYN",
+      "number_of_pedestrians_injured": "1",
+      "number_of_pedestrians_killed": "0"
+    },
+    {
+      "crash_date": "2026-11-10T00:00:00",
+      "latitude": "40.76303",
+      "longitude": "-73.93992",
+      "borough": "QUEENS",
+      "number_of_pedestrians_injured": "1",
+      "number_of_pedestrians_killed": "0"
+    },
+    {
+      "crash_date": "2026-11-10T00:00:00",
+      "latitude": "40.839798",
+      "longitude": "-73.8736",
+      "borough": "BRONX",
+      "number_of_pedestrians_injured": "1",
+      "number_of_pedestrians_killed": "0"
+    },
+    {
+      "crash_date": "2026-11-10T00:00:00",
+      "latitude": "40.63207",
+      "longitude": "-73.9186",
+      "borough": "BROOKLYN",
+      "number_of_pedestrians_injured": "1",
+      "number_of_pedestrians_killed": "0"
+    },
+    {
+      "crash_date": "2026-11-10T00:00:00",
+      "latitude": "40.655437",
+      "longitude": "-73.95999",
+      "borough": "BROOKLYN",
+      "number_of_pedestrians_injured": "1",
+      "number_of_pedestrians_killed": "0"
+    },
+    {
+      "crash_date": "2026-11-10T00:00:00",
+      "latitude": "40.666126",
+      "longitude": "-73.82517",
+      "borough": "QUEENS",
+      "number_of_pedestrians_injured": "1",
+      "number_of_pedestrians_killed": "0"
+    },
+    {
+      "crash_date": "2026-11-10T00:00:00",
+      "latitude": "40.642845",
+      "longitude": "-73.97825",
+      "borough": "BROOKLYN",
+      "number_of_pedestrians_injured": "1",
+      "number_of_pedestrians_killed": "0"
+    },
+    {
+      "crash_date": "2026-11-10T00:00:00",
+      "latitude": "40.8464",
+      "longitude": "-73.92481",
+      "borough": "BRONX",
+      "number_of_pedestrians_injured": "1",
+      "number_of_pedestrians_killed": "0"
+    },
+    {
+      "crash_date": "2026-11-10T00:00:00",
+      "latitude": "40.664192",
+      "longitude": "-73.84112",
+      "borough": "QUEENS",
+      "number_of_pedestrians_injured": "1",
+      "number_of_pedestrians_killed": "0"
+    },
+    {
+      "crash_date": "2026-11-10T00:00:00",
+      "latitude": "40.633904",
+      "longitude": "-73.993286",
+      "borough": "BROOKLYN",
+      "number_of_pedestrians_injured": "1",
+      "number_of_pedestrians_killed": "0"
+    },
+    {
+      "crash_date": "2026-11-10T00:00:00",
+      "latitude": "40.71038",
+      "longitude": "-73.99636",
+      "borough": "MANHATTAN",
+      "number_of_pedestrians_injured": "1",
+      "number_of_pedestrians_killed": "0"
+    },
+    {
+      "crash_date": "2026-11-10T00:00:00",
+      "latitude": "40.842438",
+      "longitude": "-73.939255",
+      "borough": "MANHATTAN",
+      "number_of_pedestrians_injured": "1",
+      "number_of_pedestrians_killed": "0"
+    },
+    {
+      "crash_date": "2026-11-10T00:00:00",
+      "latitude": "40.760284",
+      "longitude": "-73.76935",
+      "borough": "QUEENS",
+      "number_of_pedestrians_injured": "1",
+      "number_of_pedestrians_killed": "0"
+    },
+    {
+      "crash_date": "2026-11-10T00:00:00",
+      "latitude": "40.781197",
+      "longitude": "-73.979744",
+      "borough": "MANHATTAN",
+      "number_of_pedestrians_injured": "1",
+      "number_of_pedestrians_killed": "0"
+    },
+    {
+      "crash_date": "2026-11-10T00:00:00",
+      "latitude": "40.655132",
+      "longitude": "-73.916336",
+      "borough": "BROOKLYN",
+      "number_of_pedestrians_injured": "1",
+      "number_of_pedestrians_killed": "0"
+    },
+    {
+      "crash_date": "2026-11-10T00:00:00",
+      "latitude": "40.715637",
+      "longitude": "-73.81636",
+      "borough": "QUEENS",
+      "number_of_pedestrians_injured": "1",
+      "number_of_pedestrians_killed": "0"
+    },
+    {
+      "crash_date": "2026-11-10T00:00:00",
+      "latitude": "40.663982",
+      "longitude": "-73.72962",
+      "borough": null,
+      "number_of_pedestrians_injured": "1",
+      "number_of_pedestrians_killed": "0"
+    },
+    {
+      "crash_date": "2026-11-10T00:00:00",
+      "latitude": "40.78655",
+      "longitude": "-73.95255",
+      "borough": "MANHATTAN",
+      "number_of_pedestrians_injured": "1",
+      "number_of_pedestrians_killed": "0"
+    },
+    {
+      "crash_date": "2026-11-10T00:00:00",
+      "latitude": "40.713474",
+      "longitude": "-73.99859",
+      "borough": "MANHATTAN",
+      "number_of_pedestrians_injured": "0",
+      "number_of_pedestrians_killed": "1"
+    },
+    {
+      "crash_date": "2026-11-10T00:00:00",
+      "latitude": "40.66278",
+      "longitude": "-73.88085",
+      "borough": "BROOKLYN",
+      "number_of_pedestrians_injured": "1",
+      "number_of_pedestrians_killed": "0"
+    },
+    {
+      "crash_date": "2026-11-10T00:00:00",
+      "latitude": "40.74408",
+      "longitude": "-73.90092",
+      "borough": "QUEENS",
+      "number_of_pedestrians_injured": "1",
+      "number_of_pedestrians_killed": "0"
+    },
+    {
+      "crash_date": "2026-11-10T00:00:00",
+      "latitude": "40.868805",
+      "longitude": "-73.89054",
+      "borough": "BRONX",
+      "number_of_pedestrians_injured": "1",
+      "number_of_pedestrians_killed": "0"
+    },
+    {
+      "crash_date": "2026-11-10T00:00:00",
+      "latitude": "40.748463",
+      "longitude": "-73.82785",
+      "borough": "QUEENS",
+      "number_of_pedestrians_injured": "1",
+      "number_of_pedestrians_killed": "0"
+    },
+    {
+      "crash_date": "2026-11-09T00:00:00",
+      "latitude": "40.64322",
+      "longitude": "-74.0087",
+      "borough": "BROOKLYN",
+      "number_of_pedestrians_injured": "1",
+      "number_of_pedestrians_killed": "0"
+    },
+    {
+      "crash_date": "2026-11-09T00:00:00",
+      "latitude": "40.792187",
+      "longitude": "-73.938194",
+      "borough": "MANHATTAN",
+      "number_of_pedestrians_injured": "1",
+      "number_of_pedestrians_killed": "0"
+    },
+    {
+      "crash_date": "2026-11-09T00:00:00",
+      "latitude": "40.70003",
+      "longitude": "-73.81278",
+      "borough": "QUEENS",
+      "number_of_pedestrians_injured": "1",
+      "number_of_pedestrians_killed": "0"
+    },
+    {
+      "crash_date": "2026-11-09T00:00:00",
+      "latitude": "40.83421",
+      "longitude": "-73.88439",
+      "borough": "BRONX",
+      "number_of_pedestrians_injured": "1",
+      "number_of_pedestrians_killed": "0"
+    },
+    {
+      "crash_date": "2026-11-09T00:00:00",
+      "latitude": "40.693993",
+      "longitude": "-73.81177",
+      "borough": "QUEENS",
+      "number_of_pedestrians_injured": "1",
+      "number_of_pedestrians_killed": "0"
+    },
+    {
+      "crash_date": "2026-11-09T00:00:00",
+      "latitude": "40.757",
+      "longitude": "-73.90783",
+      "borough": "QUEENS",
+      "number_of_pedestrians_injured": "1",
+      "number_of_pedestrians_killed": "0"
+    },
+    {
+      "crash_date": "2026-11-09T00:00:00",
+      "latitude": "40.5927",
+      "longitude": "-74.071815",
+      "borough": "STATEN ISLAND",
+      "number_of_pedestrians_injured": "1",
+      "number_of_pedestrians_killed": "0"
+    },
+    {
+      "crash_date": "2026-11-09T00:00:00",
+      "latitude": "40.751747",
+      "longitude": "-73.9708",
+      "borough": "MANHATTAN",
+      "number_of_pedestrians_injured": "1",
+      "number_of_pedestrians_killed": "0"
+    },
+    {
+      "crash_date": "2026-11-09T00:00:00",
+      "latitude": "40.75763",
+      "longitude": "-73.82798",
+      "borough": "QUEENS",
+      "number_of_pedestrians_injured": "1",
+      "number_of_pedestrians_killed": "0"
+    },
+    {
+      "crash_date": "2026-11-09T00:00:00",
+      "latitude": "40.71148",
+      "longitude": "-73.92716",
+      "borough": "BROOKLYN",
+      "number_of_pedestrians_injured": "1",
+      "number_of_pedestrians_killed": "0"
+    },
+    {
+      "crash_date": "2026-11-09T00:00:00",
+      "latitude": "40.673737",
+      "longitude": "-73.94163",
+      "borough": "BROOKLYN",
+      "number_of_pedestrians_injured": "1",
+      "number_of_pedestrians_killed": "0"
+    },
+    {
+      "crash_date": "2026-11-09T00:00:00",
+      "latitude": "40.68366",
+      "longitude": "-73.907875",
+      "borough": "BROOKLYN",
+      "number_of_pedestrians_injured": "1",
+      "number_of_pedestrians_killed": "0"
+    },
+    {
+      "crash_date": "2026-11-09T00:00:00",
+      "latitude": "40.604164",
+      "longitude": "-73.99847",
+      "borough": "BROOKLYN",
+      "number_of_pedestrians_injured": "1",
+      "number_of_pedestrians_killed": "0"
+    },
+    {
+      "crash_date": "2026-11-09T00:00:00",
+      "latitude": "40.77079",
+      "longitude": "-73.920784",
+      "borough": "QUEENS",
+      "number_of_pedestrians_injured": "1",
+      "number_of_pedestrians_killed": "0"
+    },
+    {
+      "crash_date": "2026-11-09T00:00:00",
+      "latitude": "40.623714",
+      "longitude": "-73.99313",
+      "borough": "BROOKLYN",
+      "number_of_pedestrians_injured": "1",
+      "number_of_pedestrians_killed": "0"
+    },
+    {
+      "crash_date": "2026-11-09T00:00:00",
+      "latitude": "40.585934",
+      "longitude": "-73.95189",
+      "borough": "BROOKLYN",
+      "number_of_pedestrians_injured": "1",
+      "number_of_pedestrians_killed": "0"
+    },
+    {
+      "crash_date": "2026-11-09T00:00:00",
+      "latitude": "40.722324",
+      "longitude": "-74.01175",
+      "borough": "MANHATTAN",
+      "number_of_pedestrians_injured": "1",
+      "number_of_pedestrians_killed": "0"
+    },
+    {
+      "crash_date": "2026-11-09T00:00:00",
+      "latitude": "40.794132",
+      "longitude": "-73.94281",
+      "borough": "MANHATTAN",
+      "number_of_pedestrians_injured": "2",
+      "number_of_pedestrians_killed": "0"
+    },
+    {
+      "crash_date": "2026-11-09T00:00:00",
+      "latitude": "40.799984",
+      "longitude": "-73.94485",
+      "borough": "MANHATTAN",
+      "number_of_pedestrians_injured": "2",
+      "number_of_pedestrians_killed": "0"
+    },
+    {
+      "crash_date": "2026-11-09T00:00:00",
+      "latitude": "40.82272",
+      "longitude": "-73.89156",
+      "borough": "BRONX",
+      "number_of_pedestrians_injured": "1",
+      "number_of_pedestrians_killed": "0"
+    },
+    {
+      "crash_date": "2026-11-09T00:00:00",
+      "latitude": "40.75826",
+      "longitude": "-73.76828",
+      "borough": "QUEENS",
+      "number_of_pedestrians_injured": "1",
+      "number_of_pedestrians_killed": "0"
+    },
+    {
+      "crash_date": "2026-11-09T00:00:00",
+      "latitude": "40.82648",
+      "longitude": "-73.85292",
+      "borough": "BRONX",
+      "number_of_pedestrians_injured": "2",
+      "number_of_pedestrians_killed": "0"
+    },
+    {
+      "crash_date": "2026-11-09T00:00:00",
+      "latitude": "40.69789",
+      "longitude": "-73.899376",
+      "borough": "QUEENS",
+      "number_of_pedestrians_injured": "1",
+      "number_of_pedestrians_killed": "0"
+    },
+    {
+      "crash_date": "2026-11-09T00:00:00",
+      "latitude": "40.600243",
+      "longitude": "-73.96453",
+      "borough": "BROOKLYN",
+      "number_of_pedestrians_injured": "1",
+      "number_of_pedestrians_killed": "0"
+    },
+    {
+      "crash_date": "2026-11-09T00:00:00",
+      "latitude": "40.72201",
+      "longitude": "-73.85348",
+      "borough": "QUEENS",
+      "number_of_pedestrians_injured": "2",
+      "number_of_pedestrians_killed": "0"
+    },
+    {
+      "crash_date": "2026-11-09T00:00:00",
+      "latitude": "40.638264",
+      "longitude": "-74.02109",
+      "borough": "BROOKLYN",
+      "number_of_pedestrians_injured": "1",
+      "number_of_pedestrians_killed": "0"
+    },
+    {
+      "crash_date": "2026-11-09T00:00:00",
+      "latitude": "40.87198",
+      "longitude": "-73.8352",
+      "borough": "BRONX",
+      "number_of_pedestrians_injured": "1",
+      "number_of_pedestrians_killed": "0"
+    },
+    {
+      "crash_date": "2026-11-09T00:00:00",
+      "latitude": "40.663605",
+      "longitude": "-73.934395",
+      "borough": "BROOKLYN",
+      "number_of_pedestrians_injured": "1",
+      "number_of_pedestrians_killed": "0"
+    },
+    {
+      "crash_date": "2026-11-09T00:00:00",
+      "latitude": "40.75466",
+      "longitude": "-73.83311",
+      "borough": "QUEENS",
+      "number_of_pedestrians_injured": "1",
+      "number_of_pedestrians_killed": "0"
+    },
+    {
+      "crash_date": "2026-11-09T00:00:00",
+      "latitude": "40.689507",
+      "longitude": "-73.76436",
+      "borough": "QUEENS",
+      "number_of_pedestrians_injured": "1",
+      "number_of_pedestrians_killed": "0"
+    },
+    {
+      "crash_date": "2026-11-09T00:00:00",
+      "latitude": "40.656548",
+      "longitude": "-74.003784",
+      "borough": "BROOKLYN",
+      "number_of_pedestrians_injured": "1",
+      "number_of_pedestrians_killed": "0"
+    },
+    {
+      "crash_date": "2026-11-09T00:00:00",
+      "latitude": "40.801155",
+      "longitude": "-73.95965",
+      "borough": "MANHATTAN",
+      "number_of_pedestrians_injured": "1",
+      "number_of_pedestrians_killed": "0"
+    },
+    {
+      "crash_date": "2026-11-09T00:00:00",
+      "latitude": "40.75529",
+      "longitude": "-73.99492",
+      "borough": "MANHATTAN",
+      "number_of_pedestrians_injured": "1",
+      "number_of_pedestrians_killed": "0"
+    },
+    {
+      "crash_date": "2026-11-09T00:00:00",
+      "latitude": "40.79157",
+      "longitude": "-73.94468",
+      "borough": "MANHATTAN",
+      "number_of_pedestrians_injured": "1",
+      "number_of_pedestrians_killed": "0"
+    },
+    {
+      "crash_date": "2026-11-09T00:00:00",
+      "latitude": "40.746002",
+      "longitude": "-73.99426",
+      "borough": "MANHATTAN",
+      "number_of_pedestrians_injured": "1",
+      "number_of_pedestrians_killed": "0"
+    },
+    {
+      "crash_date": "2026-11-08T00:00:00",
+      "latitude": "40.700726",
+      "longitude": "-73.94193",
+      "borough": "BROOKLYN",
+      "number_of_pedestrians_injured": "1",
+      "number_of_pedestrians_killed": "0"
+    },
+    {
+      "crash_date": "2026-11-08T00:00:00",
+      "latitude": "40.80671",
+      "longitude": "-73.92285",
+      "borough": "BRONX",
+      "number_of_pedestrians_injured": "1",
+      "number_of_pedestrians_killed": "0"
+    },
+    {
+      "crash_date": "2026-11-08T00:00:00",
+      "latitude": "40.71082",
+      "longitude": "-73.96853",
+      "borough": "BROOKLYN",
+      "number_of_pedestrians_injured": "1",
+      "number_of_pedestrians_killed": "0"
+    },
+    {
+      "crash_date": "2026-11-08T00:00:00",
+      "latitude": "40.652645",
+      "longitude": "-73.94977",
+      "borough": "BROOKLYN",
+      "number_of_pedestrians_injured": "1",
+      "number_of_pedestrians_killed": "0"
+    },
+    {
+      "crash_date": "2026-11-08T00:00:00",
+      "latitude": "40.59225",
+      "longitude": "-73.79985",
+      "borough": "QUEENS",
+      "number_of_pedestrians_injured": "1",
+      "number_of_pedestrians_killed": "0"
+    },
+    {
+      "crash_date": "2026-11-08T00:00:00",
+      "latitude": "40.71975",
+      "longitude": "-73.992165",
+      "borough": "MANHATTAN",
+      "number_of_pedestrians_injured": "1",
+      "number_of_pedestrians_killed": "0"
+    },
+    {
+      "crash_date": "2026-11-08T00:00:00",
+      "latitude": "40.764755",
+      "longitude": "-73.82142",
+      "borough": "QUEENS",
+      "number_of_pedestrians_injured": "1",
+      "number_of_pedestrians_killed": "0"
+    },
+    {
+      "crash_date": "2026-11-08T00:00:00",
+      "latitude": "40.624825",
+      "longitude": "-73.951164",
+      "borough": "BROOKLYN",
+      "number_of_pedestrians_injured": "1",
+      "number_of_pedestrians_killed": "0"
+    },
+    {
+      "crash_date": "2026-11-08T00:00:00",
+      "latitude": "40.761223",
+      "longitude": "-73.93055",
+      "borough": "QUEENS",
+      "number_of_pedestrians_injured": "1",
+      "number_of_pedestrians_killed": "0"
+    },
+    {
+      "crash_date": "2026-11-08T00:00:00",
+      "latitude": "40.637833",
+      "longitude": "-74.081924",
+      "borough": "STATEN ISLAND",
+      "number_of_pedestrians_injured": "1",
+      "number_of_pedestrians_killed": "0"
+    },
+    {
+      "crash_date": "2026-11-08T00:00:00",
+      "latitude": "40.72681",
+      "longitude": "-73.75003",
+      "borough": "QUEENS",
+      "number_of_pedestrians_injured": "1",
+      "number_of_pedestrians_killed": "0"
+    },
+    {
+      "crash_date": "2026-11-08T00:00:00",
+      "latitude": "40.83449",
+      "longitude": "-73.94005",
+      "borough": "MANHATTAN",
+      "number_of_pedestrians_injured": "1",
+      "number_of_pedestrians_killed": "0"
+    },
+    {
+      "crash_date": "2026-11-08T00:00:00",
+      "latitude": "40.67149",
+      "longitude": "-73.94756",
+      "borough": "BROOKLYN",
+      "number_of_pedestrians_injured": "1",
+      "number_of_pedestrians_killed": "0"
+    },
+    {
+      "crash_date": "2026-11-08T00:00:00",
+      "latitude": "40.657593",
+      "longitude": "-73.88349",
+      "borough": "BROOKLYN",
+      "number_of_pedestrians_injured": "2",
+      "number_of_pedestrians_killed": "0"
+    },
+    {
+      "crash_date": "2026-11-08T00:00:00",
+      "latitude": "40.639503",
+      "longitude": "-73.98746",
+      "borough": "BROOKLYN",
+      "number_of_pedestrians_injured": "1",
+      "number_of_pedestrians_killed": "0"
+    },
+    {
+      "crash_date": "2026-11-08T00:00:00",
+      "latitude": "40.66877",
+      "longitude": "-73.97671",
+      "borough": "BROOKLYN",
+      "number_of_pedestrians_injured": "1",
+      "number_of_pedestrians_killed": "0"
+    },
+    {
+      "crash_date": "2026-11-07T00:00:00",
+      "latitude": "40.581993",
+      "longitude": "-73.9846",
+      "borough": "BROOKLYN",
+      "number_of_pedestrians_injured": "1",
+      "number_of_pedestrians_killed": "0"
+    },
+    {
+      "crash_date": "2026-11-07T00:00:00",
+      "latitude": "40.611256",
+      "longitude": "-73.97452",
+      "borough": "BROOKLYN",
+      "number_of_pedestrians_injured": "1",
+      "number_of_pedestrians_killed": "0"
+    },
+    {
+      "crash_date": "2026-11-07T00:00:00",
+      "latitude": "40.60403",
+      "longitude": "-73.76622",
+      "borough": "QUEENS",
+      "number_of_pedestrians_injured": "1",
+      "number_of_pedestrians_killed": "0"
+    },
+    {
+      "crash_date": "2026-11-07T00:00:00",
+      "latitude": "40.78816",
+      "longitude": "-73.81678",
+      "borough": "QUEENS",
+      "number_of_pedestrians_injured": "1",
+      "number_of_pedestrians_killed": "0"
+    },
+    {
+      "crash_date": "2026-11-07T00:00:00",
+      "latitude": "40.74359",
+      "longitude": "-73.92241",
+      "borough": "QUEENS",
+      "number_of_pedestrians_injured": "1",
+      "number_of_pedestrians_killed": "0"
+    },
+    {
+      "crash_date": "2026-11-07T00:00:00",
+      "latitude": "40.859875",
+      "longitude": "-73.89322",
+      "borough": "BRONX",
+      "number_of_pedestrians_injured": "1",
+      "number_of_pedestrians_killed": "0"
+    },
+    {
+      "crash_date": "2026-11-07T00:00:00",
+      "latitude": "40.727955",
+      "longitude": "-73.99838",
+      "borough": "MANHATTAN",
+      "number_of_pedestrians_injured": "1",
+      "number_of_pedestrians_killed": "0"
+    },
+    {
+      "crash_date": "2026-11-07T00:00:00",
+      "latitude": "40.886047",
+      "longitude": "-73.897156",
+      "borough": "BRONX",
+      "number_of_pedestrians_injured": "1",
+      "number_of_pedestrians_killed": "0"
+    },
+    {
+      "crash_date": "2026-11-07T00:00:00",
+      "latitude": "40.83236",
+      "longitude": "-73.827675",
+      "borough": "BRONX",
+      "number_of_pedestrians_injured": "1",
+      "number_of_pedestrians_killed": "0"
+    },
+    {
+      "crash_date": "2026-11-07T00:00:00",
+      "latitude": "40.678364",
+      "longitude": "-73.77948",
+      "borough": "QUEENS",
+      "number_of_pedestrians_injured": "1",
+      "number_of_pedestrians_killed": "0"
+    },
+    {
+      "crash_date": "2026-11-07T00:00:00",
+      "latitude": "40.73908",
+      "longitude": "-74.00308",
+      "borough": "MANHATTAN",
+      "number_of_pedestrians_injured": "1",
+      "number_of_pedestrians_killed": "0"
+    },
+    {
+      "crash_date": "2026-11-07T00:00:00",
+      "latitude": "40.715744",
+      "longitude": "-73.90602",
+      "borough": "QUEENS",
+      "number_of_pedestrians_injured": "2",
+      "number_of_pedestrians_killed": "0"
+    },
+    {
+      "crash_date": "2026-11-07T00:00:00",
+      "latitude": "40.549114",
+      "longitude": "-74.15063",
+      "borough": "STATEN ISLAND",
+      "number_of_pedestrians_injured": "1",
+      "number_of_pedestrians_killed": "0"
+    },
+    {
+      "crash_date": "2026-11-07T00:00:00",
+      "latitude": "40.837917",
+      "longitude": "-73.88371",
+      "borough": "BRONX",
+      "number_of_pedestrians_injured": "1",
+      "number_of_pedestrians_killed": "0"
+    },
+    {
+      "crash_date": "2026-11-07T00:00:00",
+      "latitude": "40.74668",
+      "longitude": "-73.90071",
+      "borough": "QUEENS",
+      "number_of_pedestrians_injured": "1",
+      "number_of_pedestrians_killed": "0"
+    },
+    {
+      "crash_date": "2026-11-07T00:00:00",
+      "latitude": "40.680664",
+      "longitude": "-73.90262",
+      "borough": "BROOKLYN",
+      "number_of_pedestrians_injured": "1",
+      "number_of_pedestrians_killed": "0"
+    },
+    {
+      "crash_date": "2026-11-07T00:00:00",
+      "latitude": "40.666744",
+      "longitude": "-73.91291",
+      "borough": "BROOKLYN",
+      "number_of_pedestrians_injured": "1",
+      "number_of_pedestrians_killed": "0"
+    },
+    {
+      "crash_date": "2026-11-07T00:00:00",
+      "latitude": "40.699875",
+      "longitude": "-73.94042",
+      "borough": "BROOKLYN",
+      "number_of_pedestrians_injured": "1",
+      "number_of_pedestrians_killed": "0"
+    },
+    {
+      "crash_date": "2026-11-06T00:00:00",
+      "latitude": "40.677032",
+      "longitude": "-73.82468",
+      "borough": "QUEENS",
+      "number_of_pedestrians_injured": "1",
+      "number_of_pedestrians_killed": "0"
+    },
+    {
+      "crash_date": "2026-11-06T00:00:00",
+      "latitude": "40.62894",
+      "longitude": "-74.11619",
+      "borough": "STATEN ISLAND",
+      "number_of_pedestrians_injured": "1",
+      "number_of_pedestrians_killed": "0"
+    },
+    {
+      "crash_date": "2026-11-06T00:00:00",
+      "latitude": "40.830647",
+      "longitude": "-73.86057",
+      "borough": "BRONX",
+      "number_of_pedestrians_injured": "1",
+      "number_of_pedestrians_killed": "0"
+    },
+    {
+      "crash_date": "2026-11-06T00:00:00",
+      "latitude": "40.769123",
+      "longitude": "-73.93131",
+      "borough": "QUEENS",
+      "number_of_pedestrians_injured": "1",
+      "number_of_pedestrians_killed": "0"
+    },
+    {
+      "crash_date": "2026-11-06T00:00:00",
+      "latitude": "40.720253",
+      "longitude": "-73.82105",
+      "borough": "QUEENS",
+      "number_of_pedestrians_injured": "1",
+      "number_of_pedestrians_killed": "0"
+    },
+    {
+      "crash_date": "2026-11-06T00:00:00",
+      "latitude": "40.77617",
+      "longitude": "-73.784485",
+      "borough": "QUEENS",
+      "number_of_pedestrians_injured": "1",
+      "number_of_pedestrians_killed": "0"
+    },
+    {
+      "crash_date": "2026-11-06T00:00:00",
+      "latitude": "40.632427",
+      "longitude": "-73.93512",
+      "borough": "BROOKLYN",
+      "number_of_pedestrians_injured": "1",
+      "number_of_pedestrians_killed": "0"
+    },
+    {
+      "crash_date": "2026-11-06T00:00:00",
+      "latitude": "40.63056",
+      "longitude": "-74.01926",
+      "borough": "BROOKLYN",
+      "number_of_pedestrians_injured": "1",
+      "number_of_pedestrians_killed": "0"
+    },
+    {
+      "crash_date": "2026-11-06T00:00:00",
+      "latitude": "40.624912",
+      "longitude": "-74.1467",
+      "borough": null,
+      "number_of_pedestrians_injured": "1",
+      "number_of_pedestrians_killed": "0"
+    },
+    {
+      "crash_date": "2026-11-06T00:00:00",
+      "latitude": "40.8829",
+      "longitude": "-73.84606",
+      "borough": "BRONX",
+      "number_of_pedestrians_injured": "1",
+      "number_of_pedestrians_killed": "0"
+    },
+    {
+      "crash_date": "2026-11-06T00:00:00",
+      "latitude": "40.72217",
+      "longitude": "-73.985344",
+      "borough": "MANHATTAN",
+      "number_of_pedestrians_injured": "1",
+      "number_of_pedestrians_killed": "0"
+    },
+    {
+      "crash_date": "2026-11-06T00:00:00",
+      "latitude": "40.735157",
+      "longitude": "-73.95507",
+      "borough": "BROOKLYN",
+      "number_of_pedestrians_injured": "1",
+      "number_of_pedestrians_killed": "0"
+    },
+    {
+      "crash_date": "2026-11-06T00:00:00",
+      "latitude": "40.75457",
+      "longitude": "-73.97168",
+      "borough": "MANHATTAN",
+      "number_of_pedestrians_injured": "1",
+      "number_of_pedestrians_killed": "0"
+    },
+    {
+      "crash_date": "2026-11-06T00:00:00",
+      "latitude": "40.851803",
+      "longitude": "-73.90922",
+      "borough": "BRONX",
+      "number_of_pedestrians_injured": "1",
+      "number_of_pedestrians_killed": "0"
+    },
+    {
+      "crash_date": "2026-11-06T00:00:00",
+      "latitude": "40.708637",
+      "longitude": "-73.90411",
+      "borough": "QUEENS",
+      "number_of_pedestrians_injured": "1",
+      "number_of_pedestrians_killed": "0"
+    },
+    {
+      "crash_date": "2026-11-06T00:00:00",
+      "latitude": "40.562767",
+      "longitude": "-74.18087",
+      "borough": "STATEN ISLAND",
+      "number_of_pedestrians_injured": "1",
+      "number_of_pedestrians_killed": "0"
+    },
+    {
+      "crash_date": "2026-11-06T00:00:00",
+      "latitude": "40.73024",
+      "longitude": "-73.89362",
+      "borough": "QUEENS",
+      "number_of_pedestrians_injured": "1",
+      "number_of_pedestrians_killed": "0"
+    },
+    {
+      "crash_date": "2026-11-06T00:00:00",
+      "latitude": "40.72224",
+      "longitude": "-73.98629",
+      "borough": "MANHATTAN",
+      "number_of_pedestrians_injured": "1",
+      "number_of_pedestrians_killed": "0"
+    },
+    {
+      "crash_date": "2026-11-06T00:00:00",
+      "latitude": "40.718502",
+      "longitude": "-73.73526",
+      "borough": "QUEENS",
+      "number_of_pedestrians_injured": "1",
+      "number_of_pedestrians_killed": "0"
+    },
+    {
+      "crash_date": "2026-11-06T00:00:00",
+      "latitude": "40.85018",
+      "longitude": "-73.91058",
+      "borough": "BRONX",
+      "number_of_pedestrians_injured": "1",
+      "number_of_pedestrians_killed": "0"
+    },
+    {
+      "crash_date": "2026-11-06T00:00:00",
+      "latitude": "40.60457",
+      "longitude": "-73.75354",
+      "borough": "QUEENS",
+      "number_of_pedestrians_injured": "1",
+      "number_of_pedestrians_killed": "0"
+    },
+    {
+      "crash_date": "2026-11-06T00:00:00",
+      "latitude": "40.707306",
+      "longitude": "-73.75121",
+      "borough": "QUEENS",
+      "number_of_pedestrians_injured": "1",
+      "number_of_pedestrians_killed": "0"
+    },
+    {
+      "crash_date": "2026-11-06T00:00:00",
+      "latitude": "40.5454",
+      "longitude": "-74.16574",
+      "borough": "STATEN ISLAND",
+      "number_of_pedestrians_injured": "1",
+      "number_of_pedestrians_killed": "0"
+    },
+    {
+      "crash_date": "2026-11-06T00:00:00",
+      "latitude": "40.640644",
+      "longitude": "-73.743385",
+      "borough": null,
+      "number_of_pedestrians_injured": "1",
+      "number_of_pedestrians_killed": "0"
+    },
+    {
+      "crash_date": "2026-11-06T00:00:00",
+      "latitude": "40.797485",
+      "longitude": "-73.948784",
+      "borough": "MANHATTAN",
+      "number_of_pedestrians_injured": "1",
+      "number_of_pedestrians_killed": "0"
+    },
+    {
+      "crash_date": "2026-11-06T00:00:00",
+      "latitude": "40.73444",
+      "longitude": "-74.00618",
+      "borough": "MANHATTAN",
+      "number_of_pedestrians_injured": "1",
+      "number_of_pedestrians_killed": "0"
+    },
+    {
+      "crash_date": "2026-11-06T00:00:00",
+      "latitude": "40.614395",
+      "longitude": "-74.08256",
+      "borough": "STATEN ISLAND",
+      "number_of_pedestrians_injured": "1",
+      "number_of_pedestrians_killed": "0"
+    },
+    {
+      "crash_date": "2026-11-06T00:00:00",
+      "latitude": "40.686264",
+      "longitude": "-73.956696",
+      "borough": "BROOKLYN",
+      "number_of_pedestrians_injured": "1",
+      "number_of_pedestrians_killed": "0"
+    },
+    {
+      "crash_date": "2026-11-06T00:00:00",
+      "latitude": "40.681564",
+      "longitude": "-73.89431",
+      "borough": "BROOKLYN",
+      "number_of_pedestrians_injured": "1",
+      "number_of_pedestrians_killed": "0"
+    },
+    {
+      "crash_date": "2026-11-06T00:00:00",
+      "latitude": "40.83553",
+      "longitude": "-73.86316",
+      "borough": "BRONX",
+      "number_of_pedestrians_injured": "1",
+      "number_of_pedestrians_killed": "0"
+    },
+    {
+      "crash_date": "2026-11-06T00:00:00",
+      "latitude": "40.83419",
+      "longitude": "-73.84525",
+      "borough": "BRONX",
+      "number_of_pedestrians_injured": "1",
+      "number_of_pedestrians_killed": "0"
+    },
+    {
+      "crash_date": "2026-11-06T00:00:00",
+      "latitude": "40.73874",
+      "longitude": "-73.98251",
+      "borough": "MANHATTAN",
+      "number_of_pedestrians_injured": "1",
+      "number_of_pedestrians_killed": "0"
+    },
+    {
+      "crash_date": "2026-11-06T00:00:00",
+      "latitude": "40.638153",
+      "longitude": "-74.01396",
+      "borough": "BROOKLYN",
+      "number_of_pedestrians_injured": "1",
+      "number_of_pedestrians_killed": "0"
+    },
+    {
+      "crash_date": "2026-11-06T00:00:00",
+      "latitude": "40.624603",
+      "longitude": "-74.0796",
+      "borough": "STATEN ISLAND",
+      "number_of_pedestrians_injured": "1",
+      "number_of_pedestrians_killed": "0"
+    },
+    {
+      "crash_date": "2026-11-06T00:00:00",
+      "latitude": "40.83933",
+      "longitude": "-73.89903",
+      "borough": "BRONX",
+      "number_of_pedestrians_injured": "1",
+      "number_of_pedestrians_killed": "0"
+    },
+    {
+      "crash_date": "2026-11-06T00:00:00",
+      "latitude": "40.6458",
+      "longitude": "-73.89905",
+      "borough": "BROOKLYN",
+      "number_of_pedestrians_injured": "1",
+      "number_of_pedestrians_killed": "0"
+    },
+    {
+      "crash_date": "2026-11-06T00:00:00",
+      "latitude": "40.679817",
+      "longitude": "-73.908424",
+      "borough": "BROOKLYN",
+      "number_of_pedestrians_injured": "1",
+      "number_of_pedestrians_killed": "0"
+    },
+    {
+      "crash_date": "2026-11-06T00:00:00",
+      "latitude": "40.876854",
+      "longitude": "-73.86163",
+      "borough": "BRONX",
+      "number_of_pedestrians_injured": "1",
+      "number_of_pedestrians_killed": "0"
+    },
+    {
+      "crash_date": "2026-11-06T00:00:00",
+      "latitude": "40.80275",
+      "longitude": "-73.93358",
+      "borough": "MANHATTAN",
+      "number_of_pedestrians_injured": "1",
+      "number_of_pedestrians_killed": "0"
+    },
+    {
+      "crash_date": "2026-11-06T00:00:00",
+      "latitude": "40.58862",
+      "longitude": "-73.81701",
+      "borough": "QUEENS",
+      "number_of_pedestrians_injured": "1",
+      "number_of_pedestrians_killed": "0"
+    },
+    {
+      "crash_date": "2026-11-05T00:00:00",
+      "latitude": "40.723034",
+      "longitude": "-73.81013",
+      "borough": "QUEENS",
+      "number_of_pedestrians_injured": "1",
+      "number_of_pedestrians_killed": "0"
+    },
+    {
+      "crash_date": "2026-11-05T00:00:00",
+      "latitude": "40.821125",
+      "longitude": "-73.84852",
+      "borough": "BRONX",
+      "number_of_pedestrians_injured": "1",
+      "number_of_pedestrians_killed": "0"
+    },
+    {
+      "crash_date": "2026-11-05T00:00:00",
+      "latitude": "40.679",
+      "longitude": "-73.73351",
+      "borough": null,
+      "number_of_pedestrians_injured": "1",
+      "number_of_pedestrians_killed": "0"
+    },
+    {
+      "crash_date": "2026-11-05T00:00:00",
+      "latitude": "40.761253",
+      "longitude": "-73.98532",
+      "borough": "MANHATTAN",
+      "number_of_pedestrians_injured": "1",
+      "number_of_pedestrians_killed": "0"
+    },
+    {
+      "crash_date": "2026-11-05T00:00:00",
+      "latitude": "40.736652",
+      "longitude": "-73.988686",
+      "borough": "MANHATTAN",
+      "number_of_pedestrians_injured": "1",
+      "number_of_pedestrians_killed": "0"
+    },
+    {
+      "crash_date": "2026-11-05T00:00:00",
+      "latitude": "40.6379",
+      "longitude": "-73.90084",
+      "borough": "BROOKLYN",
+      "number_of_pedestrians_injured": "1",
+      "number_of_pedestrians_killed": "0"
+    },
+    {
+      "crash_date": "2026-11-05T00:00:00",
+      "latitude": "40.6965",
+      "longitude": "-73.97598",
+      "borough": "BROOKLYN",
+      "number_of_pedestrians_injured": "1",
+      "number_of_pedestrians_killed": "0"
+    },
+    {
+      "crash_date": "2026-11-05T00:00:00",
+      "latitude": "40.783382",
+      "longitude": "-73.831665",
+      "borough": "QUEENS",
+      "number_of_pedestrians_injured": "1",
+      "number_of_pedestrians_killed": "0"
+    },
+    {
+      "crash_date": "2026-11-05T00:00:00",
+      "latitude": "40.828598",
+      "longitude": "-73.92172",
+      "borough": "BRONX",
+      "number_of_pedestrians_injured": "1",
+      "number_of_pedestrians_killed": "0"
+    },
+    {
+      "crash_date": "2026-11-05T00:00:00",
+      "latitude": "40.71092",
+      "longitude": "-73.79756",
+      "borough": "QUEENS",
+      "number_of_pedestrians_injured": "1",
+      "number_of_pedestrians_killed": "0"
+    },
+    {
+      "crash_date": "2026-11-05T00:00:00",
+      "latitude": "40.727104",
+      "longitude": "-73.805084",
+      "borough": "QUEENS",
+      "number_of_pedestrians_injured": "1",
+      "number_of_pedestrians_killed": "0"
+    },
+    {
+      "crash_date": "2026-11-05T00:00:00",
+      "latitude": "40.60058",
+      "longitude": "-73.9916",
+      "borough": "BROOKLYN",
+      "number_of_pedestrians_injured": "1",
+      "number_of_pedestrians_killed": "0"
+    },
+    {
+      "crash_date": "2026-11-05T00:00:00",
+      "latitude": "40.7054",
+      "longitude": "-73.77292",
+      "borough": "QUEENS",
+      "number_of_pedestrians_injured": "1",
+      "number_of_pedestrians_killed": "0"
+    },
+    {
+      "crash_date": "2026-11-05T00:00:00",
+      "latitude": "40.847248",
+      "longitude": "-73.93686",
+      "borough": "MANHATTAN",
+      "number_of_pedestrians_injured": "1",
+      "number_of_pedestrians_killed": "0"
+    },
+    {
+      "crash_date": "2026-11-05T00:00:00",
+      "latitude": "40.79548",
+      "longitude": "-73.9619",
+      "borough": "MANHATTAN",
+      "number_of_pedestrians_injured": "1",
+      "number_of_pedestrians_killed": "0"
+    },
+    {
+      "crash_date": "2026-11-05T00:00:00",
+      "latitude": "40.668625",
+      "longitude": "-73.858635",
+      "borough": "BROOKLYN",
+      "number_of_pedestrians_injured": "1",
+      "number_of_pedestrians_killed": "0"
+    },
+    {
+      "crash_date": "2026-11-05T00:00:00",
+      "latitude": "40.766888",
+      "longitude": "-73.921394",
+      "borough": "QUEENS",
+      "number_of_pedestrians_injured": "1",
+      "number_of_pedestrians_killed": "0"
+    },
+    {
+      "crash_date": "2026-11-05T00:00:00",
+      "latitude": "40.72331",
+      "longitude": "-74.00298",
+      "borough": "MANHATTAN",
+      "number_of_pedestrians_injured": "1",
+      "number_of_pedestrians_killed": "0"
+    },
+    {
+      "crash_date": "2026-11-05T00:00:00",
+      "latitude": "40.695847",
+      "longitude": "-73.9088",
+      "borough": "BROOKLYN",
+      "number_of_pedestrians_injured": "1",
+      "number_of_pedestrians_killed": "0"
+    },
+    {
+      "crash_date": "2026-11-05T00:00:00",
+      "latitude": "40.82046",
+      "longitude": "-73.905396",
+      "borough": "BRONX",
+      "number_of_pedestrians_injured": "1",
+      "number_of_pedestrians_killed": "0"
+    },
+    {
+      "crash_date": "2026-11-05T00:00:00",
+      "latitude": "40.6446",
+      "longitude": "-74.0216",
+      "borough": "BROOKLYN",
+      "number_of_pedestrians_injured": "1",
+      "number_of_pedestrians_killed": "0"
+    },
+    {
+      "crash_date": "2026-11-05T00:00:00",
+      "latitude": "40.69447",
+      "longitude": "-73.85508",
+      "borough": "QUEENS",
+      "number_of_pedestrians_injured": "0",
+      "number_of_pedestrians_killed": "1"
+    },
+    {
+      "crash_date": "2026-11-05T00:00:00",
+      "latitude": "40.738945",
+      "longitude": "-73.81505",
+      "borough": "QUEENS",
+      "number_of_pedestrians_injured": "1",
+      "number_of_pedestrians_killed": "0"
+    },
+    {
+      "crash_date": "2026-11-05T00:00:00",
+      "latitude": "40.644466",
+      "longitude": "-73.958755",
+      "borough": "BROOKLYN",
+      "number_of_pedestrians_injured": "1",
+      "number_of_pedestrians_killed": "0"
+    },
+    {
+      "crash_date": "2026-11-05T00:00:00",
+      "latitude": "40.59874",
+      "longitude": "-73.97706",
+      "borough": "BROOKLYN",
+      "number_of_pedestrians_injured": "1",
+      "number_of_pedestrians_killed": "0"
+    },
+    {
+      "crash_date": "2026-11-05T00:00:00",
+      "latitude": "40.77981",
+      "longitude": "-73.986305",
+      "borough": "MANHATTAN",
+      "number_of_pedestrians_injured": "1",
+      "number_of_pedestrians_killed": "0"
+    },
+    {
+      "crash_date": "2026-11-05T00:00:00",
+      "latitude": "40.714214",
+      "longitude": "-73.96531",
+      "borough": "BROOKLYN",
+      "number_of_pedestrians_injured": "1",
+      "number_of_pedestrians_killed": "0"
+    },
+    {
+      "crash_date": "2026-11-05T00:00:00",
+      "latitude": "40.617203",
+      "longitude": "-73.96178",
+      "borough": "BROOKLYN",
+      "number_of_pedestrians_injured": "1",
+      "number_of_pedestrians_killed": "0"
+    },
+    {
+      "crash_date": "2026-11-05T00:00:00",
+      "latitude": "40.757286",
+      "longitude": "-73.97812",
+      "borough": "MANHATTAN",
+      "number_of_pedestrians_injured": "1",
+      "number_of_pedestrians_killed": "0"
+    },
+    {
+      "crash_date": "2026-11-05T00:00:00",
+      "latitude": "40.82044",
+      "longitude": "-73.936226",
+      "borough": "MANHATTAN",
+      "number_of_pedestrians_injured": "1",
+      "number_of_pedestrians_killed": "0"
+    },
+    {
+      "crash_date": "2026-11-04T00:00:00",
+      "latitude": "40.635868",
+      "longitude": "-74.005585",
+      "borough": "BROOKLYN",
+      "number_of_pedestrians_injured": "1",
+      "number_of_pedestrians_killed": "0"
+    },
+    {
+      "crash_date": "2026-11-04T00:00:00",
+      "latitude": "40.76758",
+      "longitude": "-73.93595",
+      "borough": "QUEENS",
+      "number_of_pedestrians_injured": "1",
+      "number_of_pedestrians_killed": "0"
+    },
+    {
+      "crash_date": "2026-11-04T00:00:00",
+      "latitude": "40.635563",
+      "longitude": "-73.92284",
+      "borough": "BROOKLYN",
+      "number_of_pedestrians_injured": "1",
+      "number_of_pedestrians_killed": "0"
+    },
+    {
+      "crash_date": "2026-11-04T00:00:00",
+      "latitude": "40.885975",
+      "longitude": "-73.85471",
+      "borough": "BRONX",
+      "number_of_pedestrians_injured": "1",
+      "number_of_pedestrians_killed": "0"
+    },
+    {
+      "crash_date": "2026-11-04T00:00:00",
+      "latitude": "40.752155",
+      "longitude": "-73.70298",
+      "borough": "QUEENS",
+      "number_of_pedestrians_injured": "1",
+      "number_of_pedestrians_killed": "0"
+    },
+    {
+      "crash_date": "2026-11-04T00:00:00",
+      "latitude": "40.71852",
+      "longitude": "-73.90831",
+      "borough": "QUEENS",
+      "number_of_pedestrians_injured": "1",
+      "number_of_pedestrians_killed": "0"
+    },
+    {
+      "crash_date": "2026-11-04T00:00:00",
+      "latitude": "40.68442",
+      "longitude": "-73.978386",
+      "borough": "BROOKLYN",
+      "number_of_pedestrians_injured": "1",
+      "number_of_pedestrians_killed": "0"
+    },
+    {
+      "crash_date": "2026-11-04T00:00:00",
+      "latitude": "40.697163",
+      "longitude": "-73.906845",
+      "borough": "QUEENS",
+      "number_of_pedestrians_injured": "1",
+      "number_of_pedestrians_killed": "0"
+    },
+    {
+      "crash_date": "2026-11-04T00:00:00",
+      "latitude": "40.711285",
+      "longitude": "-73.788666",
+      "borough": "QUEENS",
+      "number_of_pedestrians_injured": "1",
+      "number_of_pedestrians_killed": "0"
+    },
+    {
+      "crash_date": "2026-11-04T00:00:00",
+      "latitude": "40.65728",
+      "longitude": "-73.94736",
+      "borough": "BROOKLYN",
+      "number_of_pedestrians_injured": "1",
+      "number_of_pedestrians_killed": "0"
+    },
+    {
+      "crash_date": "2026-11-04T00:00:00",
+      "latitude": "40.878265",
+      "longitude": "-73.82955",
+      "borough": "BRONX",
+      "number_of_pedestrians_injured": "1",
+      "number_of_pedestrians_killed": "0"
+    },
+    {
+      "crash_date": "2026-11-04T00:00:00",
+      "latitude": "40.709103",
+      "longitude": "-73.94008",
+      "borough": "BROOKLYN",
+      "number_of_pedestrians_injured": "1",
+      "number_of_pedestrians_killed": "0"
+    },
+    {
+      "crash_date": "2026-11-04T00:00:00",
+      "latitude": "40.786175",
+      "longitude": "-73.945694",
+      "borough": "MANHATTAN",
+      "number_of_pedestrians_injured": "1",
+      "number_of_pedestrians_killed": "0"
+    },
+    {
+      "crash_date": "2026-11-04T00:00:00",
+      "latitude": "40.63627",
+      "longitude": "-73.94801",
+      "borough": "BROOKLYN",
+      "number_of_pedestrians_injured": "1",
+      "number_of_pedestrians_killed": "0"
+    },
+    {
+      "crash_date": "2026-11-04T00:00:00",
+      "latitude": "40.7424",
+      "longitude": "-73.86907",
+      "borough": "QUEENS",
+      "number_of_pedestrians_injured": "1",
+      "number_of_pedestrians_killed": "0"
+    },
+    {
+      "crash_date": "2026-11-04T00:00:00",
+      "latitude": "40.68804",
+      "longitude": "-73.83275",
+      "borough": "QUEENS",
+      "number_of_pedestrians_injured": "2",
+      "number_of_pedestrians_killed": "0"
+    },
+    {
+      "crash_date": "2026-11-04T00:00:00",
+      "latitude": "40.839798",
+      "longitude": "-73.8736",
+      "borough": "BRONX",
+      "number_of_pedestrians_injured": "1",
+      "number_of_pedestrians_killed": "0"
+    },
+    {
+      "crash_date": "2026-11-04T00:00:00",
+      "latitude": "40.713074",
+      "longitude": "-73.75361",
+      "borough": "QUEENS",
+      "number_of_pedestrians_injured": "1",
+      "number_of_pedestrians_killed": "0"
+    },
+    {
+      "crash_date": "2026-11-04T00:00:00",
+      "latitude": "40.624657",
+      "longitude": "-73.99932",
+      "borough": "BROOKLYN",
+      "number_of_pedestrians_injured": "1",
+      "number_of_pedestrians_killed": "0"
+    },
+    {
+      "crash_date": "2026-11-04T00:00:00",
+      "latitude": "40.710796",
+      "longitude": "-73.78266",
+      "borough": "QUEENS",
+      "number_of_pedestrians_injured": "2",
+      "number_of_pedestrians_killed": "0"
+    },
+    {
+      "crash_date": "2026-11-04T00:00:00",
+      "latitude": "40.670124",
+      "longitude": "-73.95527",
+      "borough": "BROOKLYN",
+      "number_of_pedestrians_injured": "1",
+      "number_of_pedestrians_killed": "0"
+    },
+    {
+      "crash_date": "2026-11-04T00:00:00",
+      "latitude": "40.719093",
+      "longitude": "-74.00173",
+      "borough": "MANHATTAN",
+      "number_of_pedestrians_injured": "1",
+      "number_of_pedestrians_killed": "0"
+    },
+    {
+      "crash_date": "2026-11-04T00:00:00",
+      "latitude": "40.76313",
+      "longitude": "-73.77575",
+      "borough": "QUEENS",
+      "number_of_pedestrians_injured": "1",
+      "number_of_pedestrians_killed": "0"
+    },
+    {
+      "crash_date": "2026-11-04T00:00:00",
+      "latitude": "40.718975",
+      "longitude": "-73.816696",
+      "borough": "QUEENS",
+      "number_of_pedestrians_injured": "1",
+      "number_of_pedestrians_killed": "0"
+    },
+    {
+      "crash_date": "2026-11-04T00:00:00",
+      "latitude": "40.6256",
+      "longitude": "-74.03607",
+      "borough": "BROOKLYN",
+      "number_of_pedestrians_injured": "1",
+      "number_of_pedestrians_killed": "0"
+    },
+    {
+      "crash_date": "2026-11-04T00:00:00",
+      "latitude": "40.73062",
+      "longitude": "-73.99064",
+      "borough": "MANHATTAN",
+      "number_of_pedestrians_injured": "1",
+      "number_of_pedestrians_killed": "0"
+    },
+    {
+      "crash_date": "2026-11-04T00:00:00",
+      "latitude": "40.75023",
+      "longitude": "-73.85514",
+      "borough": "QUEENS",
+      "number_of_pedestrians_injured": "1",
+      "number_of_pedestrians_killed": "0"
+    },
+    {
+      "crash_date": "2026-11-04T00:00:00",
+      "latitude": "40.624336",
+      "longitude": "-74.00157",
+      "borough": "BROOKLYN",
+      "number_of_pedestrians_injured": "1",
+      "number_of_pedestrians_killed": "0"
+    },
+    {
+      "crash_date": "2026-11-04T00:00:00",
+      "latitude": "40.608032",
+      "longitude": "-73.96004",
+      "borough": "BROOKLYN",
+      "number_of_pedestrians_injured": "1",
+      "number_of_pedestrians_killed": "0"
+    },
+    {
+      "crash_date": "2026-11-04T00:00:00",
+      "latitude": "40.845497",
+      "longitude": "-73.88348",
+      "borough": "BRONX",
+      "number_of_pedestrians_injured": "1",
+      "number_of_pedestrians_killed": "0"
+    },
+    {
+      "crash_date": "2026-11-04T00:00:00",
+      "latitude": "40.648968",
+      "longitude": "-73.975845",
+      "borough": "BROOKLYN",
+      "number_of_pedestrians_injured": "1",
+      "number_of_pedestrians_killed": "0"
+    },
+    {
+      "crash_date": "2026-11-04T00:00:00",
+      "latitude": "40.68983",
+      "longitude": "-73.75727",
+      "borough": "QUEENS",
+      "number_of_pedestrians_injured": "1",
+      "number_of_pedestrians_killed": "0"
+    },
+    {
+      "crash_date": "2026-11-04T00:00:00",
+      "latitude": "40.812313",
+      "longitude": "-73.91647",
+      "borough": "BRONX",
+      "number_of_pedestrians_injured": "1",
+      "number_of_pedestrians_killed": "0"
+    },
+    {
+      "crash_date": "2026-11-04T00:00:00",
+      "latitude": "40.631134",
+      "longitude": "-74.00692",
+      "borough": "BROOKLYN",
+      "number_of_pedestrians_injured": "1",
+      "number_of_pedestrians_killed": "0"
+    },
+    {
+      "crash_date": "2026-11-04T00:00:00",
+      "latitude": "40.65626",
+      "longitude": "-73.95016",
+      "borough": "BROOKLYN",
+      "number_of_pedestrians_injured": "2",
+      "number_of_pedestrians_killed": "0"
+    },
+    {
+      "crash_date": "2026-11-03T00:00:00",
+      "latitude": "40.67625",
+      "longitude": "-73.88404",
+      "borough": "BROOKLYN",
+      "number_of_pedestrians_injured": "1",
+      "number_of_pedestrians_killed": "0"
+    },
+    {
+      "crash_date": "2026-11-03T00:00:00",
+      "latitude": "40.617588",
+      "longitude": "-73.96381",
+      "borough": "BROOKLYN",
+      "number_of_pedestrians_injured": "1",
+      "number_of_pedestrians_killed": "0"
+    },
+    {
+      "crash_date": "2026-11-03T00:00:00",
+      "latitude": "40.77471",
+      "longitude": "-73.93339",
+      "borough": "QUEENS",
+      "number_of_pedestrians_injured": "1",
+      "number_of_pedestrians_killed": "0"
+    },
+    {
+      "crash_date": "2026-11-03T00:00:00",
+      "latitude": "40.80297",
+      "longitude": "-73.96386",
+      "borough": "MANHATTAN",
+      "number_of_pedestrians_injured": "1",
+      "number_of_pedestrians_killed": "0"
+    },
+    {
+      "crash_date": "2026-11-03T00:00:00",
+      "latitude": "40.77597",
+      "longitude": "-73.846054",
+      "borough": "QUEENS",
+      "number_of_pedestrians_injured": "1",
+      "number_of_pedestrians_killed": "0"
+    },
+    {
+      "crash_date": "2026-11-03T00:00:00",
+      "latitude": "40.609707",
+      "longitude": "-74.011284",
+      "borough": "BROOKLYN",
+      "number_of_pedestrians_injured": "1",
+      "number_of_pedestrians_killed": "0"
+    },
+    {
+      "crash_date": "2026-11-03T00:00:00",
+      "latitude": "40.901062",
+      "longitude": "-73.861565",
+      "borough": "BRONX",
+      "number_of_pedestrians_injured": "1",
+      "number_of_pedestrians_killed": "0"
+    },
+    {
+      "crash_date": "2026-11-03T00:00:00",
+      "latitude": "40.72096",
+      "longitude": "-73.84697",
+      "borough": "QUEENS",
+      "number_of_pedestrians_injured": "1",
+      "number_of_pedestrians_killed": "0"
+    },
+    {
+      "crash_date": "2026-11-03T00:00:00",
+      "latitude": "40.747143",
+      "longitude": "-73.8899",
+      "borough": "QUEENS",
+      "number_of_pedestrians_injured": "1",
+      "number_of_pedestrians_killed": "0"
+    },
+    {
+      "crash_date": "2026-11-03T00:00:00",
+      "latitude": "40.74914",
+      "longitude": "-73.9156",
+      "borough": "QUEENS",
+      "number_of_pedestrians_injured": "1",
+      "number_of_pedestrians_killed": "0"
+    },
+    {
+      "crash_date": "2026-11-03T00:00:00",
+      "latitude": "40.761017",
+      "longitude": "-73.98526",
+      "borough": "MANHATTAN",
+      "number_of_pedestrians_injured": "1",
+      "number_of_pedestrians_killed": "0"
+    },
+    {
+      "crash_date": "2026-11-03T00:00:00",
+      "latitude": "40.735554",
+      "longitude": "-73.97935",
+      "borough": "MANHATTAN",
+      "number_of_pedestrians_injured": "1",
+      "number_of_pedestrians_killed": "0"
+    },
+    {
+      "crash_date": "2026-11-03T00:00:00",
+      "latitude": "40.713062",
+      "longitude": "-73.80668",
+      "borough": "QUEENS",
+      "number_of_pedestrians_injured": "1",
+      "number_of_pedestrians_killed": "0"
+    },
+    {
+      "crash_date": "2026-11-03T00:00:00",
+      "latitude": "40.760944",
+      "longitude": "-73.91629",
+      "borough": "QUEENS",
+      "number_of_pedestrians_injured": "1",
+      "number_of_pedestrians_killed": "0"
+    },
+    {
+      "crash_date": "2026-11-03T00:00:00",
+      "latitude": "40.690357",
+      "longitude": "-73.98974",
+      "borough": "BROOKLYN",
+      "number_of_pedestrians_injured": "1",
+      "number_of_pedestrians_killed": "0"
+    },
+    {
+      "crash_date": "2026-11-03T00:00:00",
+      "latitude": "40.70022",
+      "longitude": "-73.93994",
+      "borough": "BROOKLYN",
+      "number_of_pedestrians_injured": "1",
+      "number_of_pedestrians_killed": "0"
+    },
+    {
+      "crash_date": "2026-11-03T00:00:00",
+      "latitude": "40.77004",
+      "longitude": "-73.83449",
+      "borough": "QUEENS",
+      "number_of_pedestrians_injured": "1",
+      "number_of_pedestrians_killed": "0"
+    },
+    {
+      "crash_date": "2026-11-03T00:00:00",
+      "latitude": "40.62691",
+      "longitude": "-73.95683",
+      "borough": "BROOKLYN",
+      "number_of_pedestrians_injured": "1",
+      "number_of_pedestrians_killed": "0"
+    },
+    {
+      "crash_date": "2026-11-03T00:00:00",
+      "latitude": "40.694424",
+      "longitude": "-73.800934",
+      "borough": "QUEENS",
+      "number_of_pedestrians_injured": "1",
+      "number_of_pedestrians_killed": "0"
+    },
+    {
+      "crash_date": "2026-11-03T00:00:00",
+      "latitude": "40.745647",
+      "longitude": "-73.90171",
+      "borough": "QUEENS",
+      "number_of_pedestrians_injured": "1",
+      "number_of_pedestrians_killed": "0"
+    },
+    {
+      "crash_date": "2026-11-02T00:00:00",
+      "latitude": "40.77882",
+      "longitude": "-73.95399",
+      "borough": "MANHATTAN",
+      "number_of_pedestrians_injured": "1",
+      "number_of_pedestrians_killed": "0"
+    },
+    {
+      "crash_date": "2026-11-02T00:00:00",
+      "latitude": "40.735752",
+      "longitude": "-73.880516",
+      "borough": "QUEENS",
+      "number_of_pedestrians_injured": "1",
+      "number_of_pedestrians_killed": "0"
+    },
+    {
+      "crash_date": "2026-11-02T00:00:00",
+      "latitude": "40.84537",
+      "longitude": "-73.94052",
+      "borough": "MANHATTAN",
+      "number_of_pedestrians_injured": "1",
+      "number_of_pedestrians_killed": "0"
+    },
+    {
+      "crash_date": "2026-11-02T00:00:00",
+      "latitude": "40.709385",
+      "longitude": "-73.77557",
+      "borough": "QUEENS",
+      "number_of_pedestrians_injured": "1",
+      "number_of_pedestrians_killed": "0"
+    },
+    {
+      "crash_date": "2026-11-02T00:00:00",
+      "latitude": "40.756046",
+      "longitude": "-73.813065",
+      "borough": "QUEENS",
+      "number_of_pedestrians_injured": "1",
+      "number_of_pedestrians_killed": "0"
+    },
+    {
+      "crash_date": "2026-11-02T00:00:00",
+      "latitude": "40.84503",
+      "longitude": "-73.90483",
+      "borough": "BRONX",
+      "number_of_pedestrians_injured": "1",
+      "number_of_pedestrians_killed": "0"
+    },
+    {
+      "crash_date": "2026-11-02T00:00:00",
+      "latitude": "40.62844",
+      "longitude": "-73.95396",
+      "borough": "BROOKLYN",
+      "number_of_pedestrians_injured": "1",
+      "number_of_pedestrians_killed": "0"
+    },
+    {
+      "crash_date": "2026-11-02T00:00:00",
+      "latitude": "40.724693",
+      "longitude": "-73.75409",
+      "borough": "QUEENS",
+      "number_of_pedestrians_injured": "1",
+      "number_of_pedestrians_killed": "0"
+    },
+    {
+      "crash_date": "2026-11-02T00:00:00",
+      "latitude": "40.8695",
+      "longitude": "-73.82618",
+      "borough": "BRONX",
+      "number_of_pedestrians_injured": "1",
+      "number_of_pedestrians_killed": "0"
+    },
+    {
+      "crash_date": "2026-11-02T00:00:00",
+      "latitude": "40.7584",
+      "longitude": "-73.94166",
+      "borough": "QUEENS",
+      "number_of_pedestrians_injured": "0",
+      "number_of_pedestrians_killed": "1"
+    },
+    {
+      "crash_date": "2026-11-02T00:00:00",
+      "latitude": "40.827503",
+      "longitude": "-73.8864",
+      "borough": "BRONX",
+      "number_of_pedestrians_injured": "1",
+      "number_of_pedestrians_killed": "0"
+    },
+    {
+      "crash_date": "2026-11-02T00:00:00",
+      "latitude": "40.725437",
+      "longitude": "-73.95174",
+      "borough": "BROOKLYN",
+      "number_of_pedestrians_injured": "1",
+      "number_of_pedestrians_killed": "0"
+    },
+    {
+      "crash_date": "2026-11-02T00:00:00",
+      "latitude": "40.75357",
+      "longitude": "-73.855385",
+      "borough": "QUEENS",
+      "number_of_pedestrians_injured": "1",
+      "number_of_pedestrians_killed": "0"
+    },
+    {
+      "crash_date": "2026-11-02T00:00:00",
+      "latitude": "40.84348",
+      "longitude": "-73.92466",
+      "borough": "BRONX",
+      "number_of_pedestrians_injured": "1",
+      "number_of_pedestrians_killed": "0"
+    },
+    {
+      "crash_date": "2026-11-02T00:00:00",
+      "latitude": "40.740273",
+      "longitude": "-73.89585",
+      "borough": "QUEENS",
+      "number_of_pedestrians_injured": "1",
+      "number_of_pedestrians_killed": "0"
+    },
+    {
+      "crash_date": "2026-11-02T00:00:00",
+      "latitude": "40.71146",
+      "longitude": "-73.79646",
+      "borough": "QUEENS",
+      "number_of_pedestrians_injured": "1",
+      "number_of_pedestrians_killed": "0"
+    },
+    {
+      "crash_date": "2026-11-02T00:00:00",
+      "latitude": "40.874687",
+      "longitude": "-73.8865",
+      "borough": "BRONX",
+      "number_of_pedestrians_injured": "1",
+      "number_of_pedestrians_killed": "0"
+    },
+    {
+      "crash_date": "2026-11-02T00:00:00",
+      "latitude": "40.63527",
+      "longitude": "-73.91336",
+      "borough": "BROOKLYN",
+      "number_of_pedestrians_injured": "1",
+      "number_of_pedestrians_killed": "0"
+    },
+    {
+      "crash_date": "2026-11-02T00:00:00",
+      "latitude": "40.664604",
+      "longitude": "-73.976845",
+      "borough": "BROOKLYN",
+      "number_of_pedestrians_injured": "1",
+      "number_of_pedestrians_killed": "0"
+    },
+    {
+      "crash_date": "2026-11-02T00:00:00",
+      "latitude": "40.855854",
+      "longitude": "-73.86877",
+      "borough": "BRONX",
+      "number_of_pedestrians_injured": "1",
+      "number_of_pedestrians_killed": "0"
+    },
+    {
+      "crash_date": "2026-11-02T00:00:00",
+      "latitude": "40.66016",
+      "longitude": "-73.75578",
+      "borough": null,
+      "number_of_pedestrians_injured": "1",
+      "number_of_pedestrians_killed": "0"
+    },
+    {
+      "crash_date": "2026-11-02T00:00:00",
+      "latitude": "40.836178",
+      "longitude": "-73.88425",
+      "borough": "BRONX",
+      "number_of_pedestrians_injured": "1",
+      "number_of_pedestrians_killed": "0"
+    },
+    {
+      "crash_date": "2026-11-02T00:00:00",
+      "latitude": "40.82254",
+      "longitude": "-73.949356",
+      "borough": "MANHATTAN",
+      "number_of_pedestrians_injured": "1",
+      "number_of_pedestrians_killed": "0"
+    },
+    {
+      "crash_date": "2026-11-02T00:00:00",
+      "latitude": "40.672653",
+      "longitude": "-73.917534",
+      "borough": "BROOKLYN",
+      "number_of_pedestrians_injured": "1",
+      "number_of_pedestrians_killed": "0"
+    },
+    {
+      "crash_date": "2026-11-02T00:00:00",
+      "latitude": "40.76439",
+      "longitude": "-73.89167",
+      "borough": "QUEENS",
+      "number_of_pedestrians_injured": "1",
+      "number_of_pedestrians_killed": "0"
+    },
+    {
+      "crash_date": "2026-11-02T00:00:00",
+      "latitude": "40.836178",
+      "longitude": "-73.88425",
+      "borough": "BRONX",
+      "number_of_pedestrians_injured": "1",
+      "number_of_pedestrians_killed": "0"
+    },
+    {
+      "crash_date": "2026-11-02T00:00:00",
+      "latitude": "40.73675",
+      "longitude": "-73.87767",
+      "borough": "QUEENS",
+      "number_of_pedestrians_injured": "1",
+      "number_of_pedestrians_killed": "0"
+    },
+    {
+      "crash_date": "2026-11-02T00:00:00",
+      "latitude": "40.652462",
+      "longitude": "-73.92285",
+      "borough": "BROOKLYN",
+      "number_of_pedestrians_injured": "1",
+      "number_of_pedestrians_killed": "0"
+    },
+    {
+      "crash_date": "2026-11-02T00:00:00",
+      "latitude": "40.74662",
+      "longitude": "-73.99381",
+      "borough": "MANHATTAN",
+      "number_of_pedestrians_injured": "1",
+      "number_of_pedestrians_killed": "0"
+    },
+    {
+      "crash_date": "2026-11-02T00:00:00",
+      "latitude": "40.813316",
+      "longitude": "-73.922874",
+      "borough": "BRONX",
+      "number_of_pedestrians_injured": "1",
+      "number_of_pedestrians_killed": "0"
+    },
+    {
+      "crash_date": "2026-11-02T00:00:00",
+      "latitude": "40.669228",
+      "longitude": "-73.896194",
+      "borough": "BROOKLYN",
+      "number_of_pedestrians_injured": "1",
+      "number_of_pedestrians_killed": "0"
+    },
+    {
+      "crash_date": "2026-11-02T00:00:00",
+      "latitude": "40.61271",
+      "longitude": "-73.979546",
+      "borough": "BROOKLYN",
+      "number_of_pedestrians_injured": "1",
+      "number_of_pedestrians_killed": "0"
+    },
+    {
+      "crash_date": "2026-11-02T00:00:00",
+      "latitude": "40.742256",
+      "longitude": "-73.977684",
+      "borough": "MANHATTAN",
+      "number_of_pedestrians_injured": "1",
+      "number_of_pedestrians_killed": "0"
+    },
+    {
+      "crash_date": "2026-11-02T00:00:00",
+      "latitude": "40.756718",
+      "longitude": "-73.99279",
+      "borough": "MANHATTAN",
+      "number_of_pedestrians_injured": "1",
+      "number_of_pedestrians_killed": "0"
+    },
+    {
+      "crash_date": "2026-11-02T00:00:00",
+      "latitude": "40.756966",
+      "longitude": "-73.993385",
+      "borough": "MANHATTAN",
+      "number_of_pedestrians_injured": "1",
+      "number_of_pedestrians_killed": "0"
+    },
+    {
+      "crash_date": "2026-11-02T00:00:00",
+      "latitude": "40.57848",
+      "longitude": "-73.989456",
+      "borough": "BROOKLYN",
+      "number_of_pedestrians_injured": "1",
+      "number_of_pedestrians_killed": "0"
+    },
+    {
+      "crash_date": "2026-11-02T00:00:00",
+      "latitude": "40.671448",
+      "longitude": "-73.89",
+      "borough": "BROOKLYN",
+      "number_of_pedestrians_injured": "1",
+      "number_of_pedestrians_killed": "0"
+    },
+    {
+      "crash_date": "2026-11-02T00:00:00",
+      "latitude": "40.798615",
+      "longitude": "-73.94374",
+      "borough": "MANHATTAN",
+      "number_of_pedestrians_injured": "1",
+      "number_of_pedestrians_killed": "0"
+    },
+    {
+      "crash_date": "2026-11-02T00:00:00",
+      "latitude": "40.753242",
+      "longitude": "-73.96661",
+      "borough": "MANHATTAN",
+      "number_of_pedestrians_injured": "1",
+      "number_of_pedestrians_killed": "0"
+    },
+    {
+      "crash_date": "2026-11-01T00:00:00",
+      "latitude": "40.617012",
+      "longitude": "-73.97418",
+      "borough": "BROOKLYN",
+      "number_of_pedestrians_injured": "1",
+      "number_of_pedestrians_killed": "0"
+    },
+    {
+      "crash_date": "2026-11-01T00:00:00",
+      "latitude": "40.690918",
+      "longitude": "-73.72818",
+      "borough": "QUEENS",
+      "number_of_pedestrians_injured": "1",
+      "number_of_pedestrians_killed": "0"
+    },
+    {
+      "crash_date": "2026-11-01T00:00:00",
+      "latitude": "40.824303",
+      "longitude": "-73.82245",
+      "borough": "BRONX",
+      "number_of_pedestrians_injured": "1",
+      "number_of_pedestrians_killed": "0"
+    },
+    {
+      "crash_date": "2026-11-01T00:00:00",
+      "latitude": "40.805595",
+      "longitude": "-73.9257",
+      "borough": "BRONX",
+      "number_of_pedestrians_injured": "1",
+      "number_of_pedestrians_killed": "0"
+    },
+    {
+      "crash_date": "2026-11-01T00:00:00",
+      "latitude": "40.5916",
+      "longitude": "-73.96068",
+      "borough": "BROOKLYN",
+      "number_of_pedestrians_injured": "1",
+      "number_of_pedestrians_killed": "0"
+    },
+    {
+      "crash_date": "2026-11-01T00:00:00",
+      "latitude": "40.838505",
+      "longitude": "-73.90598",
+      "borough": "BRONX",
+      "number_of_pedestrians_injured": "1",
+      "number_of_pedestrians_killed": "0"
+    },
+    {
+      "crash_date": "2026-11-01T00:00:00",
+      "latitude": "40.83193",
+      "longitude": "-73.85104",
+      "borough": "BRONX",
+      "number_of_pedestrians_injured": "1",
+      "number_of_pedestrians_killed": "0"
+    },
+    {
+      "crash_date": "2026-11-01T00:00:00",
+      "latitude": "40.83641",
+      "longitude": "-73.86603",
+      "borough": "BRONX",
+      "number_of_pedestrians_injured": "1",
+      "number_of_pedestrians_killed": "0"
+    },
+    {
+      "crash_date": "2026-11-01T00:00:00",
+      "latitude": "40.73494",
+      "longitude": "-73.80486",
+      "borough": "QUEENS",
+      "number_of_pedestrians_injured": "1",
+      "number_of_pedestrians_killed": "0"
+    },
+    {
+      "crash_date": "2026-11-01T00:00:00",
+      "latitude": "40.78143",
+      "longitude": "-73.95418",
+      "borough": "MANHATTAN",
+      "number_of_pedestrians_injured": "1",
+      "number_of_pedestrians_killed": "0"
+    },
+    {
+      "crash_date": "2026-11-01T00:00:00",
+      "latitude": "40.717964",
+      "longitude": "-73.9855",
+      "borough": "MANHATTAN",
+      "number_of_pedestrians_injured": "1",
+      "number_of_pedestrians_killed": "0"
+    },
+    {
+      "crash_date": "2026-11-01T00:00:00",
+      "latitude": "40.69595",
+      "longitude": "-73.862366",
+      "borough": "QUEENS",
+      "number_of_pedestrians_injured": "1",
+      "number_of_pedestrians_killed": "0"
+    },
+    {
+      "crash_date": "2026-11-01T00:00:00",
+      "latitude": "40.59651",
+      "longitude": "-73.957855",
+      "borough": "BROOKLYN",
+      "number_of_pedestrians_injured": "1",
+      "number_of_pedestrians_killed": "0"
+    },
+    {
+      "crash_date": "2026-11-01T00:00:00",
+      "latitude": "40.626457",
+      "longitude": "-74.026855",
+      "borough": "BROOKLYN",
+      "number_of_pedestrians_injured": "1",
+      "number_of_pedestrians_killed": "0"
+    },
+    {
+      "crash_date": "2026-11-01T00:00:00",
+      "latitude": "40.767963",
+      "longitude": "-73.91168",
+      "borough": "QUEENS",
+      "number_of_pedestrians_injured": "1",
+      "number_of_pedestrians_killed": "0"
+    },
+    {
+      "crash_date": "2026-11-01T00:00:00",
+      "latitude": "40.752644",
+      "longitude": "-73.83218",
+      "borough": "QUEENS",
+      "number_of_pedestrians_injured": "1",
+      "number_of_pedestrians_killed": "0"
+    },
+    {
+      "crash_date": "2026-11-01T00:00:00",
+      "latitude": "40.662132",
+      "longitude": "-73.91173",
+      "borough": "BROOKLYN",
+      "number_of_pedestrians_injured": "1",
+      "number_of_pedestrians_killed": "0"
+    },
+    {
+      "crash_date": "2026-11-01T00:00:00",
+      "latitude": "40.60325",
+      "longitude": "-73.96702",
+      "borough": "BROOKLYN",
+      "number_of_pedestrians_injured": "1",
+      "number_of_pedestrians_killed": "0"
+    },
+    {
+      "crash_date": "2026-11-01T00:00:00",
+      "latitude": "40.824406",
+      "longitude": "-73.90921",
+      "borough": "BRONX",
+      "number_of_pedestrians_injured": "1",
+      "number_of_pedestrians_killed": "0"
+    },
+    {
+      "crash_date": "2026-11-01T00:00:00",
+      "latitude": "40.624958",
+      "longitude": "-74.14577",
+      "borough": null,
+      "number_of_pedestrians_injured": "1",
+      "number_of_pedestrians_killed": "0"
+    },
+    {
+      "crash_date": "2026-11-01T00:00:00",
+      "latitude": "40.722637",
+      "longitude": "-73.954185",
+      "borough": "BROOKLYN",
+      "number_of_pedestrians_injured": "1",
+      "number_of_pedestrians_killed": "0"
+    },
+    {
+      "crash_date": "2026-11-01T00:00:00",
+      "latitude": "40.749504",
+      "longitude": "-73.82865",
+      "borough": "QUEENS",
+      "number_of_pedestrians_injured": "1",
+      "number_of_pedestrians_killed": "0"
+    },
+    {
+      "crash_date": "2026-11-01T00:00:00",
+      "latitude": "40.76226",
+      "longitude": "-73.75698",
+      "borough": "QUEENS",
+      "number_of_pedestrians_injured": "1",
+      "number_of_pedestrians_killed": "0"
+    },
+    {
+      "crash_date": "2026-11-01T00:00:00",
+      "latitude": "40.696987",
+      "longitude": "-73.93523",
+      "borough": "BROOKLYN",
+      "number_of_pedestrians_injured": "1",
+      "number_of_pedestrians_killed": "0"
+    },
+    {
+      "crash_date": "2026-11-01T00:00:00",
+      "latitude": "40.63555",
+      "longitude": "-73.97802",
+      "borough": "BROOKLYN",
+      "number_of_pedestrians_injured": "1",
+      "number_of_pedestrians_killed": "0"
+    },
+    {
+      "crash_date": "2026-11-01T00:00:00",
+      "latitude": "40.599873",
+      "longitude": "-73.76156",
+      "borough": "QUEENS",
+      "number_of_pedestrians_injured": "1",
+      "number_of_pedestrians_killed": "0"
+    },
+    {
+      "crash_date": "2026-11-01T00:00:00",
+      "latitude": "40.69244",
+      "longitude": "-73.92373",
+      "borough": "BROOKLYN",
+      "number_of_pedestrians_injured": "1",
+      "number_of_pedestrians_killed": "0"
+    },
+    {
+      "crash_date": "2026-11-01T00:00:00",
+      "latitude": "40.819733",
+      "longitude": "-73.96017",
+      "borough": "MANHATTAN",
+      "number_of_pedestrians_injured": "1",
+      "number_of_pedestrians_killed": "0"
+    },
+    {
+      "crash_date": "2026-11-01T00:00:00",
+      "latitude": "40.630154",
+      "longitude": "-74.01152",
+      "borough": "BROOKLYN",
+      "number_of_pedestrians_injured": "1",
+      "number_of_pedestrians_killed": "0"
+    },
+    {
+      "crash_date": "2026-10-31T00:00:00",
+      "latitude": "40.84212",
+      "longitude": "-73.882065",
+      "borough": "BRONX",
+      "number_of_pedestrians_injured": "1",
+      "number_of_pedestrians_killed": "0"
+    },
+    {
+      "crash_date": "2026-10-31T00:00:00",
+      "latitude": "40.605217",
+      "longitude": "-74.00837",
+      "borough": "BROOKLYN",
+      "number_of_pedestrians_injured": "1",
+      "number_of_pedestrians_killed": "0"
+    },
+    {
+      "crash_date": "2026-10-31T00:00:00",
+      "latitude": "40.714535",
+      "longitude": "-73.94439",
+      "borough": "BROOKLYN",
+      "number_of_pedestrians_injured": "1",
+      "number_of_pedestrians_killed": "0"
+    },
+    {
+      "crash_date": "2026-10-31T00:00:00",
+      "latitude": "40.66495",
+      "longitude": "-73.922874",
+      "borough": "BROOKLYN",
+      "number_of_pedestrians_injured": "2",
+      "number_of_pedestrians_killed": "0"
+    },
+    {
+      "crash_date": "2026-10-31T00:00:00",
+      "latitude": "40.76881",
+      "longitude": "-73.801674",
+      "borough": "QUEENS",
+      "number_of_pedestrians_injured": "1",
+      "number_of_pedestrians_killed": "0"
+    },
+    {
+      "crash_date": "2026-10-31T00:00:00",
+      "latitude": "40.72333",
+      "longitude": "-73.72897",
+      "borough": "QUEENS",
+      "number_of_pedestrians_injured": "1",
+      "number_of_pedestrians_killed": "0"
+    },
+    {
+      "crash_date": "2026-10-31T00:00:00",
+      "latitude": "40.876804",
+      "longitude": "-73.86462",
+      "borough": "BRONX",
+      "number_of_pedestrians_injured": "1",
+      "number_of_pedestrians_killed": "0"
+    },
+    {
+      "crash_date": "2026-10-31T00:00:00",
+      "latitude": "40.829235",
+      "longitude": "-73.8755",
+      "borough": "BRONX",
+      "number_of_pedestrians_injured": "1",
+      "number_of_pedestrians_killed": "0"
+    },
+    {
+      "crash_date": "2026-10-31T00:00:00",
+      "latitude": "40.854908",
+      "longitude": "-73.92964",
+      "borough": "MANHATTAN",
+      "number_of_pedestrians_injured": "1",
+      "number_of_pedestrians_killed": "0"
+    },
+    {
+      "crash_date": "2026-10-31T00:00:00",
+      "latitude": "40.621418",
+      "longitude": "-73.92613",
+      "borough": "BROOKLYN",
+      "number_of_pedestrians_injured": "1",
+      "number_of_pedestrians_killed": "0"
+    },
+    {
+      "crash_date": "2026-10-31T00:00:00",
+      "latitude": "40.845432",
+      "longitude": "-73.93657",
+      "borough": "MANHATTAN",
+      "number_of_pedestrians_injured": "1",
+      "number_of_pedestrians_killed": "0"
+    },
+    {
+      "crash_date": "2026-10-31T00:00:00",
+      "latitude": "40.815754",
+      "longitude": "-73.89528",
+      "borough": "BRONX",
+      "number_of_pedestrians_injured": "1",
+      "number_of_pedestrians_killed": "0"
+    },
+    {
+      "crash_date": "2026-10-31T00:00:00",
+      "latitude": "40.810234",
+      "longitude": "-73.95276",
+      "borough": "MANHATTAN",
+      "number_of_pedestrians_injured": "1",
+      "number_of_pedestrians_killed": "0"
+    },
+    {
+      "crash_date": "2026-10-31T00:00:00",
+      "latitude": "40.874638",
+      "longitude": "-73.90974",
+      "borough": "BRONX",
+      "number_of_pedestrians_injured": "1",
+      "number_of_pedestrians_killed": "0"
+    },
+    {
+      "crash_date": "2026-10-31T00:00:00",
+      "latitude": "40.640453",
+      "longitude": "-73.9778",
+      "borough": "BROOKLYN",
+      "number_of_pedestrians_injured": "1",
+      "number_of_pedestrians_killed": "0"
+    },
+    {
+      "crash_date": "2026-10-31T00:00:00",
+      "latitude": "40.574295",
+      "longitude": "-73.988686",
+      "borough": "BROOKLYN",
+      "number_of_pedestrians_injured": "1",
+      "number_of_pedestrians_killed": "0"
+    },
+    {
+      "crash_date": "2026-10-31T00:00:00",
+      "latitude": "40.687237",
+      "longitude": "-73.82753",
+      "borough": "QUEENS",
+      "number_of_pedestrians_injured": "1",
+      "number_of_pedestrians_killed": "0"
+    },
+    {
+      "crash_date": "2026-10-31T00:00:00",
+      "latitude": "40.57651",
+      "longitude": "-73.98583",
+      "borough": "BROOKLYN",
+      "number_of_pedestrians_injured": "2",
+      "number_of_pedestrians_killed": "0"
+    },
+    {
+      "crash_date": "2026-10-31T00:00:00",
+      "latitude": "40.67727",
+      "longitude": "-73.95735",
+      "borough": "BROOKLYN",
+      "number_of_pedestrians_injured": "1",
+      "number_of_pedestrians_killed": "0"
+    },
+    {
+      "crash_date": "2026-10-31T00:00:00",
+      "latitude": "40.701813",
+      "longitude": "-73.808876",
+      "borough": "QUEENS",
+      "number_of_pedestrians_injured": "1",
+      "number_of_pedestrians_killed": "0"
+    },
+    {
+      "crash_date": "2026-10-31T00:00:00",
+      "latitude": "40.721874",
+      "longitude": "-73.889694",
+      "borough": "QUEENS",
+      "number_of_pedestrians_injured": "1",
+      "number_of_pedestrians_killed": "0"
+    },
+    {
+      "crash_date": "2026-10-31T00:00:00",
+      "latitude": "40.867805",
+      "longitude": "-73.8625",
+      "borough": "BRONX",
+      "number_of_pedestrians_injured": "1",
+      "number_of_pedestrians_killed": "0"
+    },
+    {
+      "crash_date": "2026-10-31T00:00:00",
+      "latitude": "40.884",
+      "longitude": "-73.901505",
+      "borough": "BRONX",
+      "number_of_pedestrians_injured": "1",
+      "number_of_pedestrians_killed": "0"
+    },
+    {
+      "crash_date": "2026-10-31T00:00:00",
+      "latitude": "40.750034",
+      "longitude": "-73.86975",
+      "borough": "QUEENS",
+      "number_of_pedestrians_injured": "1",
+      "number_of_pedestrians_killed": "0"
+    },
+    {
+      "crash_date": "2026-10-31T00:00:00",
+      "latitude": "40.73329",
+      "longitude": "-73.98718",
+      "borough": "MANHATTAN",
+      "number_of_pedestrians_injured": "1",
+      "number_of_pedestrians_killed": "0"
+    }
+  ]
+}

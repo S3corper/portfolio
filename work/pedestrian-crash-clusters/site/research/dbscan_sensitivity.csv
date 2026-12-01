@@ -1,0 +1,7 @@
+eps_m,min_samples,train_events,clusters,train_events_clustered,train_share_clustered_pct,holdout_2025_events,holdout_events_near_train_cores,holdout_recurrence_pct,holdout_injuries_near_clusters,holdout_deaths_near_clusters,clusters_with_train_events_in_3plus_years
+50,3,25167,2715,12368,49.14,8677,2921,33.66,3015,34,1204
+50,5,25167,875,6164,24.49,8677,1470,16.94,1524,21,660
+75,3,25167,2804,14754,58.62,8677,3802,43.82,3930,42,1391
+75,5,25167,1127,8797,34.95,8677,2246,25.88,2326,26,861
+100,3,25167,2412,19784,78.61,8677,5878,67.74,6032,70,1426
+100,5,25167,1337,15127,60.11,8677,4388,50.57,4490,55,1087

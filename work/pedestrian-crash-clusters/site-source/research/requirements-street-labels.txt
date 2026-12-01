@@ -1,0 +1,6 @@
+# Optional street-feature segmentation extension
+# Install these packages in a separate environment before running run_street_labels.py.
+torch
+transformers>=4.46
+Pillow
+numpy
