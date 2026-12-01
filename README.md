@@ -2,7 +2,7 @@
 
 Live site: https://s3corper.github.io/portfolio/
 
-A responsive static portfolio with twelve Selected Works case studies, two research entries, and six downloadable source notebooks. No framework, Ruby, Jekyll, npm dependencies, or server is required.
+A responsive static portfolio with thirteen Selected Works case studies, two research entries, and six downloadable source notebooks. No framework, Ruby, Jekyll, npm dependencies, or server is required.
 
 ## Edit and preview
 

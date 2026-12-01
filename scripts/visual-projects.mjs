@@ -22,6 +22,24 @@ export const visualProjects = [
     ]
   },
   {
+    slug:'pedestrian-crash-clusters', category:'Urban safety / Spatial analysis', filter:'python', course:'Penn MUSA 6950 · AI for Urban Sustainability',
+    title:'Where do pedestrian crashes keep coming back?', subtitle:'Screening recurring pedestrian-injury crash clusters across New York City',
+    description:'Using NYPD crash reports and DBSCAN clustering to identify recurring locations that may merit closer review against current Vision Zero priority layers.',
+    image:'pedestrian-crash-clusters.png', imageWidth:1152, imageHeight:720, alt:'Conceptual hand-drawn New York street with crash-report dots clustering at an intersection; the dots do not show actual crash locations',
+    tools:['Python','DBSCAN','GeoPandas','NYC Open Data'], metric:'429', metricLabel:'candidate centroids flagged for closer review',
+    role:'Crash-data analysis, density clustering, temporal holdout check, and spatial comparison with current NYC DOT priority layers', outcome:'429 centroids passed the recurrence and distance screen; manual review is needed',
+    figureCaption:'Concept sketch for the project. Dots are illustrative and do not show actual crash locations.',
+    sourceUrl:'https://nyc-street-safety-audit.genial-tetra-8373.chatgpt.site/', sourceLabel:'Explore the interactive crash-cluster audit ↗',
+    liveProjectUrl:'https://nyc-street-safety-audit.genial-tetra-8373.chatgpt.site/', liveProjectLabel:'Explore the interactive crash-cluster audit ↗',
+    note:'Summary based on the linked project audit. Its live page includes the source datasets, analysis code, sensitivity results, and additional limitations.',
+    sections:[
+      ['The question','Where have pedestrian-injury crashes repeatedly clustered since 2022, and which locations outside published NYC DOT Vision Zero priority layers may merit a closer street-safety review?'],
+      ['The analysis','The project queried 33,844 geocoded NYPD crash events from 2022–2025 that involved a pedestrian injury or death. DBSCAN was fit to 2022–2024 reports using a 75 m neighborhood and a minimum group size of five. The 2025 reports were held back for a later-year recurrence check.'],
+      ['The result','The primary setting found 1,127 clusters in the training years. A stricter screen kept clusters with reports in at least two training years and a nearby 2025 report, then flagged centroids more than 25 m from both current corridor and priority-intersection layers. That produced 429 candidate centroids for review.'],
+      ['How to read it','These are screening candidates, not proven safety gaps, dangerous streets, or official omissions. A centroid is only the approximate center of a cluster, and the analysis has no pedestrian-exposure denominator. Different DBSCAN settings change the result; each location needs manual review before drawing conclusions.']
+    ]
+  },
+  {
     slug:'scripps-coastal-reserve', category:'Coastal landscape / 3D visualization', filter:'fieldwork', course:'UC San Diego · Professional project',
     title:'Reading a coastal landscape.', subtitle:'Scripps Coastal Reserve: an interactive 3D model',
     description:'Bringing coastal bluffs, vegetation, and terrain into one scene, with tools to compare mapping products and inspect an elevation profile.',
