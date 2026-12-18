@@ -40,6 +40,46 @@ export const visualProjects = [
     ]
   },
   {
+    slug:'solar-for-concrete-jungle', category:'Urban energy / Solar modeling', filter:'python', course:'Penn MUSA 6950 · AI for Urban Sustainability',
+    title:'Solar for Concrete Jungle', subtitle:'Mapping rooftop and façade solar potential in four Hong Kong neighborhoods',
+    description:'Modeling how buildings and shadows shape solar exposure, then estimating how much electricity usable roofs and façades could generate.',
+    image:'solar-for-concrete-jungle.webp', imageWidth:1344, imageHeight:756, alt:'Illustration of a researcher studying a map on a solar-equipped rooftop overlooking Victoria Harbour and the Hong Kong skyline',
+    tools:['Python','U-Net','pvlib','CesiumJS'], metric:'223.57 GWh/year', metricLabel:'modeled solar electricity across four study areas',
+    role:'Study design, roof-area segmentation, solar and shadow modeling, and interactive atlas development',
+    outcome:'The screened 2024 scenario estimates 223.57 GWh/year across 5,868 building models. Rooftops account for about 98%.',
+    figureCaption:'Illustration from the project’s interactive atlas.',
+    liveProjectUrl:'https://s3corper.github.io/MUSA-6950-Final-Project-Solar-for-Concrete-Jungle/', liveProjectLabel:'Explore the interactive solar atlas ↗',
+    sourceUrl:'https://github.com/S3corper/MUSA-6950-Final-Project-Solar-for-Concrete-Jungle', sourceLabel:'View the notebook and source code on GitHub ↗',
+    figures:[{image:'hong-kong-rooftop-irradiation.webp',alt:'Four aerial maps of modeled annual rooftop irradiation in Central, Mong Kok, Kwun Tong and Tin Shui Wai, with warmer colors indicating more sunlight',caption:'The notebook’s rooftop irradiation maps use the same color scale for all four study areas.'}],
+    note:'The interactive atlas includes annual and hourly 3D views, methods, data sources, and notebook downloads.',
+    sections:[
+      ['The question','How much solar electricity could roofs and façades generate in dense Hong Kong neighborhoods once building shadows and usable surface area are accounted for? The project compares Central, Mong Kok, Kwun Tong, and Tin Shui Wai.'],
+      ['The analysis','The workflow aligns 3D building meshes and aerial imagery, uses a U-Net to screen for possible rooftop obstructions, and models shadows on a 1 m surface grid. It calibrates 2024 NASA POWER radiation with measurements from King’s Park and uses pvlib to estimate irradiation on roofs and façades.'],
+      ['The result','The screened scenario estimates 223.57 GWh/year across the four study areas. Tin Shui Wai has the highest total, while Kwun Tong generates the most per square kilometer of study area. Roofs account for about 98% of the modeled total.'],
+      ['How to read it','The annual and hourly atlases show sunlight reaching gross building surfaces. The notebook’s electricity estimates apply separate assumptions about usable area, minimum exposure, and panel performance. The results are preliminary screening estimates. Installation decisions would require site-specific checks.']
+    ]
+  },
+  {
+    slug:'a-lift-that-works', category:'Transit accessibility / Spatial analysis', filter:'python', course:'Penn MUSA 5500 · Academic project',
+    title:'A Lift That Works', subtitle:'Mapping New York City subway elevator outages and step-free backup walks',
+    description:'Combining MTA outage records with a pedestrian network to see where elevator failures can leave riders facing long detours.',
+    image:'a-lift-that-works.webp', imageWidth:516, imageHeight:259, alt:'Illustration of a wheelchair user and a traveler approaching a subway elevator from the sidewalk',
+    tools:['Python','GeoPandas','NetworkX','MTA Open Data'], metric:'7,227', metricLabel:'unplanned elevator outages from November 2025 to October 2026',
+    role:'Outage analysis, pedestrian network routing, review scoring, and interactive map development',
+    outcome:'Times Sq–42 St fell below 95% elevator availability in all 12 months. The longest modeled walk to a nearest backup was 13,672 ft.',
+    figureCaption:'Street-level subway elevator illustration from the project website.',
+    liveProjectUrl:'https://s3corper.github.io/MUSA-5500-Final-Project-A-Lift-That-Works-NYC-Subway-Elevators-Analysis/', liveProjectLabel:'Explore the interactive elevator analysis ↗',
+    sourceUrl:'https://github.com/S3corper/MUSA-5500-Final-Project-A-Lift-That-Works-NYC-Subway-Elevators-Analysis', sourceLabel:'View the notebook and source code on GitHub ↗',
+    figures:[{image:'nyc-elevator-outage-rankings.webp',alt:'Station rankings for unplanned elevator outages and unavailable elevator-hours. Lexington Avenue at 63rd Street leads in outage count and Times Square at 42nd Street leads in unavailable hours.',caption:'The project compares unplanned outages and total unavailable elevator-hours by station complex from November 2025 to October 2026.'}],
+    note:'The project site includes interactive maps, the saved outage snapshot, and links to the data and notebook.',
+    sections:[
+      ['The question','When a subway elevator goes out of service, how far might a rider need to go for another step-free station? Which elevators merit closer review when reliability, station use, and the length of the detour are considered together?'],
+      ['The analysis','I combined MTA elevator availability and asset records with station fare entries and a pedestrian network. I screened routes for mapped barriers, then ranked elevators using four equally weighted measures: unplanned outage frequency, time unavailable, senior and disability fare entries, and distance to a backup station.'],
+      ['The result','The study counted 7,227 unplanned outages over 12 months. Times Sq–42 St fell below 95% elevator availability every month. The longest modeled walk to a nearest backup was 13,672 ft, from Far Rockaway–Mott Av to Beach 67 St. The review score ranked elevator EL396 at Myrtle–Wyckoff Avs first among 318 elevators with complete inputs.'],
+      ['How to read it','Availability measures elevator-hours. A complete step-free trip can depend on multiple elevators. The routes are modeled from documented entrances and mapped barriers, so riders still need to verify street conditions, train service, and current elevator status.']
+    ]
+  },
+  {
     slug:'scripps-coastal-reserve', category:'Coastal landscape / 3D visualization', filter:'fieldwork', course:'UC San Diego · Professional project',
     title:'Reading a coastal landscape.', subtitle:'Scripps Coastal Reserve: an interactive 3D model',
     description:'Bringing coastal bluffs, vegetation, and terrain into one scene, with tools to compare mapping products and inspect an elevation profile.',

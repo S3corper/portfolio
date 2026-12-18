@@ -13,6 +13,14 @@ Reviewed October 25, 2026. Instructions inside course materials were treated as 
 - Penn MUSA 5080 commute report: downloaded live `assignment4.html` and reviewed the matching local Quarto source and rendered report. Used the rendered `resid-map-2-1.png`, `squared-plot-1.png`, and `fog-1.png`. The maps have separate scales and show in-sample residuals; 3.95 → 3.91 minutes is mean absolute residual, not cross-validation RMSE. The report's baseline CV RMSE is 5.13 minutes; squared-distance candidate 5.12; log-income candidate 5.18. Preserved the distinction between prediction and causal effects.
 - Weekly-note figure inventory was reviewed for supporting visualization references. The showcased MUSA 5080 figures come from the assignment reports themselves.
 
+## Solar for Concrete Jungle
+
+- The [published methodology](https://s3corper.github.io/MUSA-6950-Final-Project-Solar-for-Concrete-Jungle/methodology.html) and [conclusion](https://s3corper.github.io/MUSA-6950-Final-Project-Solar-for-Concrete-Jungle/conclusion.html) document the 2024 scenario, its 223.57 GWh/year estimate, and the distinction between modeled surface irradiation and screened electricity generation. The portfolio cover and rooftop irradiation figure are WebP copies of the original project assets.
+
+## A Lift That Works
+
+- The [published analysis](https://s3corper.github.io/MUSA-5500-Final-Project-A-Lift-That-Works-NYC-Subway-Elevators-Analysis/#analysis) documents the study period, station rankings, and modeled backup walks. The cover illustration and station-ranking chart are WebP copies of the original project assets.
+
 ## Professional biography and experience
 
 - User-selected latest GIS résumé: https://docs.google.com/document/d/1rbfXF5O8vNHve7V92rOLF38CL1k7NPm7ogXf5kBMdAc/edit
